@@ -56,7 +56,7 @@ CPU-only, from a clean checkout. See [alpha release and reproduction](docs/ALPHA
 
 The pinned runtime is vLLM `0.35.0rc1.dev273+g020d3b0e4`; the checkpoint revision is `849378c8db0d4537b7c6731738147378729d8920`. Overlay imports are process-local; installed source bytes and checkpoint weights are not modified. This remains an experimental SM120-specific candidate, not a general production-support claim.
 
-No Git remote is configured. Model weights, credentials, runtime binaries, raw operational logs and ordinary transient JSONL files are excluded. Explicitly selected numerical evidence is archived.
+The public repository contains a standalone, sanitized research snapshot. Model weights, credentials, runtime binaries, raw operational logs and ordinary transient JSONL files are excluded. Explicitly selected numerical evidence is archived.
 
 ## Alpha release boundary
 
