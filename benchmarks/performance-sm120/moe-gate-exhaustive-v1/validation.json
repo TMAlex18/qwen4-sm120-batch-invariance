@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "eager_comparisons": 3096,
+  "eager_exact": 3096,
+  "graph_comparisons": 120,
+  "graph_exact": 120,
+  "failures": [],
+  "gate_pass": true,
+  "graph_timings": [
+    {
+      "layer": 0,
+      "kind": "shared_expert_gate",
+      "width": 1,
+      "reference_us": 38.737919330596924,
+      "candidate_us": 8.2259202003479,
+      "speedup": 4.70925056250346
+    },
+    {
+      "layer": 0,
+      "kind": "shared_expert_gate",
+      "width": 2,
+      "reference_us": 38.93120050430298,
+      "candidate_us": 8.216959834098816,
+      "speedup": 4.737908093787428
+    },
+    {
+      "layer": 0,
+      "kind": "shared_expert_gate",
+      "width": 3,
+      "reference_us": 38.942720890045166,
+      "candidate_us": 8.21183979511261,
+      "speedup": 4.742265054077463
+    },
+    {
+      "layer": 0,
+      "kind": "shared_expert_gate",
+      "width": 4,
+      "reference_us": 38.9247989654541,
+      "candidate_us": 8.216320276260376,
+      "speedup": 4.7374977674519965
+    },
+    {
+      "layer": 0,
+      "kind": "router_gate",
+      "width": 1,
+      "reference_us": 38.93887996673584,
+      "candidate_us": 8.227840065956116,
+      "speedup": 4.732576187017917
+    },
+    {
+      "layer": 0,
+      "kind": "router_gate",
+      "width": 2,
+      "reference_us": 38.933119773864746,
+      "candidate_us": 8.225280046463013,
+      "speedup": 4.733348840883119
+    },
+    {
+      "layer": 0,
+      "kind": "router_gate",
+      "width": 3,
+      "reference_us": 38.93120050430298,
+      "candidate_us": 8.216320276260376,
+      "speedup": 4.738276892246751
+    },
+    {
+      "layer": 0,
+      "kind": "router_gate",
+      "width": 4,
+      "reference_us": 38.947200775146484,
+      "candidate_us": 8.229759931564331,
+      "speedup": 4.73248321931832
+    },
+    {
+      "layer": 19,
+      "kind": "shared_expert_gate",
+      "width": 1,
+      "reference_us": 38.9190411567688,
+      "candidate_us": 8.218880295753479,
+      "speedup": 4.735321571343172
+    },
+    {
+      "layer": 19,
+      "kind": "shared_expert_gate",
+      "width": 2,
+      "reference_us": 38.9356803894043,
+      "candidate_us": 8.217599987983704,
+      "speedup": 4.738084166464481
+    },
+    {
+      "layer": 19,
+      "kind": "shared_expert_gate",
+      "width": 3,
+      "reference_us": 38.93951892852783,
+      "candidate_us": 8.215680122375488,
+      "speedup": 4.739658597767902
+    },
+    {
+      "layer": 19,
+      "kind": "shared_expert_gate",
+      "width": 4,
+      "reference_us": 38.935039043426514,
+      "candidate_us": 8.213760256767273,
+      "speedup": 4.740221022563709
+    },
+    {
+      "layer": 19,
+      "kind": "router_gate",
+      "width": 1,
+      "reference_us": 38.92863988876343,
+      "candidate_us": 8.218880295753479,
+      "speedup": 4.736489459382567
+    },
+    {
+      "layer": 19,
+      "kind": "router_gate",
+      "width": 2,
+      "reference_us": 38.95040035247803,
+      "candidate_us": 8.23423981666565,
+      "speedup": 4.7302970547013405
+    },
+    {
+      "layer": 19,
+      "kind": "router_gate",
+      "width": 3,
+      "reference_us": 38.933119773864746,
+      "candidate_us": 8.218240141868591,
+      "speedup": 4.73740351970446
+    },
+    {
+      "layer": 19,
+      "kind": "router_gate",
+      "width": 4,
+      "reference_us": 38.93120050430298,
+      "candidate_us": 8.2150399684906,
+      "speedup": 4.739015349118994
+    },
+    {
+      "layer": 39,
+      "kind": "shared_expert_gate",
+      "width": 1,
+      "reference_us": 38.48063945770264,
+      "candidate_us": 8.216320276260376,
+      "speedup": 4.683439564653502
+    },
+    {
+      "layer": 39,
+      "kind": "shared_expert_gate",
+      "width": 2,
+      "reference_us": 38.932480812072754,
+      "candidate_us": 8.214399814605713,
+      "speedup": 4.739540525267395
+    },
+    {
+      "layer": 39,
+      "kind": "shared_expert_gate",
+      "width": 3,
+      "reference_us": 38.942720890045166,
+      "candidate_us": 8.2041597366333,
+      "speedup": 4.74670437194899
+    },
+    {
+      "layer": 39,
+      "kind": "shared_expert_gate",
+      "width": 4,
+      "reference_us": 38.93951892852783,
+      "candidate_us": 8.229119777679443,
+      "speedup": 4.731917869775923
+    },
+    {
+      "layer": 39,
+      "kind": "router_gate",
+      "width": 1,
+      "reference_us": 38.92224073410034,
+      "candidate_us": 8.238720297813416,
+      "speedup": 4.724306606746977
+    },
+    {
+      "layer": 39,
+      "kind": "router_gate",
+      "width": 2,
+      "reference_us": 38.91200065612793,
+      "candidate_us": 8.209279775619507,
+      "speedup": 4.740001768692488
+    },
+    {
+      "layer": 39,
+      "kind": "router_gate",
+      "width": 3,
+      "reference_us": 38.91711950302124,
+      "candidate_us": 8.220800161361694,
+      "speedup": 4.733981940825454
+    },
+    {
+      "layer": 39,
+      "kind": "router_gate",
+      "width": 4,
+      "reference_us": 38.896639347076416,
+      "candidate_us": 8.209279775619507,
+      "speedup": 4.738130555934319
+    }
+  ],
+  "limitations": [
+    "six selected real checkpoint weights hash-matched to prior actual loaded weights; scaled synthetic activations, not full model outputs",
+    "integer M=1..258 sampled with two layouts; not proof for all input values",
+    "paired direct captured GEMM timing, not whole-engine Graph integration"
+  ]
+}

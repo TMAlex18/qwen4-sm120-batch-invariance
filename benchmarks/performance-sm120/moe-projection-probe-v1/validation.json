@@ -1,0 +1,4433 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "fixtures": 27,
+  "projection_fixtures": 108,
+  "summary": {
+    "shared_gate_up_proj": {
+      "reference": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 1.0,
+        "median_speedup": 1.0,
+        "faster": 0
+      },
+      "m16n32": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.7297529929167742,
+        "median_speedup": 0.9798843021285135,
+        "faster": 10
+      },
+      "m16n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.7900918322898132,
+        "median_speedup": 1.0015516517438432,
+        "faster": 15
+      },
+      "m32n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.9495856543202243,
+        "median_speedup": 1.0028110267307648,
+        "faster": 15
+      },
+      "m32n128": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.9325231584079425,
+        "median_speedup": 0.982262243884735,
+        "faster": 11
+      },
+      "m64n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.7899683877611146,
+        "median_speedup": 0.980086766560268,
+        "faster": 7
+      }
+    },
+    "shared_down_proj": {
+      "reference": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 1.0,
+        "median_speedup": 1.0,
+        "faster": 0
+      },
+      "m16n32": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.9430407330512249,
+        "median_speedup": 1.0092086131543112,
+        "faster": 16
+      },
+      "m16n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.9523975609091674,
+        "median_speedup": 1.0200288967108744,
+        "faster": 20
+      },
+      "m32n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.952995611931077,
+        "median_speedup": 1.0114511102301678,
+        "faster": 17
+      },
+      "m32n128": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.9819298905123628,
+        "median_speedup": 1.0208998486568985,
+        "faster": 23
+      },
+      "m64n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 0.9629757279428883,
+        "median_speedup": 0.9949411272536747,
+        "faster": 11
+      }
+    },
+    "shared_expert_gate": {
+      "reference": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 1.0,
+        "median_speedup": 1.0,
+        "faster": 0
+      },
+      "m16n32": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.2366521876861905,
+        "median_speedup": 2.352532036564648,
+        "faster": 27
+      },
+      "m16n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.0195797899735606,
+        "median_speedup": 2.279738306336735,
+        "faster": 27
+      },
+      "m32n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.2590635126690577,
+        "median_speedup": 2.30002717730876,
+        "faster": 27
+      },
+      "m32n128": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 1.685632892040332,
+        "median_speedup": 2.2302158231204015,
+        "faster": 27
+      },
+      "m64n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.2070074533740547,
+        "median_speedup": 2.277618024161606,
+        "faster": 27
+      }
+    },
+    "router_gate": {
+      "reference": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 1.0,
+        "median_speedup": 1.0,
+        "faster": 0
+      },
+      "m16n32": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.2122715164391606,
+        "median_speedup": 2.3019806460609127,
+        "faster": 27
+      },
+      "m16n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.2280901143409007,
+        "median_speedup": 2.2913286767765055,
+        "faster": 27
+      },
+      "m32n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.199982602820039,
+        "median_speedup": 2.271172694756783,
+        "faster": 27
+      },
+      "m32n128": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.188378316411443,
+        "median_speedup": 2.223523194745661,
+        "faster": 27
+      },
+      "m64n64": {
+        "checks": 153,
+        "exact": 153,
+        "eligible_fixtures": 27,
+        "min_speedup": 2.142796956413076,
+        "median_speedup": 2.2343626986577796,
+        "faster": 27
+      }
+    }
+  },
+  "rows": [
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 0,
+      "m": 128,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.776000916957855,
+        "m16n32": 17.775999754667282,
+        "m16n64": 17.771200090646744,
+        "m32n64": 17.951999604701996,
+        "m32n128": 18.44640001654625,
+        "m64n64": 18.433599919080734
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.2938794711814547,
+        "m16n64": 2.294499004511175,
+        "m32n64": 2.271390475425244,
+        "m32n128": 2.2105126680751885,
+        "m64n64": 2.212047624769721
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 0,
+      "m": 128,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.979200184345245,
+        "m16n32": 17.51520037651062,
+        "m16n64": 17.510399967432022,
+        "m32n64": 17.083200067281723,
+        "m32n128": 17.28000044822693,
+        "m64n64": 17.14400053024292
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0264912646079052,
+        "m16n64": 1.0267726732561882,
+        "m32n64": 1.052449196493318,
+        "m32n128": 1.0404629466424615,
+        "m64n64": 1.0487167305337508
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 0,
+      "m": 128,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.68319946527481,
+        "m16n32": 17.639999836683273,
+        "m16n64": 18.47359985113144,
+        "m32n64": 17.93920025229454,
+        "m32n128": 18.299199640750885,
+        "m64n64": 18.054400384426117
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.306303845914558,
+        "m16n64": 2.202234528901692,
+        "m32n64": 2.2678379689792005,
+        "m32n128": 2.22322288755605,
+        "m64n64": 2.2533675225441714
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 0,
+      "m": 128,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.692800611257553,
+        "m16n32": 18.60160008072853,
+        "m16n64": 17.70560070872307,
+        "m32n64": 17.707200348377228,
+        "m32n128": 18.04320067167282,
+        "m64n64": 18.12319979071617
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9511440163466096,
+        "m16n64": 0.99927705940758,
+        "m32n64": 0.9991867863447429,
+        "m32n128": 0.9805799388483561,
+        "m64n64": 0.9762514796267326
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 19,
+      "m": 128,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.58879911899567,
+        "m16n32": 17.57280007004738,
+        "m16n64": 17.841599881649017,
+        "m32n64": 18.449600040912628,
+        "m32n128": 18.241599947214127,
+        "m64n64": 18.297600001096725
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.309751374692914,
+        "m16n64": 2.2749528847322313,
+        "m32n64": 2.199982602820039,
+        "m32n128": 2.2250679346355486,
+        "m64n64": 2.2182580839324744
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 19,
+      "m": 128,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.230400443077087,
+        "m16n32": 17.569600045681,
+        "m16n64": 17.43999943137169,
+        "m32n64": 17.41439998149872,
+        "m32n128": 17.1424001455307,
+        "m64n64": 17.425599694252014
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9806939485405477,
+        "m16n64": 0.9879817089949231,
+        "m32n64": 0.9894340581003587,
+        "m32n128": 1.0051334875396274,
+        "m64n64": 0.9887981329423449
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 19,
+      "m": 128,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.615999698638916,
+        "m16n32": 17.446400225162506,
+        "m16n64": 17.550399899482727,
+        "m32n64": 17.443199455738068,
+        "m32n128": 18.132799863815308,
+        "m64n64": 18.403200060129166
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3280447068994485,
+        "m16n64": 2.3142492439637237,
+        "m32n64": 2.3284718954055177,
+        "m32n128": 2.239918821344832,
+        "m64n64": 2.2070074533740547
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 19,
+      "m": 128,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.801599949598312,
+        "m16n32": 18.326400220394135,
+        "m16n64": 17.64800027012825,
+        "m32n64": 18.543999642133713,
+        "m32n128": 18.159999698400497,
+        "m64n64": 18.17919984459877
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9713637013006073,
+        "m16n64": 1.008703517515809,
+        "m32n64": 0.959965503296894,
+        "m32n128": 0.9802643306853275,
+        "m64n64": 0.9792290145755427
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 39,
+      "m": 128,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.670399367809296,
+        "m16n32": 18.383999913930893,
+        "m16n64": 17.603199928998947,
+        "m32n64": 17.828800529241562,
+        "m32n128": 18.294399976730347,
+        "m64n64": 18.28159987926483
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.2122715164391606,
+        "m16n64": 2.3103980828400514,
+        "m32n64": 2.2811629588375575,
+        "m32n128": 2.2231064926720863,
+        "m64n64": 2.2246630292974556
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 39,
+      "m": 128,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.558399587869644,
+        "m16n32": 17.368000000715256,
+        "m16n64": 17.388799786567688,
+        "m32n64": 17.027200013399124,
+        "m32n128": 17.051200568675995,
+        "m64n64": 17.321600019931793
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0109626662336797,
+        "m16n64": 1.009753393183178,
+        "m32n64": 1.031197118378389,
+        "m32n128": 1.029745648533711,
+        "m64n64": 1.013670767577208
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 39,
+      "m": 128,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.65279960632324,
+        "m16n32": 17.099200189113617,
+        "m16n64": 17.428800463676453,
+        "m32n64": 17.85920038819313,
+        "m32n128": 17.972800135612488,
+        "m64n64": 17.825599759817123
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3774679023996264,
+        "m16n64": 2.332507030018972,
+        "m32n64": 2.2762944993438317,
+        "m32n128": 2.261906842538749,
+        "m64n64": 2.2805852343865434
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 0,
+      "layer": 39,
+      "m": 128,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.718400061130524,
+        "m16n32": 18.009600043296814,
+        "m16n64": 17.617599666118622,
+        "m32n64": 17.817600071430206,
+        "m32n128": 18.427199870347977,
+        "m64n64": 18.07839944958687
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.98383084680025,
+        "m16n64": 1.0057215737059662,
+        "m32n64": 0.9944324707086256,
+        "m32n128": 0.9615351320762514,
+        "m64n64": 0.980086766560268
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 0,
+      "m": 1,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.63680022954941,
+        "m16n32": 17.3055998980999,
+        "m16n64": 18.118400126695633,
+        "m32n64": 17.54400059580803,
+        "m32n128": 18.31040009856224,
+        "m64n64": 18.187199532985687
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.348187896913715,
+        "m16n64": 2.24284704749815,
+        "m32n64": 2.316279004188998,
+        "m32n128": 2.2193289065671626,
+        "m64n64": 2.2343626986577796
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 0,
+      "m": 1,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.710400372743607,
+        "m16n32": 17.548800259828568,
+        "m16n64": 17.35360026359558,
+        "m32n64": 17.865600436925888,
+        "m32n128": 17.38400012254715,
+        "m64n64": 17.977599799633026
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0092086131543112,
+        "m16n64": 1.0205605813046483,
+        "m32n64": 0.9913129108237805,
+        "m32n128": 1.018775900132048,
+        "m64n64": 0.9851370911652582
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 0,
+      "m": 1,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 39.67999964952469,
+        "m16n32": 17.740800231695175,
+        "m16n64": 17.283199727535248,
+        "m32n64": 17.56480038166046,
+        "m32n128": 17.791999876499176,
+        "m64n64": 17.846399545669556
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.2366521876861905,
+        "m16n64": 2.295871150890382,
+        "m32n64": 2.2590635126690577,
+        "m32n128": 2.2302158231204015,
+        "m64n64": 2.2234176449979275
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 0,
+      "m": 1,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.273600190877914,
+        "m16n32": 17.803199589252472,
+        "m16n64": 17.372800409793854,
+        "m32n64": 17.873600125312805,
+        "m32n128": 18.47040057182312,
+        "m64n64": 22.219199687242508
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0264222506334995,
+        "m16n64": 1.05185115582035,
+        "m32n64": 1.0223793786792077,
+        "m32n128": 0.9893450940503463,
+        "m64n64": 0.8224238698106656
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 19,
+      "m": 1,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.6128004193306,
+        "m16n32": 17.38400012254715,
+        "m16n64": 17.44000017642975,
+        "m32n64": 17.83199980854988,
+        "m32n128": 18.558400124311447,
+        "m64n64": 18.200000375509262
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3362172188813757,
+        "m16n64": 2.328715596816278,
+        "m32n64": 2.2775236011307065,
+        "m32n128": 2.188378316411443,
+        "m64n64": 2.2314725044720882
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 19,
+      "m": 1,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.852800339460373,
+        "m16n32": 17.398399859666824,
+        "m16n64": 17.444799840450287,
+        "m32n64": 17.607999593019485,
+        "m32n128": 17.336000502109528,
+        "m64n64": 17.91199967265129
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0261173719111345,
+        "m16n64": 1.0233880871515666,
+        "m32n64": 1.0139028141810007,
+        "m32n128": 1.0298107880931335,
+        "m64n64": 0.9966949902706114
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 19,
+      "m": 1,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 39.587199687957764,
+        "m16n32": 17.19999983906746,
+        "m16n64": 17.364799976348877,
+        "m32n64": 17.5135999917984,
+        "m32n128": 18.169599771499634,
+        "m64n64": 17.85760000348091
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.301581398741692,
+        "m16n64": 2.279738306336735,
+        "m32n64": 2.260369067838503,
+        "m32n128": 2.178760137031374,
+        "m64n64": 2.216826431336864
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 19,
+      "m": 1,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.247999995946884,
+        "m16n32": 17.559999972581863,
+        "m16n64": 17.43360012769699,
+        "m32n64": 18.011200428009033,
+        "m32n128": 18.07679980993271,
+        "m64n64": 22.42240011692047
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.039179955833671,
+        "m16n64": 1.0467143827026322,
+        "m32n64": 1.0131473506657338,
+        "m32n128": 1.0094707131690481,
+        "m64n64": 0.8138290236903102
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 39,
+      "m": 1,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.68320095539093,
+        "m16n32": 17.32800006866455,
+        "m16n64": 17.708799988031387,
+        "m32n64": 17.59200021624565,
+        "m32n128": 18.28319951891899,
+        "m64n64": 17.958400398492813
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3478301474017904,
+        "m16n64": 2.2973437490336415,
+        "m32n64": 2.3125966607152093,
+        "m32n128": 2.2251685714687404,
+        "m64n64": 2.2654134027886657
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 39,
+      "m": 1,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.552000284194946,
+        "m16n32": 17.59200021624565,
+        "m16n64": 17.214399576187134,
+        "m32n64": 17.609599977731705,
+        "m32n128": 17.585600167512894,
+        "m64n64": 18.12959983944893
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9977262430900969,
+        "m16n64": 1.0196115296681518,
+        "m32n64": 0.9967290742771218,
+        "m32n128": 0.9980893524816958,
+        "m64n64": 0.968140523763952
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 39,
+      "m": 1,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.52639901638031,
+        "m16n32": 17.124799638986588,
+        "m16n64": 17.548800259828568,
+        "m32n64": 17.483200132846832,
+        "m32n128": 17.78080016374588,
+        "m64n64": 17.718400061130524
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.366532740279032,
+        "m16n64": 2.3093543955338296,
+        "m32n64": 2.3180195106410015,
+        "m32n128": 2.2792224558606486,
+        "m64n64": 2.2872493496342536
+      }
+    },
+    {
+      "profile": "generate_128_b1",
+      "step": 1,
+      "layer": 39,
+      "m": 1,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.294400721788406,
+        "m16n32": 17.635200172662735,
+        "m16n64": 17.230400443077087,
+        "m32n64": 17.761600017547607,
+        "m32n128": 17.905599623918533,
+        "m64n64": 22.23839983344078
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0373798166548478,
+        "m16n64": 1.0617513378302719,
+        "m32n64": 1.0299973371607523,
+        "m32n128": 1.0217139389931689,
+        "m64n64": 0.8226491500651218
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 0,
+      "m": 256,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.67839980125427,
+        "m16n32": 17.744000256061554,
+        "m16n64": 17.83519983291626,
+        "m32n64": 18.44319999217987,
+        "m32n128": 18.20160001516342,
+        "m64n64": 18.009600043296814
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.292515735698215,
+        "m16n64": 2.280793048709165,
+        "m32n64": 2.205604223697752,
+        "m32n128": 2.2348804372893505,
+        "m64n64": 2.2587064511959998
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 0,
+      "m": 256,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.897599935531616,
+        "m16n32": 18.02399978041649,
+        "m16n64": 17.639999836683273,
+        "m32n64": 17.868799716234207,
+        "m32n128": 17.531200498342514,
+        "m64n64": 17.076800018548965
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.992987136794009,
+        "m16n64": 1.014603180342023,
+        "m32n64": 1.0016117601492418,
+        "m32n128": 1.0208998486568985,
+        "m64n64": 1.0480652063671818
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 0,
+      "m": 256,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.68640023469925,
+        "m16n32": 17.291200160980225,
+        "m16n64": 19.50879991054535,
+        "m32n64": 17.768000066280365,
+        "m32n128": 22.119999676942825,
+        "m64n64": 18.36960017681122
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3530119283745985,
+        "m16n64": 2.085540905707198,
+        "m32n64": 2.289869432852649,
+        "m32n128": 1.83934904289847,
+        "m64n64": 2.214876744353943
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 0,
+      "m": 256,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.694400250911713,
+        "m16n32": 24.192000180482864,
+        "m16n64": 22.281600534915924,
+        "m32n64": 17.64480024576187,
+        "m32n128": 18.081600219011307,
+        "m64n64": 17.945600301027298
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.7314153488303479,
+        "m16n64": 0.7941260872702599,
+        "m32n64": 1.0028110267307648,
+        "m32n128": 0.9785859678673525,
+        "m64n64": 0.9860021372424523
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 19,
+      "m": 256,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.590399503707886,
+        "m16n32": 17.62400045990944,
+        "m16n64": 17.628800123929977,
+        "m32n64": 17.872000485658646,
+        "m32n128": 18.36320012807846,
+        "m64n64": 18.297600001096725
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3031320043392953,
+        "m16n64": 2.302504947492654,
+        "m32n64": 2.271172694756783,
+        "m32n128": 2.210420799239816,
+        "m64n64": 2.218345548119697
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 19,
+      "m": 256,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.127999663352966,
+        "m16n32": 18.084800243377686,
+        "m16n64": 17.828799784183502,
+        "m32n64": 17.972800135612488,
+        "m32n128": 17.443200200796127,
+        "m64n64": 17.163200676441193
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9470936605796859,
+        "m16n64": 0.9606928043775421,
+        "m32n64": 0.952995611931077,
+        "m32n128": 0.9819298905123628,
+        "m64n64": 0.9979490414549226
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 19,
+      "m": 256,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.59839993715286,
+        "m16n32": 17.876800149679184,
+        "m16n64": 20.102399587631226,
+        "m32n64": 17.760000377893448,
+        "m32n128": 22.260800004005432,
+        "m64n64": 17.64480024576187
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.271010449142457,
+        "m16n64": 2.0195797899735606,
+        "m32n64": 2.2859458937673924,
+        "m32n128": 1.823761946104718,
+        "m64n64": 2.30087047581648
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 19,
+      "m": 256,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.760000377893448,
+        "m16n32": 24.25440028309822,
+        "m16n64": 22.47840017080307,
+        "m32n64": 17.695999890565872,
+        "m32n128": 18.268799781799316,
+        "m64n64": 18.881599605083466
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.7322382813261962,
+        "m16n64": 0.7900918322898132,
+        "m32n64": 1.0036166640892497,
+        "m32n128": 0.9721492703416252,
+        "m64n64": 0.9405982940720737
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 39,
+      "m": 256,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.52640050649643,
+        "m16n32": 17.52000004053116,
+        "m16n64": 17.630400508642197,
+        "m32n64": 17.633599787950516,
+        "m32n128": 18.112000077962875,
+        "m64n64": 17.955199629068375
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.313150708489826,
+        "m16n64": 2.2986659030593724,
+        "m32n64": 2.2982488541102732,
+        "m32n128": 2.237544187944515,
+        "m64n64": 2.2570843735363795
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 39,
+      "m": 256,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.19679981470108,
+        "m16n32": 18.166400492191315,
+        "m16n64": 17.553599923849106,
+        "m32n64": 17.5135999917984,
+        "m32n128": 17.347200214862823,
+        "m64n64": 17.456000298261642
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9466267036275563,
+        "m16n64": 0.979673678863829,
+        "m32n64": 0.981911190318057,
+        "m32n128": 0.9913299899523335,
+        "m64n64": 0.9851512099489151
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 39,
+      "m": 256,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.55040031671524,
+        "m16n32": 17.480000108480453,
+        "m16n64": 19.76799964904785,
+        "m32n64": 17.855999618768692,
+        "m32n128": 22.42399975657463,
+        "m64n64": 17.83519983291626
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3198169373604376,
+        "m16n64": 2.051315309420718,
+        "m32n64": 2.270967808158561,
+        "m32n128": 1.8083482321134978,
+        "m64n64": 2.273616258668226
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 0,
+      "layer": 39,
+      "m": 256,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.632000148296356,
+        "m16n32": 24.161600321531296,
+        "m16n64": 22.307199984788895,
+        "m32n64": 17.80799999833107,
+        "m32n128": 17.950399965047836,
+        "m64n64": 17.987199872732162
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.7297529929167742,
+        "m16n64": 0.790417450882203,
+        "m32n64": 0.9901168098578612,
+        "m32n128": 0.982262243884735,
+        "m64n64": 0.9802526392685348
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 0,
+      "m": 258,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.71359932422638,
+        "m16n32": 17.9967999458313,
+        "m16n64": 17.686399817466736,
+        "m32n64": 17.91520044207573,
+        "m32n128": 18.31040009856224,
+        "m64n64": 18.201599270105362
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.262268817054729,
+        "m16n64": 2.30197212233201,
+        "m32n64": 2.27257291682912,
+        "m32n128": 2.223523194745661,
+        "m64n64": 2.2368143985619513
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 0,
+      "m": 258,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.577599734067917,
+        "m16n32": 18.20640042424202,
+        "m16n64": 17.51839965581894,
+        "m32n64": 17.950399965047836,
+        "m32n128": 17.388799786567688,
+        "m64n64": 17.91200041770935
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9654626573335799,
+        "m16n64": 1.003379308579098,
+        "m32n64": 0.9792316476676944,
+        "m32n128": 1.010857560603238,
+        "m64n64": 0.9813309135862449
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 0,
+      "m": 258,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.57279974222183,
+        "m16n32": 17.38240048289299,
+        "m16n64": 19.945599883794785,
+        "m32n64": 17.668800055980682,
+        "m32n128": 22.598399966955185,
+        "m64n64": 17.999999970197678
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3341309954371283,
+        "m16n64": 2.0341729493524054,
+        "m32n64": 2.2962962744314046,
+        "m32n128": 1.7953837352002777,
+        "m64n64": 2.2540444338554217
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 0,
+      "m": 258,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 24.3648000061512,
+        "m16n32": 28.257599472999573,
+        "m16n64": 26.227200031280518,
+        "m32n64": 22.390399873256683,
+        "m32n128": 18.980799615383148,
+        "m64n64": 24.46720004081726
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.8622388476215758,
+        "m16n64": 0.9289897502246491,
+        "m32n64": 1.0881806552839979,
+        "m32n128": 1.2836550882927262,
+        "m64n64": 0.9958148037170076
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 19,
+      "m": 258,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.70560038089752,
+        "m16n32": 17.59520024061203,
+        "m16n64": 18.078400194644928,
+        "m32n64": 17.875200510025024,
+        "m32n128": 18.217600136995316,
+        "m64n64": 18.476799875497818
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3134491124996495,
+        "m16n64": 2.2516151840114196,
+        "m32n64": 2.277210840687825,
+        "m32n128": 2.2344106838877638,
+        "m64n64": 2.203065501341357
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 19,
+      "m": 258,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.852799594402313,
+        "m16n32": 18.241599947214127,
+        "m16n64": 17.8847998380661,
+        "m32n64": 17.734400182962418,
+        "m32n128": 17.534399777650833,
+        "m64n64": 18.539199978113174
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9786860607656737,
+        "m16n64": 0.9982107575173597,
+        "m32n64": 1.0066762568916001,
+        "m32n128": 1.0181585808917912,
+        "m64n64": 0.9629757279428883
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 19,
+      "m": 258,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.71680009365082,
+        "m16n32": 17.62399971485138,
+        "m16n64": 19.945599883794785,
+        "m32n64": 17.820800095796585,
+        "m32n128": 24.155200272798538,
+        "m64n64": 18.23680028319359
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.310304173424357,
+        "m16n64": 2.041392604427607,
+        "m32n64": 2.2847907992220136,
+        "m32n128": 1.685632892040332,
+        "m64n64": 2.2326723691312247
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 19,
+      "m": 258,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 24.403200298547745,
+        "m16n32": 28.249600529670715,
+        "m16n64": 25.436800718307495,
+        "m32n64": 22.16480001807213,
+        "m32n128": 19.547200202941895,
+        "m64n64": 24.291200190782547
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.863842314262707,
+        "m16n64": 0.9593659426275317,
+        "m32n64": 1.1009889680326703,
+        "m32n128": 1.248424329069644,
+        "m64n64": 1.0046107276250473
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 39,
+      "m": 258,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.672001242637634,
+        "m16n32": 17.684800177812576,
+        "m16n64": 17.75040030479431,
+        "m32n64": 17.91519969701767,
+        "m32n128": 18.268799781799316,
+        "m64n64": 18.980800360441208
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.2998281481102,
+        "m16n64": 2.2913286767765055,
+        "m32n64": 2.270251067835335,
+        "m32n128": 2.226309430746402,
+        "m64n64": 2.142796956413076
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 39,
+      "m": 258,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 32,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.80639961361885,
+        "m16n32": 18.20160001516342,
+        "m16n64": 17.734400182962418,
+        "m32n64": 17.85919964313507,
+        "m32n128": 17.70559996366501,
+        "m64n64": 18.1536003947258
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9782876010232432,
+        "m16n64": 1.0040598740252633,
+        "m32n64": 0.9970435388723303,
+        "m32n128": 1.0056930942843338,
+        "m64n64": 0.9808742743280929
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 39,
+      "m": 258,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.7136008143425,
+        "m16n32": 17.620799690485,
+        "m16n64": 19.782399386167526,
+        "m32n64": 17.908799648284912,
+        "m32n128": 23.073600232601166,
+        "m64n64": 17.840000241994858
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.310542173425154,
+        "m16n64": 2.0580719264423872,
+        "m32n64": 2.273385241553113,
+        "m32n128": 1.7645101069584024,
+        "m64n64": 2.2821524810579223
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 1,
+      "layer": 39,
+      "m": 258,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 24.407999962568283,
+        "m16n32": 28.21440100669861,
+        "m16n64": 24.796799570322037,
+        "m32n64": 22.142400592565536,
+        "m32n128": 18.65280047059059,
+        "m64n64": 24.44640025496483
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.8650901345300006,
+        "m16n64": 0.9843205730380187,
+        "m32n64": 1.1023195005677675,
+        "m32n128": 1.3085434544293642,
+        "m64n64": 0.9984292046274279
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 0,
+      "m": 4,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.561600029468536,
+        "m16n32": 17.684800177812576,
+        "m16n64": 17.75360032916069,
+        "m32n64": 17.86239966750145,
+        "m32n128": 18.144000321626663,
+        "m64n64": 18.331199884414673
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.293585430518875,
+        "m16n64": 2.2846971474763453,
+        "m32n64": 2.2707811259685133,
+        "m32n128": 2.2355378808675015,
+        "m64n64": 2.2127084034446822
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 0,
+      "m": 4,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 2
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.07680055499077,
+        "m16n32": 17.27840006351471,
+        "m16n64": 17.110399901866913,
+        "m32n64": 17.632000148296356,
+        "m32n128": 17.48640015721321,
+        "m64n64": 17.97119975090027
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0462080104952525,
+        "m16n64": 1.0564803078049867,
+        "m32n64": 1.0252268831076088,
+        "m32n128": 1.0337634042724348,
+        "m64n64": 1.0058761132008012
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 0,
+      "m": 4,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.62719941139221,
+        "m16n32": 17.110399901866913,
+        "m16n64": 17.416000366210938,
+        "m32n64": 17.67840012907982,
+        "m32n128": 18.083200603723526,
+        "m64n64": 18.185599893331528
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.374415539344547,
+        "m16n64": 2.33275141003176,
+        "m32n64": 2.2981264772123304,
+        "m32n128": 2.2466818956278476,
+        "m64n64": 2.2340313022222484
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 0,
+      "m": 4,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 16,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.556799948215485,
+        "m16n32": 17.64959990978241,
+        "m16n64": 17.529600113630295,
+        "m32n64": 18.01600009202957,
+        "m32n128": 18.827199935913086,
+        "m64n64": 22.08000048995018
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9947420926229897,
+        "m16n64": 1.0015516517438432,
+        "m32n64": 0.9745115374406974,
+        "m32n128": 0.9325231584079425,
+        "m64n64": 0.795144907546834
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 19,
+      "m": 4,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.540799498558044,
+        "m16n32": 17.670399695634842,
+        "m16n64": 18.041600286960602,
+        "m32n64": 18.01920011639595,
+        "m32n128": 18.513599783182144,
+        "m64n64": 18.139199912548065
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.294277446852146,
+        "m16n64": 2.2470733667599614,
+        "m32n64": 2.2498667663760137,
+        "m32n128": 2.18978480540481,
+        "m64n64": 2.2349827828135536
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 19,
+      "m": 4,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 2
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.871999740600586,
+        "m16n32": 17.28000044822693,
+        "m16n64": 17.351999878883362,
+        "m32n64": 17.499200254678726,
+        "m32n128": 17.158399522304535,
+        "m64n64": 18.092799931764603
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.034259217420009,
+        "m16n64": 1.0299677193030667,
+        "m32n64": 1.021303801344989,
+        "m32n128": 1.0415889732237804,
+        "m64n64": 0.9877962398303886
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 19,
+      "m": 4,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.60640037059784,
+        "m16n32": 16.90080016851425,
+        "m16n64": 17.156799882650375,
+        "m32n64": 17.52000004053116,
+        "m32n128": 17.892799526453018,
+        "m64n64": 17.819199711084366
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.402631826050846,
+        "m16n64": 2.366781722019187,
+        "m32n64": 2.317716910768156,
+        "m32n128": 2.269426889322973,
+        "m64n64": 2.278800452824982
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 19,
+      "m": 4,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 16,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.035200238227844,
+        "m16n32": 17.692799866199493,
+        "m16n64": 17.73120015859604,
+        "m32n64": 18.191999942064285,
+        "m32n128": 18.1487999856472,
+        "m64n64": 22.047999501228333
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.019352526147231,
+        "m16n64": 1.0171449240272903,
+        "m32n64": 0.9913808429894571,
+        "m32n128": 0.9937406469017678,
+        "m64n64": 0.8179971265521424
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 39,
+      "m": 4,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.58720022439957,
+        "m16n32": 17.56799966096878,
+        "m16n64": 18.003199994564056,
+        "m32n64": 17.83839985728264,
+        "m32n128": 18.07359978556633,
+        "m64n64": 18.07039976119995
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3102914963376886,
+        "m16n64": 2.25444366760657,
+        "m32n64": 2.275271355565538,
+        "m32n128": 2.245662220362582,
+        "m64n64": 2.246059896889874
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 39,
+      "m": 4,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 2
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.91360005736351,
+        "m16n32": 17.35680028796196,
+        "m16n64": 17.25439950823784,
+        "m32n64": 17.694399505853653,
+        "m32n128": 17.641599476337433,
+        "m64n64": 18.059200048446655
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0320796321997048,
+        "m16n64": 1.0382047806885975,
+        "m32n64": 1.0123881317044605,
+        "m32n128": 1.0154181360590864,
+        "m64n64": 0.991937627874294
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 39,
+      "m": 4,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.591999888420105,
+        "m16n32": 17.051199823617935,
+        "m16n64": 17.62080043554306,
+        "m32n64": 17.40799993276596,
+        "m32n128": 17.827200144529343,
+        "m64n64": 17.73120015859604
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3805949322226208,
+        "m16n64": 2.3036410880939124,
+        "m32n64": 2.3318014731845436,
+        "m32n128": 2.276969998616223,
+        "m64n64": 2.2892979338875272
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 2,
+      "layer": 39,
+      "m": 4,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 16,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.496000230312347,
+        "m16n32": 17.999999970197678,
+        "m16n64": 17.48960018157959,
+        "m32n64": 17.958399653434753,
+        "m32n128": 18.542400002479553,
+        "m64n64": 22.017600387334824
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9720000144044558,
+        "m16n64": 1.0003659345363136,
+        "m32n64": 0.9742516353324409,
+        "m32n128": 0.9435671880647987,
+        "m64n64": 0.7946370141396774
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 0,
+      "m": 2,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.563198924064636,
+        "m16n32": 17.83199980854988,
+        "m16n64": 17.93759986758232,
+        "m32n64": 17.907200008630753,
+        "m32n128": 18.158399313688278,
+        "m64n64": 18.033599853515625
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.274742000872828,
+        "m16n64": 2.2613504160817173,
+        "m32n64": 2.265189359839302,
+        "m32n128": 2.2338532281029324,
+        "m64n64": 2.2493123532491435
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 0,
+      "m": 2,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 2
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.10080036520958,
+        "m16n32": 17.374400049448013,
+        "m16n64": 17.32800006866455,
+        "m32n64": 17.801600694656372,
+        "m32n128": 17.85760000348091,
+        "m64n64": 18.300800025463104
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0418086560510988,
+        "m16n64": 1.0445983548870443,
+        "m32n64": 1.0168074588170612,
+        "m32n128": 1.0136188716110375,
+        "m64n64": 0.9890715345790757
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 0,
+      "m": 2,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.60639888048172,
+        "m16n32": 17.215999960899353,
+        "m16n64": 17.40799993276596,
+        "m32n64": 17.510399967432022,
+        "m32n128": 17.876800149679184,
+        "m64n64": 17.80320033431053
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3586430630057036,
+        "m16n64": 2.332628621169219,
+        "m32n64": 2.3189875134780733,
+        "m32n128": 2.271457897414065,
+        "m64n64": 2.280848281093855
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 0,
+      "m": 2,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 16,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.600000649690628,
+        "m16n32": 17.80480071902275,
+        "m16n64": 17.772799730300903,
+        "m32n64": 18.534400314092636,
+        "m32n128": 18.572799861431122,
+        "m64n64": 22.201599925756454
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9884974803950873,
+        "m16n64": 0.9902773292203552,
+        "m32n64": 0.9495856543202243,
+        "m32n128": 0.9476223714788076,
+        "m64n64": 0.792735690605458
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 19,
+      "m": 2,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.535999834537506,
+        "m16n32": 17.582400143146515,
+        "m16n64": 17.54240021109581,
+        "m32n64": 17.876800149679184,
+        "m32n128": 18.079999834299088,
+        "m64n64": 18.510399758815765
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.30548727730657,
+        "m16n64": 2.310744216683526,
+        "m32n64": 2.2675198858373413,
+        "m32n128": 2.242035409626373,
+        "m64n64": 2.18990407353206
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 19,
+      "m": 2,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 2
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.07520017027855,
+        "m16n32": 17.585600167512894,
+        "m16n64": 17.211199551820755,
+        "m32n64": 17.561600357294083,
+        "m32n128": 17.43360012769699,
+        "m64n64": 18.665599822998047
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0278409606781649,
+        "m16n64": 1.0501999070928436,
+        "m32n64": 1.0292456155780327,
+        "m32n128": 1.0368024985018578,
+        "m64n64": 0.9683696394266387
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 19,
+      "m": 2,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.57439863681793,
+        "m16n32": 17.236799746751785,
+        "m16n64": 17.25279986858368,
+        "m32n64": 17.91359931230545,
+        "m32n128": 17.80479997396469,
+        "m64n64": 17.814400047063828
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3539403620712154,
+        "m16n64": 2.3517573348023064,
+        "m32n64": 2.265005369911675,
+        "m32n128": 2.278846080615811,
+        "m64n64": 2.277618024161606
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 19,
+      "m": 2,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 16,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.614399641752243,
+        "m16n32": 17.975999414920807,
+        "m16n64": 17.69919991493225,
+        "m32n64": 18.28639954328537,
+        "m32n128": 18.28159987926483,
+        "m64n64": 22.297600656747818
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9798843021285135,
+        "m16n64": 0.9952088075400253,
+        "m32n64": 0.963251382540207,
+        "m32n128": 0.963504275231987,
+        "m64n64": 0.7899683877611146
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 39,
+      "m": 2,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.724800527095795,
+        "m16n32": 17.691200226545334,
+        "m16n64": 17.78080016374588,
+        "m32n64": 17.88799986243248,
+        "m32n128": 18.23679953813553,
+        "m64n64": 18.12959983944893
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3019806460609127,
+        "m16n64": 2.2903806438436627,
+        "m32n64": 2.276654787583271,
+        "m32n128": 2.233111157576466,
+        "m64n64": 2.246315466846712
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 39,
+      "m": 2,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 2
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.300800025463104,
+        "m16n32": 17.3567995429039,
+        "m16n64": 17.22400039434433,
+        "m32n64": 17.635200172662735,
+        "m32n128": 17.239999771118164,
+        "m64n64": 17.987200617790222
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.054387934839355,
+        "m16n64": 1.0625173947088593,
+        "m32n64": 1.0377426877088785,
+        "m32n128": 1.0615313380758902,
+        "m64n64": 1.0174345866450567
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 39,
+      "m": 2,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.68799912929535,
+        "m16n32": 17.161599546670914,
+        "m16n64": 17.374400049448013,
+        "m32n64": 17.53920018672943,
+        "m32n128": 17.88799986243248,
+        "m64n64": 17.80479997396469
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3708745224269143,
+        "m16n64": 2.341836208070276,
+        "m32n64": 2.3198320730771314,
+        "m32n128": 2.274597464345152,
+        "m64n64": 2.2852264102260023
+      }
+    },
+    {
+      "profile": "generate_128_b4",
+      "step": 64,
+      "layer": 39,
+      "m": 2,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 16,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 4
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.601600289344788,
+        "m16n32": 18.251200020313263,
+        "m16n64": 17.57119968533516,
+        "m32n64": 18.032000213861465,
+        "m32n128": 18.161599338054657,
+        "m64n64": 22.155199944972992
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9644078345398942,
+        "m16n64": 1.0017301382121906,
+        "m32n64": 0.976131326563216,
+        "m32n128": 0.9691657635274178,
+        "m64n64": 0.7944681308704951
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 0,
+      "m": 129,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.63680022954941,
+        "m16n32": 17.561600357294083,
+        "m16n64": 18.238400667905807,
+        "m32n64": 17.897600680589676,
+        "m32n128": 18.329600244760513,
+        "m64n64": 17.873600125312805
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3139576919407125,
+        "m16n64": 2.2280901143409007,
+        "m32n64": 2.2705166438103,
+        "m32n128": 2.2170041728632555,
+        "m64n64": 2.273565478954578
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 0,
+      "m": 129,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.089600652456284,
+        "m16n32": 17.97119975090027,
+        "m16n64": 17.734400182962418,
+        "m32n64": 17.8847998380661,
+        "m32n128": 17.496000230312347,
+        "m64n64": 18.63040030002594
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0065883693463529,
+        "m16n64": 1.0200288967108744,
+        "m32n64": 1.0114511102301678,
+        "m32n128": 1.0339277785968193,
+        "m64n64": 0.9709721938948943
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 0,
+      "m": 129,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.68640023469925,
+        "m16n32": 17.56799966096878,
+        "m16n64": 18.412800133228302,
+        "m32n64": 17.527999728918076,
+        "m32n128": 18.15680041909218,
+        "m64n64": 17.824000120162964
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3159381272697277,
+        "m16n64": 2.209680219212032,
+        "m32n64": 2.3212232350491164,
+        "m32n128": 2.24083535069961,
+        "m64n64": 2.2826750426619307
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 0,
+      "m": 129,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 33.715200424194336,
+        "m16n32": 20.577600598335266,
+        "m16n64": 18.382399529218674,
+        "m32n64": 18.396800011396408,
+        "m32n128": 18.240000307559967,
+        "m64n64": 23.977600038051605
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.6384417737664665,
+        "m16n64": 1.8341022547466832,
+        "m32n64": 1.8326665726272242,
+        "m32n128": 1.8484210447200669,
+        "m64n64": 1.4061123870066021
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 19,
+      "m": 129,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.5583992600441,
+        "m16n32": 17.390400171279907,
+        "m16n64": 17.59999990463257,
+        "m32n64": 17.825600504875183,
+        "m32n128": 18.227200210094452,
+        "m64n64": 18.006400018930435
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3322292104022964,
+        "m16n64": 2.3044545158985232,
+        "m32n64": 2.275289365368176,
+        "m32n128": 2.225157939373615,
+        "m64n64": 2.252443532155476
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 19,
+      "m": 129,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.251200020313263,
+        "m16n32": 17.921600490808487,
+        "m16n64": 17.85919964313507,
+        "m32n64": 17.958400398492813,
+        "m32n128": 17.601600289344788,
+        "m64n64": 18.343999981880188
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0183911883134444,
+        "m16n64": 1.0219494929790358,
+        "m32n64": 1.0163043264056537,
+        "m32n128": 1.036905719951027,
+        "m64n64": 0.9949411272536747
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 19,
+      "m": 129,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.622399747371674,
+        "m16n32": 17.17119961977005,
+        "m16n64": 17.774400115013123,
+        "m32n64": 17.451199889183044,
+        "m32n128": 18.251200020313263,
+        "m64n64": 18.10400038957596
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3657286996186975,
+        "m16n64": 2.285444205403029,
+        "m32n64": 2.3277711564435792,
+        "m32n128": 2.225738565253773,
+        "m64n64": 2.2438355541994746
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 19,
+      "m": 129,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 33.17440003156662,
+        "m16n32": 20.388800650835037,
+        "m16n64": 18.409600108861923,
+        "m32n64": 18.238399922847748,
+        "m32n128": 18.172799795866013,
+        "m64n64": 23.77759963274002
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.6270893320156101,
+        "m16n64": 1.802016330360011,
+        "m32n64": 1.8189314946432407,
+        "m32n128": 1.8254974689763106,
+        "m64n64": 1.395195500974282
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 39,
+      "m": 129,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.590399503707886,
+        "m16n32": 17.718400061130524,
+        "m16n64": 17.742400616407394,
+        "m32n64": 18.067200481891632,
+        "m32n128": 18.07360053062439,
+        "m64n64": 18.270400166511536
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.2908614414205757,
+        "m16n64": 2.2877625402151986,
+        "m32n64": 2.2466346982971035,
+        "m32n128": 2.2458391417321875,
+        "m64n64": 2.2216480828979033
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 39,
+      "m": 129,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.131200224161148,
+        "m16n32": 18.07039976119995,
+        "m16n64": 17.841599881649017,
+        "m32n64": 18.09759959578514,
+        "m32n128": 17.59679988026619,
+        "m64n64": 18.12639981508255
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0033646440457695,
+        "m16n64": 1.0162317474011957,
+        "m32n64": 1.0018566345331141,
+        "m32n128": 1.030369177778413,
+        "m64n64": 1.0002648297029508
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 39,
+      "m": 129,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.620799362659454,
+        "m16n32": 17.22399964928627,
+        "m16n64": 17.67200008034706,
+        "m32n64": 17.508800327777863,
+        "m32n128": 18.035199493169785,
+        "m64n64": 17.614400386810303
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.358383661738097,
+        "m16n64": 2.298596603552171,
+        "m32n64": 2.3200218519948628,
+        "m32n128": 2.252306628382081,
+        "m64n64": 2.306113093300433
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 1,
+      "layer": 39,
+      "m": 129,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 33.51359963417053,
+        "m16n32": 20.372799783945084,
+        "m16n64": 18.211200088262558,
+        "m32n64": 18.273600190877914,
+        "m32n128": 18.20959970355034,
+        "m64n64": 23.984000086784363
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.645016884747532,
+        "m16n64": 1.8402740880196382,
+        "m32n64": 1.8339899792105743,
+        "m32n128": 1.8404358239481982,
+        "m64n64": 1.3973315340603738
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 0,
+      "m": 65,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.593600273132324,
+        "m16n32": 17.569600045681,
+        "m16n64": 17.871999740600586,
+        "m32n64": 18.011199682950974,
+        "m32n128": 18.382399529218674,
+        "m64n64": 18.116800487041473
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3104453241729392,
+        "m16n64": 2.2713518835228106,
+        "m32n64": 2.2537976918637677,
+        "m32n128": 2.2082862582009017,
+        "m64n64": 2.2406605571534546
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 0,
+      "m": 65,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.41599941253662,
+        "m16n32": 17.78559982776642,
+        "m16n64": 17.40799993276596,
+        "m32n64": 17.80320033431053,
+        "m32n128": 17.655999958515167,
+        "m64n64": 18.12800019979477
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.035444381458872,
+        "m16n64": 1.0579043821038492,
+        "m32n64": 1.03442072586495,
+        "m32n128": 1.0430448264503376,
+        "m64n64": 1.0158869819929235
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 0,
+      "m": 65,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.62240123748779,
+        "m16n32": 17.238400131464005,
+        "m16n64": 17.892800271511078,
+        "m32n64": 17.577599734067917,
+        "m32n128": 17.931199818849564,
+        "m64n64": 17.563199996948242
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3565064581221007,
+        "m16n64": 2.2703210576919473,
+        "m32n64": 2.311032328194147,
+        "m32n128": 2.2654591799699246,
+        "m64n64": 2.3129271001039835
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 0,
+      "m": 65,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 31.331199407577515,
+        "m16n32": 18.404800444841385,
+        "m16n64": 17.790400236845016,
+        "m32n64": 18.318399786949158,
+        "m32n128": 18.273600190877914,
+        "m64n64": 22.443200647830963
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.7023384470522323,
+        "m16n64": 1.7611295412392503,
+        "m32n64": 1.710367705256616,
+        "m32n128": 1.7145608462648694,
+        "m64n64": 1.3960218909599036
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 19,
+      "m": 65,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.71840047836304,
+        "m16n32": 17.748799920082092,
+        "m16n64": 17.713599652051926,
+        "m32n64": 18.062400072813034,
+        "m32n128": 18.332799524068832,
+        "m64n64": 18.04959997534752
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.294149500907479,
+        "m16n64": 2.298708409255837,
+        "m32n64": 2.2543183804045572,
+        "m32n128": 2.2210683330117975,
+        "m64n64": 2.255917058216082
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 19,
+      "m": 65,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.622399866580963,
+        "m16n32": 17.607999593019485,
+        "m16n64": 17.54719987511635,
+        "m32n64": 17.83199980854988,
+        "m32n128": 17.476799339056015,
+        "m64n64": 18.46879944205284
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.057610194059956,
+        "m16n64": 1.0612747332404502,
+        "m32n64": 1.044324813061747,
+        "m32n128": 1.065549790055942,
+        "m64n64": 1.0083167519908403
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 19,
+      "m": 65,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.59839993715286,
+        "m16n32": 17.185600101947784,
+        "m16n64": 17.987199872732162,
+        "m32n64": 17.577599734067917,
+        "m32n128": 18.04800033569336,
+        "m64n64": 17.720000445842743
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.362349856642569,
+        "m16n64": 2.2570717079037035,
+        "m32n64": 2.3096668800841633,
+        "m32n128": 2.249468039783986,
+        "m64n64": 2.291106033616245
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 19,
+      "m": 65,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 30.819199979305267,
+        "m16n32": 18.033599853515625,
+        "m16n64": 17.686400562524796,
+        "m32n64": 18.185600638389587,
+        "m32n128": 18.3616004884243,
+        "m64n64": 22.356799989938736
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.7089876801994754,
+        "m16n64": 1.7425365817286296,
+        "m32n64": 1.694703441042596,
+        "m32n128": 1.6784593477422955,
+        "m64n64": 1.3785157085618192
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 39,
+      "m": 65,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.620799362659454,
+        "m16n32": 17.880000174045563,
+        "m16n64": 17.819200456142426,
+        "m32n64": 17.900799959897995,
+        "m32n128": 18.304000049829483,
+        "m64n64": 18.52800026535988
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.271856765506312,
+        "m16n64": 2.27960841804533,
+        "m32n64": 2.269216987713376,
+        "m32n128": 2.219230728369555,
+        "m64n64": 2.1924006250477275
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 39,
+      "m": 65,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.030399829149246,
+        "m16n32": 17.681600153446198,
+        "m16n64": 17.663999646902084,
+        "m32n64": 17.43199974298477,
+        "m32n128": 17.64480024576187,
+        "m64n64": 18.22880059480667
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.0197267030515373,
+        "m16n64": 1.0207427643552642,
+        "m32n64": 1.0343276786936215,
+        "m32n128": 1.021853439994595,
+        "m64n64": 0.9891160822882692
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 39,
+      "m": 65,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.55040031671524,
+        "m16n32": 17.313600331544876,
+        "m16n64": 17.54560023546219,
+        "m32n64": 17.630400508642197,
+        "m32n128": 18.25760006904602,
+        "m64n64": 17.795199900865555
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.342112532356057,
+        "m16n64": 2.3111435215967724,
+        "m32n64": 2.30002717730876,
+        "m32n128": 2.2210148192184627,
+        "m64n64": 2.2787268781815078
+      }
+    },
+    {
+      "profile": "mixed_128_8193",
+      "step": 64,
+      "layer": 39,
+      "m": 65,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 31.124798953533173,
+        "m16n32": 18.651199340820312,
+        "m16n64": 18.092800676822662,
+        "m32n64": 18.12480017542839,
+        "m32n128": 18.332799524068832,
+        "m64n64": 22.39999994635582
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 1.6687827085421225,
+        "m16n64": 1.7202864006236929,
+        "m32n64": 1.7172492194274644,
+        "m32n128": 1.697765740178958,
+        "m64n64": 1.3894999566103463
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 0,
+      "m": 192,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.724800527095795,
+        "m16n32": 17.497599869966507,
+        "m16n64": 17.532800137996674,
+        "m32n64": 17.881599813699722,
+        "m32n128": 18.407999724149704,
+        "m64n64": 18.905600160360336
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.327450669219912,
+        "m16n64": 2.3227778909563885,
+        "m32n64": 2.2774696308713436,
+        "m32n128": 2.2123425215868715,
+        "m64n64": 2.1541130766366314
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 0,
+      "m": 192,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.627199739217758,
+        "m16n32": 17.960000038146973,
+        "m16n64": 17.764800041913986,
+        "m32n64": 17.689599841833115,
+        "m32n128": 17.88799986243248,
+        "m64n64": 17.260800302028656
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9814699165800475,
+        "m16n64": 0.9922543286515144,
+        "m32n64": 0.9964724977855186,
+        "m32n128": 0.9854203865596823,
+        "m64n64": 1.021227256603278
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 0,
+      "m": 192,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.58399945497513,
+        "m16n32": 17.25119948387146,
+        "m16n64": 18.15520003437996,
+        "m32n64": 17.443200200796127,
+        "m32n128": 19.9535995721817,
+        "m64n64": 18.137600272893906
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.352532036564648,
+        "m16n64": 2.235392580534636,
+        "m32n64": 2.326637256225657,
+        "m32n128": 2.0339187076579046,
+        "m64n64": 2.2375616864611736
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 0,
+      "m": 192,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 18.027199804782867,
+        "m16n32": 22.382400184869766,
+        "m16n64": 20.16959935426712,
+        "m32n64": 18.006400018930435,
+        "m32n128": 18.41759979724884,
+        "m64n64": 18.039999902248383
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.8054185277666976,
+        "m16n64": 0.8937807582662269,
+        "m32n64": 1.0011551329433181,
+        "m32n128": 0.978802884373441,
+        "m64n64": 0.9992904602253396
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 19,
+      "m": 192,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.64960032701492,
+        "m16n32": 17.67200008034706,
+        "m16n64": 17.72800013422966,
+        "m32n64": 17.953599989414215,
+        "m32n128": 18.28479990363121,
+        "m64n64": 18.246400356292725
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3002263548097837,
+        "m16n64": 2.2929602898934816,
+        "m32n64": 2.264147599978985,
+        "m32n128": 2.2231361864092505,
+        "m64n64": 2.227814776244121
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 19,
+      "m": 192,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.377600073814392,
+        "m16n32": 18.427199870347977,
+        "m16n64": 17.740800231695175,
+        "m32n64": 17.950400710105896,
+        "m32n128": 17.347200214862823,
+        "m64n64": 17.27999970316887
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9430407330512249,
+        "m16n64": 0.9795274083954848,
+        "m32n64": 0.9680898133951392,
+        "m32n128": 1.001752436045877,
+        "m64n64": 1.0056481696945645
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 19,
+      "m": 192,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.566399693489075,
+        "m16n32": 17.528000473976135,
+        "m16n64": 17.894400656223297,
+        "m32n64": 17.468799650669098,
+        "m32n128": 20.027200132608414,
+        "m64n64": 17.950399965047836
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.3143769167349184,
+        "m16n64": 2.2669884548148267,
+        "m32n64": 2.322220215739625,
+        "m32n128": 2.025565202568611,
+        "m64n64": 2.2599162008912357
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 19,
+      "m": 192,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.83519983291626,
+        "m16n32": 22.331200540065765,
+        "m16n64": 20.3792005777359,
+        "m32n64": 18.191999942064285,
+        "m32n128": 18.23360025882721,
+        "m64n64": 18.20959970355034
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.7986673085899275,
+        "m16n64": 0.8751668037656521,
+        "m32n64": 0.9803869772271152,
+        "m32n128": 0.9781502051018105,
+        "m64n64": 0.9794394233410258
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 39,
+      "m": 192,
+      "projection": "router_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.58559983968735,
+        "m16n32": 17.712000012397766,
+        "m16n64": 17.608000338077545,
+        "m32n64": 17.70400032401085,
+        "m32n128": 18.321599811315536,
+        "m64n64": 18.10079962015152
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.2914182368608222,
+        "m16n64": 2.3049522410514967,
+        "m32n64": 2.2924536317729043,
+        "m32n128": 2.215177727799808,
+        "m64n64": 2.2421992780088913
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 39,
+      "m": 192,
+      "projection": "shared_down_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 64,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 5
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.478399723768234,
+        "m16n32": 17.840000241994858,
+        "m16n64": 18.351999670267105,
+        "m32n64": 17.550399899482727,
+        "m32n128": 17.228800058364868,
+        "m64n64": 17.14719980955124
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.9797309129304032,
+        "m16n64": 0.9523975609091674,
+        "m32n64": 0.9958975193655494,
+        "m32n128": 1.0144873505152892,
+        "m64n64": 1.0193151020513864
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 39,
+      "m": 192,
+      "projection": "shared_expert_gate",
+      "actual_config": {
+        "BLOCK_SIZE_M": 128,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 8,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 40.59839993715286,
+        "m16n32": 17.43680015206337,
+        "m16n64": 17.93600022792816,
+        "m32n64": 17.798399925231934,
+        "m32n128": 19.891200214624405,
+        "m64n64": 18.174400180578232
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 2.328317098498642,
+        "m16n64": 2.2635146867325,
+        "m32n64": 2.281014029783569,
+        "m32n128": 2.0410231408411503,
+        "m64n64": 2.2338233742942264
+      }
+    },
+    {
+      "profile": "prefill_16320_b1",
+      "step": 63,
+      "layer": 39,
+      "m": 192,
+      "projection": "shared_gate_up_proj",
+      "actual_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 32,
+        "BLOCK_SIZE_K": 64,
+        "GROUP_SIZE_M": 8,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "eligible": [
+        "reference",
+        "m16n32",
+        "m16n64",
+        "m32n64",
+        "m32n128",
+        "m64n64"
+      ],
+      "median_us": {
+        "reference": 17.892800271511078,
+        "m16n32": 22.329600155353546,
+        "m16n64": 20.40800005197525,
+        "m32n64": 18.23680028319359,
+        "m32n128": 18.68639960885048,
+        "m64n64": 18.105600029230118
+      },
+      "reference_over_candidate": {
+        "reference": 1.0,
+        "m16n32": 0.8013041051799246,
+        "m16n64": 0.8767542251049372,
+        "m32n64": 0.9811370412385593,
+        "m32n128": 0.9575306450706788,
+        "m64n64": 0.9882467436939129
+      }
+    }
+  ],
+  "gate_pass": true,
+  "report_sha256": "c4a4947124ecb14ffedbb5382db1f27a8367c749687e9b53ce3d7cc11c84a411",
+  "limitations": [
+    "same real captured input and actual loaded weights; direct same-kernel launch envelope, including allocation and host gaps",
+    "no complete shared/MoE path or full-model candidate timing; no Graph replay or exhaustive row coverage",
+    "repeated same-projection timing may favor cache residency"
+  ]
+}

@@ -1,0 +1,6026 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "comparison_count": 1092,
+  "reference_failures": [],
+  "reference_gate": true,
+  "rows": [
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 41.75199866294861,
+          "speedup": 3.4986397229451764
+        }
+      ],
+      "minimum_speedup": 3.4986397229451764
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 29.547199606895447,
+          "speedup": 4.943791729096934
+        }
+      ],
+      "minimum_speedup": 4.943791729096934
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.889599204063416,
+          "speedup": 3.0502489781153037
+        }
+      ],
+      "minimum_speedup": 3.0502489781153037
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 33.588799834251404,
+          "speedup": 4.348925884681032
+        }
+      ],
+      "minimum_speedup": 4.348925884681032
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 78.66560220718384,
+          "speedup": 1.8569132751291153
+        }
+      ],
+      "minimum_speedup": 1.8569132751291153
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.87519872188568,
+          "speedup": 3.0511664689502176
+        }
+      ],
+      "minimum_speedup": 3.0511664689502176
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 1,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 146.0752010345459,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.73279893398285,
+          "speedup": 3.5785448895392817
+        }
+      ],
+      "minimum_speedup": 3.5785448895392817
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.4736008644104,
+          "speedup": 4.517614784048312
+        }
+      ],
+      "minimum_speedup": 4.517614784048312
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 50.305598974227905,
+          "speedup": 2.82643696669111
+        }
+      ],
+      "minimum_speedup": 2.82643696669111
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.73119854927063,
+          "speedup": 3.57868903441138
+        }
+      ],
+      "minimum_speedup": 3.57868903441138
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.69440126419067,
+          "speedup": 1.7620256466961741
+        }
+      ],
+      "minimum_speedup": 1.7620256466961741
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.88160026073456,
+          "speedup": 2.969524907230301
+        }
+      ],
+      "minimum_speedup": 2.969524907230301
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 2,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 142.18560457229614,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.69919979572296,
+          "speedup": 3.5815735658131493
+        }
+      ],
+      "minimum_speedup": 3.5815735658131493
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.496000289916992,
+          "speedup": 4.514401932419809
+        }
+      ],
+      "minimum_speedup": 4.514401932419809
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 50.356799364089966,
+          "speedup": 2.823563180500514
+        }
+      ],
+      "minimum_speedup": 2.823563180500514
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.719998836517334,
+          "speedup": 3.5796981051664862
+        }
+      ],
+      "minimum_speedup": 3.5796981051664862
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.68959712982178,
+          "speedup": 1.7621305549900468
+        }
+      ],
+      "minimum_speedup": 1.7621305549900468
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.87999987602234,
+          "speedup": 2.9696241633346534
+        }
+      ],
+      "minimum_speedup": 2.9696241633346534
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 3,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 142.18560457229614,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.694398641586304,
+          "speedup": 3.5813214427560753
+        }
+      ],
+      "minimum_speedup": 3.5813214427560753
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.47839903831482,
+          "speedup": 4.516061977592589
+        }
+      ],
+      "minimum_speedup": 4.516061977592589
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 50.356799364089966,
+          "speedup": 2.8230229642790903
+        }
+      ],
+      "minimum_speedup": 2.8230229642790903
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.713600277900696,
+          "speedup": 3.5795898638665378
+        }
+      ],
+      "minimum_speedup": 3.5795898638665378
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.65919876098633,
+          "speedup": 1.7624573910493715
+        }
+      ],
+      "minimum_speedup": 1.7624573910493715
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.90239930152893,
+          "speedup": 2.967667655174911
+        }
+      ],
+      "minimum_speedup": 2.967667655174911
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 4,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 142.15840101242065,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.70400094985962,
+          "speedup": 3.5811807015705517
+        }
+      ],
+      "minimum_speedup": 3.5811807015705517
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.4767986536026,
+          "speedup": 4.517206579408685
+        }
+      ],
+      "minimum_speedup": 4.517206579408685
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 50.547200441360474,
+          "speedup": 2.812958991501947
+        }
+      ],
+      "minimum_speedup": 2.812958991501947
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.691200852394104,
+          "speedup": 3.5823356039427976
+        }
+      ],
+      "minimum_speedup": 3.5823356039427976
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.63679933547974,
+          "speedup": 1.7633041384148114
+        }
+      ],
+      "minimum_speedup": 1.7633041384148114
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.862398624420166,
+          "speedup": 2.970749608529438
+        }
+      ],
+      "minimum_speedup": 2.970749608529438
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 17,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 142.18720197677612,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.740800857543945,
+          "speedup": 3.585232324444311
+        }
+      ],
+      "minimum_speedup": 3.585232324444311
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.50399923324585,
+          "speedup": 4.522600536487223
+        }
+      ],
+      "minimum_speedup": 4.522600536487223
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.95680260658264,
+          "speedup": 2.742278136563379
+        }
+      ],
+      "minimum_speedup": 2.742278136563379
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.75679874420166,
+          "speedup": 3.583789649425704
+        }
+      ],
+      "minimum_speedup": 3.583789649425704
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.6656002998352,
+          "speedup": 1.7663043887874201
+        }
+      ],
+      "minimum_speedup": 1.7663043887874201
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.886401414871216,
+          "speedup": 2.9753750464432125
+        }
+      ],
+      "minimum_speedup": 2.9753750464432125
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 64,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 142.48000383377075,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.70080018043518,
+          "speedup": 3.5813886521349367
+        }
+      ],
+      "minimum_speedup": 3.5813886521349367
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.50399923324585,
+          "speedup": 4.513204631393016
+        }
+      ],
+      "minimum_speedup": 4.513204631393016
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.923197507858276,
+          "speedup": 2.738352067500629
+        }
+      ],
+      "minimum_speedup": 2.738352067500629
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.686399698257446,
+          "speedup": 3.582688183557508
+        }
+      ],
+      "minimum_speedup": 3.582688183557508
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.67200183868408,
+          "speedup": 1.7624949425601921
+        }
+      ],
+      "minimum_speedup": 1.7624949425601921
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.887998819351196,
+          "speedup": 2.969094527905636
+        }
+      ],
+      "minimum_speedup": 2.969094527905636
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 65,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 142.1839952468872,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.72640037536621,
+          "speedup": 3.6185911324018183
+        }
+      ],
+      "minimum_speedup": 3.6185911324018183
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.521600484848022,
+          "speedup": 4.560479097171627
+        }
+      ],
+      "minimum_speedup": 4.560479097171627
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.924800872802734,
+          "speedup": 2.768495934586048
+        }
+      ],
+      "minimum_speedup": 2.768495934586048
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.72479999065399,
+          "speedup": 3.618736913826254
+        }
+      ],
+      "minimum_speedup": 3.618736913826254
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.66239953041077,
+          "speedup": 1.782163696560347
+        }
+      ],
+      "minimum_speedup": 1.782163696560347
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.89440035820007,
+          "speedup": 3.001469880516672
+        }
+      ],
+      "minimum_speedup": 3.001469880516672
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 128,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 143.75360012054443,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.7487998008728,
+          "speedup": 3.6142978690733574
+        }
+      ],
+      "minimum_speedup": 3.6142978690733574
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.49920105934143,
+          "speedup": 4.560877659972044
+        }
+      ],
+      "minimum_speedup": 4.560877659972044
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.91680192947388,
+          "speedup": 2.7671966893045092
+        }
+      ],
+      "minimum_speedup": 2.7671966893045092
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.73439931869507,
+          "speedup": 3.615607757556411
+        }
+      ],
+      "minimum_speedup": 3.615607757556411
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.69919943809509,
+          "speedup": 1.780240738679492
+        }
+      ],
+      "minimum_speedup": 1.780240738679492
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.865599393844604,
+          "speedup": 3.0014040195429557
+        }
+      ],
+      "minimum_speedup": 3.0014040195429557
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 129,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 143.66400241851807,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.73119854927063,
+          "speedup": 3.611952313522075
+        }
+      ],
+      "minimum_speedup": 3.611952313522075
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.534400582313538,
+          "speedup": 4.550814090930613
+        }
+      ],
+      "minimum_speedup": 4.550814090930613
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.9599974155426,
+          "speedup": 2.7618783998652816
+        }
+      ],
+      "minimum_speedup": 2.7618783998652816
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.69759941101074,
+          "speedup": 3.6150093871731457
+        }
+      ],
+      "minimum_speedup": 3.6150093871731457
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.69919943809509,
+          "speedup": 1.7782976227555805
+        }
+      ],
+      "minimum_speedup": 1.7782976227555805
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.918400168418884,
+          "speedup": 2.994824410135939
+        }
+      ],
+      "minimum_speedup": 2.994824410135939
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 131,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 143.50719451904297,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.70879912376404,
+          "speedup": 3.606938484675319
+        }
+      ],
+      "minimum_speedup": 3.606938484675319
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.55359923839569,
+          "speedup": 4.539171416155323
+        }
+      ],
+      "minimum_speedup": 4.539171416155323
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.90399885177612,
+          "speedup": 2.7594636041196843
+        }
+      ],
+      "minimum_speedup": 2.7594636041196843
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.70080018043518,
+          "speedup": 3.6076652130132483
+        }
+      ],
+      "minimum_speedup": 3.6076652130132483
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.68000078201294,
+          "speedup": 1.77525030182793
+        }
+      ],
+      "minimum_speedup": 1.77525030182793
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.90720045566559,
+          "speedup": 2.989679930729657
+        }
+      ],
+      "minimum_speedup": 2.989679930729657
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 194,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 143.2271957397461,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.69919979572296,
+          "speedup": 3.6261890671917785
+        }
+      ],
+      "minimum_speedup": 3.6261890671917785
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.571200489997864,
+          "speedup": 4.559750723483573
+        }
+      ],
+      "minimum_speedup": 4.559750723483573
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.945602893829346,
+          "speedup": 2.7712991332441232
+        }
+      ],
+      "minimum_speedup": 2.7712991332441232
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.74719941616058,
+          "speedup": 3.621809998945036
+        }
+      ],
+      "minimum_speedup": 3.621809998945036
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.66080212593079,
+          "speedup": 1.7847182334086107
+        }
+      ],
+      "minimum_speedup": 1.7847182334086107
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.892799973487854,
+          "speedup": 3.00581307326369
+        }
+      ],
+      "minimum_speedup": 3.00581307326369
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 256,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 143.9568042755127,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.769598841667175,
+          "speedup": 3.6220230068456107
+        }
+      ],
+      "minimum_speedup": 3.6220230068456107
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 31.510400772094727,
+          "speedup": 4.571392252970169
+        }
+      ],
+      "minimum_speedup": 4.571392252970169
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 51.98240280151367,
+          "speedup": 2.7710608631839655
+        }
+      ],
+      "minimum_speedup": 2.7710608631839655
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 39.73439931869507,
+          "speedup": 3.625231649337281
+        }
+      ],
+      "minimum_speedup": 3.625231649337281
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 80.69760203361511,
+          "speedup": 1.7850146515820333
+        }
+      ],
+      "minimum_speedup": 1.7850146515820333
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 47.89600074291229,
+          "speedup": 3.0074828742116892
+        }
+      ],
+      "minimum_speedup": 3.0074828742116892
+    },
+    {
+      "n": 256,
+      "k": 8192,
+      "m": 258,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "final_down",
+          "exact": true,
+          "us": 144.04640197753906,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 41.82719886302948,
+          "speedup": 3.4937649266516653
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 41.76799952983856,
+          "speedup": 3.4990997869071134
+        }
+      ],
+      "minimum_speedup": 3.4937649266516653
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 29.53920066356659,
+          "speedup": 4.9471345562839755
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 29.447999596595764,
+          "speedup": 4.962999193713985
+        }
+      ],
+      "minimum_speedup": 4.9471345562839755
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.892799973487854,
+          "speedup": 3.05128120403553
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.892799973487854,
+          "speedup": 3.051615239353293
+        }
+      ],
+      "minimum_speedup": 3.05128120403553
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 33.535999059677124,
+          "speedup": 4.357538301086288
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 33.556801080703735,
+          "speedup": 4.355313782827643
+        }
+      ],
+      "minimum_speedup": 4.355313782827643
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 78.69439721107483,
+          "speedup": 1.8569860821955824
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 78.66880297660828,
+          "speedup": 1.857793594467829
+        }
+      ],
+      "minimum_speedup": 1.8569860821955824
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.93759882450104,
+          "speedup": 3.048429707602441
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.93280065059662,
+          "speedup": 3.04906861837157
+        }
+      ],
+      "minimum_speedup": 3.048429707602441
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 1,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 146.13440036773682,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 146.15039825439453,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.73279893398285,
+          "speedup": 3.5813234434296435
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.69919979572296,
+          "speedup": 3.5824599963320636
+        }
+      ],
+      "minimum_speedup": 3.5813234434296435
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 31.540799140930176,
+          "speedup": 4.5114901388371305
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 31.512001156806946,
+          "speedup": 4.513226387840819
+        }
+      ],
+      "minimum_speedup": 4.5114901388371305
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 51.93600058555603,
+          "speedup": 2.739833693219019
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 51.93279981613159,
+          "speedup": 2.7385543559774392
+        }
+      ],
+      "minimum_speedup": 2.7385543559774392
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.70080018043518,
+          "speedup": 3.584209981880253
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.70560133457184,
+          "speedup": 3.5818824139237826
+        }
+      ],
+      "minimum_speedup": 3.5818824139237826
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.66719770431519,
+          "speedup": 1.7639884407158126
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.67520260810852,
+          "speedup": 1.762881164927836
+        }
+      ],
+      "minimum_speedup": 1.762881164927836
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.96000123023987,
+          "speedup": 2.9669724905183754
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.89440035820007,
+          "speedup": 2.969466035505374
+        }
+      ],
+      "minimum_speedup": 2.9669724905183754
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 2,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 142.29600429534912,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 142.22079515457153,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.70400094985962,
+          "speedup": 3.5849283600346245
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.75679874420166,
+          "speedup": 3.5792820600160358
+        }
+      ],
+      "minimum_speedup": 3.5792820600160358
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 31.44800066947937,
+          "speedup": 4.526074662359444
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 31.489598751068115,
+          "speedup": 4.518977762584615
+        }
+      ],
+      "minimum_speedup": 4.518977762584615
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 51.972800493240356,
+          "speedup": 2.7386632558025386
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 51.9536018371582,
+          "speedup": 2.7389977109731944
+        }
+      ],
+      "minimum_speedup": 2.7386632558025386
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.766401052474976,
+          "speedup": 3.5793030107041766
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.69599902629852,
+          "speedup": 3.584764207962497
+        }
+      ],
+      "minimum_speedup": 3.5793030107041766
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.68159818649292,
+          "speedup": 1.7641693051616099
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.68320155143738,
+          "speedup": 1.7636979417341176
+        }
+      ],
+      "minimum_speedup": 1.7636979417341176
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.91199862957001,
+          "speedup": 2.970779827250776
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.93600142002106,
+          "speedup": 2.9685579166675216
+        }
+      ],
+      "minimum_speedup": 2.9685579166675216
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 3,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 142.3359990119934,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 142.30079650878906,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.739200472831726,
+          "speedup": 3.5801021773756823
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.72800076007843,
+          "speedup": 3.5817559799872547
+        }
+      ],
+      "minimum_speedup": 3.5801021773756823
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 31.47999942302704,
+          "speedup": 4.519390112691217
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 31.513598561286926,
+          "speedup": 4.5153841767266
+        }
+      ],
+      "minimum_speedup": 4.5153841767266
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 51.926398277282715,
+          "speedup": 2.7398472233764672
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 51.90879702568054,
+          "speedup": 2.741269542905258
+        }
+      ],
+      "minimum_speedup": 2.7398472233764672
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.75679874420166,
+          "speedup": 3.5785174519541285
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.70080018043518,
+          "speedup": 3.584209981880253
+        }
+      ],
+      "minimum_speedup": 3.5785174519541285
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.69279789924622,
+          "speedup": 1.7631114776512493
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.72479963302612,
+          "speedup": 1.762729730420204
+        }
+      ],
+      "minimum_speedup": 1.762729730420204
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.89440035820007,
+          "speedup": 2.970501709509247
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.889599204063416,
+          "speedup": 2.971334207434239
+        }
+      ],
+      "minimum_speedup": 2.970501709509247
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 4,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 142.2703981399536,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 142.29600429534912,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 41.55359864234924,
+          "speedup": 3.4267837924406055
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 41.68480038642883,
+          "speedup": 3.4121213707089204
+        }
+      ],
+      "minimum_speedup": 3.4121213707089204
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 31.543999910354614,
+          "speedup": 4.514176982940003
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 31.520000100135803,
+          "speedup": 4.512487239226134
+        }
+      ],
+      "minimum_speedup": 4.512487239226134
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 51.945602893829346,
+          "speedup": 2.7412368018179176
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 51.923197507858276,
+          "speedup": 2.739307382037538
+        }
+      ],
+      "minimum_speedup": 2.739307382037538
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.72800076007843,
+          "speedup": 3.5842528096272424
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.72800076007843,
+          "speedup": 3.5801851467742596
+        }
+      ],
+      "minimum_speedup": 3.5801851467742596
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.68640232086182,
+          "speedup": 1.7647979616060714
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.69279789924622,
+          "speedup": 1.7626554281816265
+        }
+      ],
+      "minimum_speedup": 1.7626554281816265
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.886401414871216,
+          "speedup": 2.9736040741821794
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.863999009132385,
+          "speedup": 2.9716196134203354
+        }
+      ],
+      "minimum_speedup": 2.9716196134203354
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 17,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 142.39519834518433,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 142.2335982322693,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 43.6271995306015,
+          "speedup": 3.268199796172639
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 43.33280026912689,
+          "speedup": 3.2912528993144807
+        }
+      ],
+      "minimum_speedup": 3.268199796172639
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 31.561601161956787,
+          "speedup": 4.517590976510994
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 31.52320086956024,
+          "speedup": 4.524261514917942
+        }
+      ],
+      "minimum_speedup": 4.517590976510994
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 52.03840136528015,
+          "speedup": 2.7399459028851987
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 52.019202709198,
+          "speedup": 2.7416645602674987
+        }
+      ],
+      "minimum_speedup": 2.7399459028851987
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.8032009601593,
+          "speedup": 3.582184376482977
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.73119854927063,
+          "speedup": 3.589602371152162
+        }
+      ],
+      "minimum_speedup": 3.582184376482977
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.70560097694397,
+          "speedup": 1.7666977618347444
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.6656002998352,
+          "speedup": 1.7680300399558369
+        }
+      ],
+      "minimum_speedup": 1.7666977618347444
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.89760112762451,
+          "speedup": 2.976817236286636
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.85600006580353,
+          "speedup": 2.9801739452748506
+        }
+      ],
+      "minimum_speedup": 2.976817236286636
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 64,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 142.58240461349487,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 142.6192045211792,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 44.760000705718994,
+          "speedup": 3.1853083874493606
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 44.52959895133972,
+          "speedup": 3.204771841189737
+        }
+      ],
+      "minimum_speedup": 3.1853083874493606
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 31.55680000782013,
+          "speedup": 4.518024819843409
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 31.508800387382507,
+          "speedup": 4.529122120303627
+        }
+      ],
+      "minimum_speedup": 4.518024819843409
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 52.019202709198,
+          "speedup": 2.740803361927654
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 51.99519991874695,
+          "speedup": 2.744622677511281
+        }
+      ],
+      "minimum_speedup": 2.740803361927654
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.688000082969666,
+          "speedup": 3.5923807037922644
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.75360095500946,
+          "speedup": 3.5897931606304625
+        }
+      ],
+      "minimum_speedup": 3.5897931606304625
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.70399761199951,
+          "speedup": 1.7666337466406654
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.7200014591217,
+          "speedup": 1.7679286699591488
+        }
+      ],
+      "minimum_speedup": 1.7666337466406654
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.889599204063416,
+          "speedup": 2.9771476069916374
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.9200005531311,
+          "speedup": 2.978030116266371
+        }
+      ],
+      "minimum_speedup": 2.9771476069916374
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 65,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 142.57440567016602,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 142.7072048187256,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 52.71199941635132,
+          "speedup": 2.724965811457453
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 52.57120132446289,
+          "speedup": 2.738990002702953
+        }
+      ],
+      "minimum_speedup": 2.724965811457453
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 33.774399757385254,
+          "speedup": 4.252877839278668
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 33.84320139884949,
+          "speedup": 4.254680080670003
+        }
+      ],
+      "minimum_speedup": 4.252877839278668
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 52.031999826431274,
+          "speedup": 2.7605780431709825
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 52.188801765441895,
+          "speedup": 2.7590592231825477
+        }
+      ],
+      "minimum_speedup": 2.7590592231825477
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.7024005651474,
+          "speedup": 3.617876859295379
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.739200472831726,
+          "speedup": 3.6234245567227825
+        }
+      ],
+      "minimum_speedup": 3.617876859295379
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.70880174636841,
+          "speedup": 1.7797116690508386
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.72479963302612,
+          "speedup": 1.7837392661533233
+        }
+      ],
+      "minimum_speedup": 1.7797116690508386
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.884801030159,
+          "speedup": 2.999665722170499
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.88160026073456,
+          "speedup": 3.007251095905187
+        }
+      ],
+      "minimum_speedup": 2.999665722170499
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 128,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 143.63839626312256,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 143.9919948577881,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 55.16480207443237,
+          "speedup": 2.6074597860340623
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 54.55039739608765,
+          "speedup": 2.6386754513038517
+        }
+      ],
+      "minimum_speedup": 2.6074597860340623
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 35.652801394462585,
+          "speedup": 4.034465662940903
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 35.59679985046387,
+          "speedup": 4.043644234105227
+        }
+      ],
+      "minimum_speedup": 4.034465662940903
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 53.9247989654541,
+          "speedup": 2.6674184377721875
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 53.96159887313843,
+          "speedup": 2.667467189145472
+        }
+      ],
+      "minimum_speedup": 2.6674184377721875
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.69919979572296,
+          "speedup": 3.623246910611725
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.73760008811951,
+          "speedup": 3.622282023794399
+        }
+      ],
+      "minimum_speedup": 3.622282023794399
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.65760135650635,
+          "speedup": 1.7833409448644335
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.65919876098633,
+          "speedup": 1.7845552234464803
+        }
+      ],
+      "minimum_speedup": 1.7833409448644335
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.87839949131012,
+          "speedup": 3.0042775978699465
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.92320132255554,
+          "speedup": 3.0035721841516216
+        }
+      ],
+      "minimum_speedup": 3.0035721841516216
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 129,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 143.84000301361084,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 143.94079446792603,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 54.85919713973999,
+          "speedup": 2.6221018908834415
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 54.32800054550171,
+          "speedup": 2.6492416776982655
+        }
+      ],
+      "minimum_speedup": 2.6221018908834415
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 35.652801394462585,
+          "speedup": 4.034645215138725
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 35.61440110206604,
+          "speedup": 4.041286638477483
+        }
+      ],
+      "minimum_speedup": 4.034645215138725
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 54.03040051460266,
+          "speedup": 2.6623234916347274
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 53.87359857559204,
+          "speedup": 2.6715869575559634
+        }
+      ],
+      "minimum_speedup": 2.6623234916347274
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 39.719998836517334,
+          "speedup": 3.6215107947136143
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 39.771199226379395,
+          "speedup": 3.6189002622705133
+        }
+      ],
+      "minimum_speedup": 3.6189002622705133
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.68000078201294,
+          "speedup": 1.7829251754857358
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.75680136680603,
+          "speedup": 1.782240020347275
+        }
+      ],
+      "minimum_speedup": 1.782240020347275
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.90720045566559,
+          "speedup": 3.002605102871299
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.88320064544678,
+          "speedup": 3.0058141763930597
+        }
+      ],
+      "minimum_speedup": 3.002605102871299
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 131,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 143.84640455245972,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 143.92800331115723,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 59.968000650405884,
+          "speedup": 2.3981057077947128
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 59.6127986907959,
+          "speedup": 2.4149982282423763
+        }
+      ],
+      "minimum_speedup": 2.3981057077947128
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 40.591999888420105,
+          "speedup": 3.542806588492348
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 41.44800007343292,
+          "speedup": 3.473383588201622
+        }
+      ],
+      "minimum_speedup": 3.473383588201622
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 57.520002126693726,
+          "speedup": 2.500166886781748
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 57.71840214729309,
+          "speedup": 2.494261758172966
+        }
+      ],
+      "minimum_speedup": 2.494261758172966
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 41.683200001716614,
+          "speedup": 3.45006152691859
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 41.72320067882538,
+          "speedup": 3.450473618432251
+        }
+      ],
+      "minimum_speedup": 3.45006152691859
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.71039915084839,
+          "speedup": 1.7817977132784844
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.76800107955933,
+          "speedup": 1.782448510481659
+        }
+      ],
+      "minimum_speedup": 1.7817977132784844
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.92639911174774,
+          "speedup": 3.0006344584633045
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.8736013174057,
+          "speedup": 3.0071855732002217
+        }
+      ],
+      "minimum_speedup": 3.0006344584633045
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 194,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 143.8096046447754,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 143.96480321884155,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 72.37280011177063,
+          "speedup": 1.9903610079968599
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 73.63200187683105,
+          "speedup": 1.9573663930577816
+        }
+      ],
+      "minimum_speedup": 1.9573663930577816
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 44.15999948978424,
+          "speedup": 3.2619565454329864
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 45.35039961338043,
+          "speedup": 3.1780272534743714
+        }
+      ],
+      "minimum_speedup": 3.1780272534743714
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 60.172802209854126,
+          "speedup": 2.393905453823608
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 60.28159856796265,
+          "speedup": 2.3908590573421424
+        }
+      ],
+      "minimum_speedup": 2.3908590573421424
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 41.75199866294861,
+          "speedup": 3.4500863190975704
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 41.74079895019531,
+          "speedup": 3.452852114767732
+        }
+      ],
+      "minimum_speedup": 3.4500863190975704
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.73279857635498,
+          "speedup": 1.7842562368971044
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.7695984840393,
+          "speedup": 1.7843942353601867
+        }
+      ],
+      "minimum_speedup": 1.7842562368971044
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.92479872703552,
+          "speedup": 3.005709010954242
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.91359901428223,
+          "speedup": 3.0080146115576802
+        }
+      ],
+      "minimum_speedup": 3.005709010954242
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 256,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 144.04799938201904,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 144.1248059272766,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 67.0799970626831,
+          "speedup": 2.148932714279063
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 66.93599820137024,
+          "speedup": 2.1523843684018793
+        }
+      ],
+      "minimum_speedup": 2.148932714279063
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 45.64799964427948,
+          "speedup": 3.157868938070933
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 45.86560130119324,
+          "speedup": 3.1411775301037523
+        }
+      ],
+      "minimum_speedup": 3.1411775301037523
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 62.44159936904907,
+          "speedup": 2.308563547672281
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 63.08799982070923,
+          "speedup": 2.2836672048796296
+        }
+      ],
+      "minimum_speedup": 2.2836672048796296
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 41.74560010433197,
+          "speedup": 3.4530681030211032
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 41.84480011463165,
+          "speedup": 3.4430083503165956
+        }
+      ],
+      "minimum_speedup": 3.4430083503165956
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 80.68959712982178,
+          "speedup": 1.786480603315184
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 80.68320155143738,
+          "speedup": 1.785650463066422
+        }
+      ],
+      "minimum_speedup": 1.785650463066422
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 47.89600074291229,
+          "speedup": 3.0096542075712804
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 47.889599204063416,
+          "speedup": 3.00841933544061
+        }
+      ],
+      "minimum_speedup": 3.00841933544061
+    },
+    {
+      "n": 272,
+      "k": 8192,
+      "m": 258,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_down",
+          "exact": true,
+          "us": 144.15040016174316,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_down",
+          "exact": true,
+          "us": 144.07199621200562,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.468800067901611,
+          "speedup": 1.8876706300857649
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.49600064754486,
+          "speedup": 1.7948372902120262
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.52799940109253,
+          "speedup": 1.839258227690673
+        }
+      ],
+      "minimum_speedup": 1.7948372902120262
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.547199547290802,
+          "speedup": 1.8781517199947975
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.699200332164764,
+          "speedup": 1.7716061469946291
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.667200088500977,
+          "speedup": 1.8229166983701854
+        }
+      ],
+      "minimum_speedup": 1.7716061469946291
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.699200332164764,
+          "speedup": 1.8599673201838915
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.97760021686554,
+          "speedup": 1.74073699641106
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.68640023469925,
+          "speedup": 1.8206854492249192
+        }
+      ],
+      "minimum_speedup": 1.74073699641106
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.11039936542511,
+          "speedup": 1.8124938375837742
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.918399393558502,
+          "speedup": 1.7472108296653164
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.928000211715698,
+          "speedup": 1.7930688271229571
+        }
+      ],
+      "minimum_speedup": 1.7472108296653164
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.283200681209564,
+          "speedup": 1.793259208832492
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.06079936027527,
+          "speedup": 1.7317195232607983
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.279999911785126,
+          "speedup": 1.7542998042254678
+        }
+      ],
+      "minimum_speedup": 1.7317195232607983
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.401601195335388,
+          "speedup": 1.1495338166402158
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.468799471855164,
+          "speedup": 1.09203419038649
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.441598892211914,
+          "speedup": 1.122570982234059
+        }
+      ],
+      "minimum_speedup": 1.09203419038649
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 1,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 29.199999570846558,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 27.81279981136322,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 28.56000065803528,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.596799552440643,
+          "speedup": 1.8516619398318594
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.52640050649643,
+          "speedup": 1.766075846931036
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.468800067901611,
+          "speedup": 1.8624328287930876
+        }
+      ],
+      "minimum_speedup": 1.766075846931036
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.76160043478012,
+          "speedup": 1.8323012459263501
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.646399557590485,
+          "speedup": 1.7525310422613225
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.635199844837189,
+          "speedup": 1.8426116298097566
+        }
+      ],
+      "minimum_speedup": 1.7525310422613225
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.780800580978394,
+          "speedup": 1.8300719260879468
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.68640023469925,
+          "speedup": 1.7480620482731728
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.716800093650818,
+          "speedup": 1.833044951696945
+        }
+      ],
+      "minimum_speedup": 1.7480620482731728
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.985600650310516,
+          "speedup": 1.8066258970306461
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.905599296092987,
+          "speedup": 1.7239715658520787
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.040000319480896,
+          "speedup": 1.7961097565258073
+        }
+      ],
+      "minimum_speedup": 1.7239715658520787
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.043199598789215,
+          "speedup": 1.800139675169316
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.172799468040466,
+          "speedup": 1.6954888347245125
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.990400314331055,
+          "speedup": 1.8016810400097811
+        }
+      ],
+      "minimum_speedup": 1.6954888347245125
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.436800718307495,
+          "speedup": 1.1353629111720511
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.460800528526306,
+          "speedup": 1.0769810985942432
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.356799364089966,
+          "speedup": 1.1361686723481577
+        }
+      ],
+      "minimum_speedup": 1.0769810985942432
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 2,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 28.880000114440918,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 27.420800924301147,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 28.809601068496704,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.454399585723877,
+          "speedup": 1.8104359812374027
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.542399883270264,
+          "speedup": 1.7656990269145898
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.960000455379486,
+          "speedup": 1.7344361063715066
+        }
+      ],
+      "minimum_speedup": 1.7344361063715066
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.539200603961945,
+          "speedup": 1.8005560125970195
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.491199493408203,
+          "speedup": 1.7715348873717196
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.745599567890167,
+          "speedup": 1.7580531581640537
+        }
+      ],
+      "minimum_speedup": 1.7580531581640537
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.724800527095795,
+          "speedup": 1.7793040382422187
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.6031996011734,
+          "speedup": 1.7588187712309942
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.03199988603592,
+          "speedup": 1.7266467841998243
+        }
+      ],
+      "minimum_speedup": 1.7266467841998243
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.089600324630737,
+          "speedup": 1.738961845782024
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.103999316692352,
+          "speedup": 1.7041232932344894
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.043199598789215,
+          "speedup": 1.7254414169106895
+        }
+      ],
+      "minimum_speedup": 1.7041232932344894
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.97599983215332,
+          "speedup": 1.751327076387666
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.936000645160675,
+          "speedup": 1.7220883056465917
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.124799847602844,
+          "speedup": 1.7167097458038272
+        }
+      ],
+      "minimum_speedup": 1.7167097458038272
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.414401292800903,
+          "speedup": 1.100919150369304
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.302401185035706,
+          "speedup": 1.0846085377081975
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.433599948883057,
+          "speedup": 1.0883870589751703
+        }
+      ],
+      "minimum_speedup": 1.0846085377081975
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 3,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 27.979201078414917,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 27.44320034980774,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 27.68160104751587,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.57919979095459,
+          "speedup": 1.7627605637251527
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.742400288581848,
+          "speedup": 1.7442830008975303
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.806399285793304,
+          "speedup": 1.7379290775060465
+        }
+      ],
+      "minimum_speedup": 1.7379290775060465
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.49919992685318,
+          "speedup": 1.7718591369551817
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.76319932937622,
+          "speedup": 1.7419814748852958
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.726399421691895,
+          "speedup": 1.7467698862818046
+        }
+      ],
+      "minimum_speedup": 1.7419814748852958
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.614399313926697,
+          "speedup": 1.758786774550834
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.84160029888153,
+          "speedup": 1.7333603107406013
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.768000483512878,
+          "speedup": 1.7421613449450497
+        }
+      ],
+      "minimum_speedup": 1.7333603107406013
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.783999860286713,
+          "speedup": 1.7398884470967706
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.337600350379944,
+          "speedup": 1.6807364991064375
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.913599729537964,
+          "speedup": 1.7262216843661031
+        }
+      ],
+      "minimum_speedup": 1.6807364991064375
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.956799685955048,
+          "speedup": 1.7210467980031054
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.094399988651276,
+          "speedup": 1.706133887318579
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.29280000925064,
+          "speedup": 1.6860454258233077
+        }
+      ],
+      "minimum_speedup": 1.6860454258233077
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.299200415611267,
+          "speedup": 1.0855046228632503
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.297600030899048,
+          "speedup": 1.0854468875766246
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.313600897789,
+          "speedup": 1.085203209151108
+        }
+      ],
+      "minimum_speedup": 1.085203209151108
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 4,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 27.462399005889893,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 27.459201216697693,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 27.47040092945099,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.694400668144226,
+          "speedup": 1.6156589792917695
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.60799926519394,
+          "speedup": 1.6240903135669218
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.695999562740326,
+          "speedup": 1.6172273605301684
+        }
+      ],
+      "minimum_speedup": 1.6156589792917695
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.680000185966492,
+          "speedup": 1.6171427974078822
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.73919951915741,
+          "speedup": 1.6105520734969465
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.811200439929962,
+          "speedup": 1.6054441938278063
+        }
+      ],
+      "minimum_speedup": 1.6054441938278063
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.488000214099884,
+          "speedup": 1.6371900189545308
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.596799552440643,
+          "speedup": 1.62525653647927
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.806399285793304,
+          "speedup": 1.605931843474826
+        }
+      ],
+      "minimum_speedup": 1.605931843474826
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.558399260044098,
+          "speedup": 1.6297820193629673
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.908800065517426,
+          "speedup": 1.5933822988765214
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.807999670505524,
+          "speedup": 1.6057692606797391
+        }
+      ],
+      "minimum_speedup": 1.5933822988765214
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.775999426841736,
+          "speedup": 1.6073022493235631
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.156800091266632,
+          "speedup": 1.5689245566925782
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.13440066576004,
+          "speedup": 1.573284342541611
+        }
+      ],
+      "minimum_speedup": 1.5689245566925782
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 21.1216002702713,
+          "speedup": 1.2005150670226308
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 21.086399257183075,
+          "speedup": 1.2021398301147148
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 21.212799847126007,
+          "speedup": 1.196635999333786
+        }
+      ],
+      "minimum_speedup": 1.196635999333786
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 17,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.356799364089966,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.34880042076111,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.383999943733215,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.569600462913513,
+          "speedup": 1.1197204558475016
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.884800255298615,
+          "speedup": 1.100624487047928
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.643200278282166,
+          "speedup": 1.112918073525425
+        }
+      ],
+      "minimum_speedup": 1.100624487047928
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.566399693489075,
+          "speedup": 1.1199506932222039
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.731200575828552,
+          "speedup": 1.1113710011243692
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.715199708938599,
+          "speedup": 1.1078192221493584
+        }
+      ],
+      "minimum_speedup": 1.1078192221493584
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.574400126934052,
+          "speedup": 1.1193753843236425
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.596799552440643,
+          "speedup": 1.1209479274298295
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.55200070142746,
+          "speedup": 1.1194444143691569
+        }
+      ],
+      "minimum_speedup": 1.1193753843236425
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.411199629306793,
+          "speedup": 1.1312292713764014
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.600000321865082,
+          "speedup": 1.1207179341106963
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.600000321865082,
+          "speedup": 1.1159999973254326
+        }
+      ],
+      "minimum_speedup": 1.1159999973254326
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.479999780654907,
+          "speedup": 1.1262015745945595
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.585599839687347,
+          "speedup": 1.1217534334692345
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.801599621772766,
+          "speedup": 1.101761893364883
+        }
+      ],
+      "minimum_speedup": 1.101761893364883
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.627199411392212,
+          "speedup": 1.1155933746508613
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.982399880886078,
+          "speedup": 1.093903310087718
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.716800093650818,
+          "speedup": 1.1077064169385986
+        }
+      ],
+      "minimum_speedup": 1.093903310087718
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 64,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.43360012769699,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.483200132846832,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.40960031747818,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.63200056552887,
+          "speedup": 1.1126918386213451
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.697599947452545,
+          "speedup": 1.1113036323289207
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.724800527095795,
+          "speedup": 1.112026787368393
+        }
+      ],
+      "minimum_speedup": 1.1113036323289207
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.827199816703796,
+          "speedup": 1.0989688417423829
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.881599485874176,
+          "speedup": 1.0984283954501242
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.916800498962402,
+          "speedup": 1.0986127151179077
+        }
+      ],
+      "minimum_speedup": 1.0984283954501242
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.529599785804749,
+          "speedup": 1.1200288282050461
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.828800201416016,
+          "speedup": 1.1020923644541112
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.008000075817108,
+          "speedup": 1.0923537811929065
+        }
+      ],
+      "minimum_speedup": 1.0923537811929065
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.035200655460358,
+          "speedup": 1.084713551411987
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.910400450229645,
+          "speedup": 1.0964400233055414
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.943999588489532,
+          "speedup": 1.0967385764848567
+        }
+      ],
+      "minimum_speedup": 1.084713551411987
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.291200160980225,
+          "speedup": 1.005922046396703
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.42560064792633,
+          "speedup": 1.062049432125493
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.292800545692444,
+          "speedup": 1.0111953449038613
+        }
+      ],
+      "minimum_speedup": 1.005922046396703
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.3711998462677,
+          "speedup": 0.6855647173165506
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.33920109272003,
+          "speedup": 0.6884510595506576
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.42240023612976,
+          "speedup": 0.6878343212968484
+        }
+      ],
+      "minimum_speedup": 0.6855647173165506
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 65,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.393599450588226,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.444799840450287,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.48639941215515,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.769599378108978,
+          "speedup": 0.9921875110733938
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.908800065517426,
+          "speedup": 0.9864226226242165
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.747199952602386,
+          "speedup": 1.0048770946596381
+        }
+      ],
+      "minimum_speedup": 0.9864226226242165
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.675200521945953,
+          "speedup": 0.9981626414083095
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.0303995013237,
+          "speedup": 0.9789400621073844
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.798400342464447,
+          "speedup": 1.0016204295609739
+        }
+      ],
+      "minimum_speedup": 0.9789400621073844
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.760000050067902,
+          "speedup": 0.9927918469469214
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.681600570678711,
+          "speedup": 1.0007141944919984
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.756799280643463,
+          "speedup": 1.0042649052992993
+        }
+      ],
+      "minimum_speedup": 0.9927918469469214
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.548799932003021,
+          "speedup": 1.006276987678424
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.609599649906158,
+          "speedup": 1.0053300940057324
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.900799632072449,
+          "speedup": 0.9951701111608208
+        }
+      ],
+      "minimum_speedup": 0.9951701111608208
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.571199357509613,
+          "speedup": 1.0048294417375503
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.488000214099884,
+          "speedup": 1.013223144789582
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.545600652694702,
+          "speedup": 1.017908596195189
+        }
+      ],
+      "minimum_speedup": 1.0048294417375503
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.505599975585938,
+          "speedup": 1.0090805632949542
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.638400614261627,
+          "speedup": 1.003478595446696
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.780800580978394,
+          "speedup": 1.0027375009395376
+        }
+      ],
+      "minimum_speedup": 1.0027375009395376
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 128,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.646399557590485,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.692800283432007,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.824000537395477,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.05760008096695,
+          "speedup": 1.836986813285322
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.985600650310516,
+          "speedup": 1.8441597519704729
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.011199355125427,
+          "speedup": 1.8436094628408142
+        }
+      ],
+      "minimum_speedup": 1.836986813285322
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.97760021686554,
+          "speedup": 1.8461846085376892
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.023999452590942,
+          "speedup": 1.8397405352887108
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.009600460529327,
+          "speedup": 1.8437935859371226
+        }
+      ],
+      "minimum_speedup": 1.8397405352887108
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.900799632072449,
+          "speedup": 1.8551016479855487
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.89760035276413,
+          "speedup": 1.8543679974474863
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.00160002708435,
+          "speedup": 1.844715440492017
+        }
+      ],
+      "minimum_speedup": 1.844715440492017
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.761599481105804,
+          "speedup": 1.7598320276651531
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.308799386024475,
+          "speedup": 1.8076132174167288
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.390400171279907,
+          "speedup": 1.697396169829913
+        }
+      ],
+      "minimum_speedup": 1.697396169829913
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.531199753284454,
+          "speedup": 1.6825773487761018
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.43679940700531,
+          "speedup": 1.6906773222688996
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.441600561141968,
+          "speedup": 1.6924134077639545
+        }
+      ],
+      "minimum_speedup": 1.6825773487761018
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.415998697280884,
+          "speedup": 1.1605917970440165
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.220799446105957,
+          "speedup": 1.1688765613227747
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.42400062084198,
+          "speedup": 1.161044600445042
+        }
+      ],
+      "minimum_speedup": 1.1605917970440165
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 129,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 29.497599601745605,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 29.48000133037567,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 29.518398642539978,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.92479944229126,
+          "speedup": 1.8520045752989254
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.937599539756775,
+          "speedup": 1.8451962509239832
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.009600460529327,
+          "speedup": 1.8422944972947808
+        }
+      ],
+      "minimum_speedup": 1.8422944972947808
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.787200629711151,
+          "speedup": 1.8681463623345869
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.012799739837646,
+          "speedup": 1.8365307377400053
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.047999262809753,
+          "speedup": 1.8378863526416414
+        }
+      ],
+      "minimum_speedup": 1.8365307377400053
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.806399285793304,
+          "speedup": 1.8658772877102463
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.167999804019928,
+          "speedup": 1.818901489111544
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.147199273109436,
+          "speedup": 1.8265953329404527
+        }
+      ],
+      "minimum_speedup": 1.818901489111544
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.335999965667725,
+          "speedup": 1.8053869668109837
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.123199462890625,
+          "speedup": 1.8239555360691808
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.096000373363495,
+          "speedup": 1.8324054515511843
+        }
+      ],
+      "minimum_speedup": 1.8053869668109837
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.417599260807037,
+          "speedup": 1.693275920878814
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.35199934244156,
+          "speedup": 1.7984344485116655
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.46080070734024,
+          "speedup": 1.689177909230829
+        }
+      ],
+      "minimum_speedup": 1.689177909230829
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.307199358940125,
+          "speedup": 1.1653917531345657
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 24.672000110149384,
+          "speedup": 1.1919584463437707
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.300800800323486,
+          "speedup": 1.165749616587
+        }
+      ],
+      "minimum_speedup": 1.1653917531345657
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 131,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 29.492801427841187,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 29.407998919487,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 29.494398832321167,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.945599973201752,
+          "speedup": 1.1888420527934491
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.087999939918518,
+          "speedup": 1.1854799076068725
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.03199988603592,
+          "speedup": 1.1761476761596197
+        }
+      ],
+      "minimum_speedup": 1.1761476761596197
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.45920032262802,
+          "speedup": 1.0857770948761811
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.534400522708893,
+          "speedup": 1.0876904891988595
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.479999363422394,
+          "speedup": 1.078718541009182
+        }
+      ],
+      "minimum_speedup": 1.078718541009182
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.838399529457092,
+          "speedup": 1.1968885978603758
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.147199273109436,
+          "speedup": 1.181133666574322
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.038399934768677,
+          "speedup": 1.1756783399119295
+        }
+      ],
+      "minimum_speedup": 1.1756783399119295
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 19.070400297641754,
+          "speedup": 0.9940430986919837
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.49120056629181,
+          "speedup": 1.0903768789381219
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 18.97120028734207,
+          "speedup": 0.9939275915363932
+        }
+      ],
+      "minimum_speedup": 0.9939275915363932
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 18.775999546051025,
+          "speedup": 1.0096293280509445
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.988799512386322,
+          "speedup": 1.0602153117122577
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 18.848000466823578,
+          "speedup": 1.0004243921440334
+        }
+      ],
+      "minimum_speedup": 1.0004243921440334
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 25.337600708007812,
+          "speedup": 0.7481687008814983
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.363200902938843,
+          "speedup": 0.7519555893335251
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 25.324800610542297,
+          "speedup": 0.7445665496099896
+        }
+      ],
+      "minimum_speedup": 0.7445665496099896
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 194,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 18.956799805164337,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 19.072000682353973,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 18.855999410152435,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.937599539756775,
+          "speedup": 0.9755044671882921
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.198399662971497,
+          "speedup": 0.9944686392479064
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.140800714492798,
+          "speedup": 0.9796787417322969
+        }
+      ],
+      "minimum_speedup": 0.9755044671882921
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.43199974298477,
+          "speedup": 0.8918769949814578
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.521600425243378,
+          "speedup": 0.9193680987965605
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.427200078964233,
+          "speedup": 0.9073631600530679
+        }
+      ],
+      "minimum_speedup": 0.8918769949814578
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.768000483512878,
+          "speedup": 0.9859968969145487
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.94880074262619,
+          "speedup": 1.0100320852197489
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.875199437141418,
+          "speedup": 0.9960693342554572
+        }
+      ],
+      "minimum_speedup": 0.9859968969145487
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.740799903869629,
+          "speedup": 0.987700729457133
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.089600324630737,
+          "speedup": 1.001193326484865
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.043199598789215,
+          "speedup": 0.9856387584755512
+        }
+      ],
+      "minimum_speedup": 0.9856387584755512
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.670399367809296,
+          "speedup": 0.9921380548365873
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.828800201416016,
+          "speedup": 1.0176892920404634
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.998399257659912,
+          "speedup": 0.9883988441502992
+        }
+      ],
+      "minimum_speedup": 0.9883988441502992
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.63040018081665,
+          "speedup": 0.9946769991450404
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 15.960000455379486,
+          "speedup": 1.0093233089726743
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.835200250148773,
+          "speedup": 0.9985853721286221
+        }
+      ],
+      "minimum_speedup": 0.9946769991450404
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 256,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 15.547199547290802,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.10880047082901,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 15.812799334526062,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "m16n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 17.472000420093536,
+          "speedup": 1.7839742757112187
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.54080057144165,
+          "speedup": 1.6807441949288753
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 17.481599748134613,
+          "speedup": 1.6855208489338676
+        }
+      ],
+      "minimum_speedup": 1.6807441949288753
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "m16n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 21.12800031900406,
+          "speedup": 1.4752744615696676
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 21.25280052423477,
+          "speedup": 1.3871865357808963
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 21.265600621700287,
+          "speedup": 1.3855992770846093
+        }
+      ],
+      "minimum_speedup": 1.3855992770846093
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "m32n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 16.041600704193115,
+          "speedup": 1.9430479457399192
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 16.43040031194687,
+          "speedup": 1.7943323458418112
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 16.05439931154251,
+          "speedup": 1.8353599082971155
+        }
+      ],
+      "minimum_speedup": 1.7943323458418112
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "m32n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 21.30720019340515,
+          "speedup": 1.4628669657081395
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 21.217599511146545,
+          "speedup": 1.389487944636134
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 21.20320051908493,
+          "speedup": 1.3896770358642814
+        }
+      ],
+      "minimum_speedup": 1.389487944636134
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "m64n128w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 18.849599361419678,
+          "speedup": 1.6535947898425203
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 17.748799920082092,
+          "speedup": 1.6610474436358
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 18.859200179576874,
+          "speedup": 1.5623992835129357
+        }
+      ],
+      "minimum_speedup": 1.5623992835129357
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "m64n64w4",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 27.30880081653595,
+          "speedup": 1.1413756138200233
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 25.52799880504608,
+          "speedup": 1.154873085039007
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 26.932799816131592,
+          "speedup": 1.0940415051297157
+        }
+      ],
+      "minimum_speedup": 1.0940415051297157
+    },
+    {
+      "n": 8192,
+      "k": 256,
+      "m": 258,
+      "config": "reference",
+      "exact_all_fixtures": true,
+      "observations": [
+        {
+          "fixture": "attn0_up",
+          "exact": true,
+          "us": 31.169599294662476,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "mlp37_up",
+          "exact": true,
+          "us": 29.481598734855652,
+          "speedup": 1.0
+        },
+        {
+          "fixture": "final_up",
+          "exact": true,
+          "us": 29.465600848197937,
+          "speedup": 1.0
+        }
+      ],
+      "minimum_speedup": 1.0
+    }
+  ],
+  "limitations": [
+    "synthetic activations and real selected checkpoint weights, not full model hidden states",
+    "merged fixture uses explicit zero padding; installed weight loader pad bytes not asserted",
+    "direct persistent kernel event envelopes including launch/allocations, warm repeated inputs; not end-to-end throughput",
+    "candidate M/N tiles preserve fixed K=64 but exactness is empirical; no runtime change or production acceptance",
+    "no CUDA Graph or full-model parity gate yet"
+  ]
+}

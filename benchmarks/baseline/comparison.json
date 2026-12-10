@@ -1,0 +1,1039 @@
+{
+  "modes": {
+    "eager": {
+      "1": {
+        "n": 183,
+        "top1": 183,
+        "exact_top20": 183,
+        "mean_common_logprob_mae": 0.0,
+        "mean_top20_overlap": 20,
+        "verified_calls": 183
+      },
+      "2": {
+        "n": 366,
+        "top1": 338,
+        "exact_top20": 0,
+        "mean_common_logprob_mae": 0.5220180501472591,
+        "mean_top20_overlap": 17.497267759562842,
+        "verified_calls": 183
+      },
+      "3": {
+        "n": 120,
+        "top1": 120,
+        "exact_top20": 0,
+        "mean_common_logprob_mae": 1.0648357977551237,
+        "mean_top20_overlap": 16.125,
+        "verified_calls": 40
+      },
+      "4": {
+        "n": 240,
+        "top1": 210,
+        "exact_top20": 0,
+        "mean_common_logprob_mae": 1.1224165410078608,
+        "mean_top20_overlap": 16.208333333333332,
+        "verified_calls": 60
+      },
+      "within_identical_batch": {
+        "2": {
+          "calls": 183,
+          "all_top1_same": 177,
+          "all_top20_same": 44
+        },
+        "3": {
+          "calls": 40,
+          "all_top1_same": 40,
+          "all_top20_same": 40
+        },
+        "4": {
+          "calls": 40,
+          "all_top1_same": 40,
+          "all_top20_same": 40
+        }
+      }
+    },
+    "graph": {
+      "1": {
+        "n": 183,
+        "top1": 183,
+        "exact_top20": 183,
+        "mean_common_logprob_mae": 0.0,
+        "mean_top20_overlap": 20,
+        "verified_calls": 183
+      },
+      "2": {
+        "n": 366,
+        "top1": 338,
+        "exact_top20": 0,
+        "mean_common_logprob_mae": 0.5210266476414167,
+        "mean_top20_overlap": 17.55464480874317,
+        "verified_calls": 183
+      },
+      "3": {
+        "n": 120,
+        "top1": 120,
+        "exact_top20": 0,
+        "mean_common_logprob_mae": 1.0648357977551237,
+        "mean_top20_overlap": 16.125,
+        "verified_calls": 40
+      },
+      "4": {
+        "n": 240,
+        "top1": 210,
+        "exact_top20": 0,
+        "mean_common_logprob_mae": 1.1224165410078608,
+        "mean_top20_overlap": 16.208333333333332,
+        "verified_calls": 60
+      },
+      "within_identical_batch": {
+        "2": {
+          "calls": 183,
+          "all_top1_same": 177,
+          "all_top20_same": 44
+        },
+        "3": {
+          "calls": 40,
+          "all_top1_same": 40,
+          "all_top20_same": 40
+        },
+        "4": {
+          "calls": 40,
+          "all_top1_same": 40,
+          "all_top20_same": 40
+        }
+      }
+    }
+  },
+  "cross_mode": {
+    "1": {
+      "n": 183,
+      "top1": 183,
+      "exact_top20": 159,
+      "mean_common_logprob_mae": 0.02070110807811902,
+      "mean_top20_overlap": 19.852459016393443
+    },
+    "2": {
+      "n": 366,
+      "top1": 366,
+      "exact_top20": 366,
+      "mean_common_logprob_mae": 0.0,
+      "mean_top20_overlap": 20
+    },
+    "3": {
+      "n": 120,
+      "top1": 120,
+      "exact_top20": 120,
+      "mean_common_logprob_mae": 0.0,
+      "mean_top20_overlap": 20
+    },
+    "4": {
+      "n": 240,
+      "top1": 240,
+      "exact_top20": 240,
+      "mean_common_logprob_mae": 0.0,
+      "mean_top20_overlap": 20
+    }
+  },
+  "long_generation": {
+    "n": 112,
+    "same": 112,
+    "mean_shared_prefix": 35.017857142857146,
+    "cases": [
+      {
+        "name": "arithmetic",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "arithmetic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 4,
+        "eager_tokens": 4,
+        "graph_tokens": 4
+      },
+      {
+        "name": "coding",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "coding",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "geography",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "geography",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 8,
+        "eager_tokens": 8,
+        "graph_tokens": 8
+      },
+      {
+        "name": "logic",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "logic",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 64,
+        "eager_tokens": 64,
+        "graph_tokens": 64
+      },
+      {
+        "name": "science_en",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 40,
+        "eager_tokens": 40,
+        "graph_tokens": 40
+      },
+      {
+        "name": "science_en",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 40,
+        "eager_tokens": 40,
+        "graph_tokens": 40
+      },
+      {
+        "name": "science_en",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 50,
+        "eager_tokens": 50,
+        "graph_tokens": 50
+      },
+      {
+        "name": "science_en",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 40,
+        "eager_tokens": 40,
+        "graph_tokens": 40
+      },
+      {
+        "name": "science_en",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 50,
+        "eager_tokens": 50,
+        "graph_tokens": 50
+      },
+      {
+        "name": "science_en",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 40,
+        "eager_tokens": 40,
+        "graph_tokens": 40
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_en",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 41,
+        "eager_tokens": 41,
+        "graph_tokens": 41
+      },
+      {
+        "name": "science_zh",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 48,
+        "eager_tokens": 48,
+        "graph_tokens": 48
+      },
+      {
+        "name": "science_zh",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 48,
+        "eager_tokens": 48,
+        "graph_tokens": 48
+      },
+      {
+        "name": "science_zh",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 45,
+        "eager_tokens": 45,
+        "graph_tokens": 45
+      },
+      {
+        "name": "science_zh",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 46,
+        "eager_tokens": 46,
+        "graph_tokens": 46
+      },
+      {
+        "name": "science_zh",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 45,
+        "eager_tokens": 45,
+        "graph_tokens": 45
+      },
+      {
+        "name": "science_zh",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 46,
+        "eager_tokens": 46,
+        "graph_tokens": 46
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 46,
+        "eager_tokens": 46,
+        "graph_tokens": 46
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 46,
+        "eager_tokens": 46,
+        "graph_tokens": 46
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 48,
+        "eager_tokens": 48,
+        "graph_tokens": 48
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 48,
+        "eager_tokens": 48,
+        "graph_tokens": 48
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 46,
+        "eager_tokens": 46,
+        "graph_tokens": 46
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 46,
+        "eager_tokens": 46,
+        "graph_tokens": 46
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 48,
+        "eager_tokens": 48,
+        "graph_tokens": 48
+      },
+      {
+        "name": "science_zh",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 48,
+        "eager_tokens": 48,
+        "graph_tokens": 48
+      },
+      {
+        "name": "translation",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 7,
+        "eager_tokens": 7,
+        "graph_tokens": 7
+      },
+      {
+        "name": "translation",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 7,
+        "eager_tokens": 7,
+        "graph_tokens": 7
+      },
+      {
+        "name": "translation",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 7,
+        "eager_tokens": 7,
+        "graph_tokens": 7
+      },
+      {
+        "name": "translation",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 7,
+        "eager_tokens": 7,
+        "graph_tokens": 7
+      },
+      {
+        "name": "translation",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 7,
+        "eager_tokens": 7,
+        "graph_tokens": 7
+      },
+      {
+        "name": "translation",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 7,
+        "eager_tokens": 7,
+        "graph_tokens": 7
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 42,
+        "eager_tokens": 42,
+        "graph_tokens": 42
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 42,
+        "eager_tokens": 42,
+        "graph_tokens": 42
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 45,
+        "eager_tokens": 45,
+        "graph_tokens": 45
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 45,
+        "eager_tokens": 45,
+        "graph_tokens": 45
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 42,
+        "eager_tokens": 42,
+        "graph_tokens": 42
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 42,
+        "eager_tokens": 42,
+        "graph_tokens": 42
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 45,
+        "eager_tokens": 45,
+        "graph_tokens": 45
+      },
+      {
+        "name": "translation",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 45,
+        "eager_tokens": 45,
+        "graph_tokens": 45
+      },
+      {
+        "name": "writing",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 29,
+        "eager_tokens": 29,
+        "graph_tokens": 29
+      },
+      {
+        "name": "writing",
+        "batch": 1,
+        "same": true,
+        "shared_prefix": 29,
+        "eager_tokens": 29,
+        "graph_tokens": 29
+      },
+      {
+        "name": "writing",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 26,
+        "eager_tokens": 26,
+        "graph_tokens": 26
+      },
+      {
+        "name": "writing",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 26,
+        "eager_tokens": 26,
+        "graph_tokens": 26
+      },
+      {
+        "name": "writing",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 26,
+        "eager_tokens": 26,
+        "graph_tokens": 26
+      },
+      {
+        "name": "writing",
+        "batch": 2,
+        "same": true,
+        "shared_prefix": 26,
+        "eager_tokens": 26,
+        "graph_tokens": 26
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      },
+      {
+        "name": "writing",
+        "batch": 4,
+        "same": true,
+        "shared_prefix": 21,
+        "eager_tokens": 21,
+        "graph_tokens": 21
+      }
+    ]
+  }
+}

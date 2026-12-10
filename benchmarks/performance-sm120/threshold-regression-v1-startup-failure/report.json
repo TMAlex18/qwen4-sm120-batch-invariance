@@ -1,0 +1,87 @@
+{
+  "scope": "real checkpoint HC Eager 258 strict threshold candidate; frozen 583-call regression; Top-20 only",
+  "overlay": {
+    "vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py": {
+      "baseline": "7c174c46867216771c1d05eee0c49358f295bb662850e518a42ec5e4030032b1",
+      "candidate": "a8b6943b806fdfd3209aa3b6ab5d9a762d291eb790e20bdc022e8041f6f04152"
+    },
+    "vllm/v1/attention/backends/gdn_attn.py": {
+      "baseline": "7d21df1536efe8cf88bde2757f6cb1d8e87c666cedd030db50532eb1c1bbe91e",
+      "candidate": "9e1cd19e8252683b6ea53f00629d0f1d11be58bd8d92772966710fb98d6687b8"
+    },
+    "vllm/v1/attention/selector.py": {
+      "baseline": "b0a898629f620e52f6195aecd56787c22fb79f1dbf7062188edbbb3812030081",
+      "candidate": "d2bcb62b0bddbc0d54669b58218a9d5d466d2ae96c0f16a705f1f37cf71f7437"
+    },
+    "vllm/v1/core/sched/scheduler.py": {
+      "baseline": "7b5133b17505030b2e06d97a2716beef4f3d75a9cc180f78657a78fbe9045078",
+      "candidate": "2c594bc1ebd474189f65a4c5fd44c50d6c75e191dacdca60bd3f67785d6b32bb"
+    },
+    "vllm/v1/qwen4_bi.py": {
+      "baseline": null,
+      "candidate": "b0edfa3024080204460bc838bad717d9fe752309499500ce751205c7cbaecab3"
+    },
+    "vllm/models/qwen4_exp/nvidia/qsa.py": {
+      "baseline": "870f85f546728d6d507f7ae74e02779c30d2c082ef4c383bcb7f58bd765dfc87",
+      "candidate": "e7b58c6de1277e845183502470ba87fa892a41d24d4537ed286b7447b8d7fc94"
+    },
+    "vllm/models/qwen4_exp/nvidia/ops/qsa.py": {
+      "baseline": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+      "candidate": "777c56279906b2ccdb4a2d699fa48fef432f4685c7651b1d7103168be4f01bef"
+    },
+    "vllm/models/qwen4_exp/nvidia/ple_layer.py": {
+      "baseline": "b344ea19def91955d54e43df517b605f39d5029ffb7332c43e8676699ee49bbd",
+      "candidate": "8195a44d74e4d3f3ef24403f0b53051182a8cf61ce0afe128344bd9808acac30"
+    },
+    "vllm/models/qwen4_exp/common/qsa_indexer.py": {
+      "baseline": "24bbe175c54f74f71f11017d7cc945c000c5631888f8d1b07f9ff6cc34dabf66",
+      "candidate": "1baab3c90f097d91859b57321af40fd22ece667d3bfaf2c2f4bfba3198bad289"
+    },
+    "vllm/models/qwen4_exp/nvidia/qsa_indexer.py": {
+      "baseline": "36099fd07515359669518fbbbefc0bd59de7afe3ac382e76d020f699d4516202",
+      "candidate": "6acbfc336f6002b2fc0d51a4c8015f68caa69b89eb80167e2585b66611d99798"
+    },
+    "vllm/v1/qwen4_bi_gdn_norm.py": {
+      "baseline": null,
+      "candidate": "47abc9c35b21a177d135f63a66689a73c8059a6b1656292be772f87cfa80a014"
+    },
+    "vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py": {
+      "baseline": "797514a28795df414cf9d7266c6156d6e36485a149445abf1462ac0f115a69d6",
+      "candidate": "47f1346d67c7a085653751ff691d0cae55f89848bbe16e14c25a60e228ae643d"
+    },
+    "vllm/v1/qwen4_bi_qsa_topk.py": {
+      "baseline": null,
+      "candidate": "416195a87cfedb644a31287c77e20473c174ffffb01038e4f1757166274b6415"
+    },
+    "vllm/models/qwen4_exp/nvidia/hyperconnection.py": {
+      "baseline": "32927826670ec210d6fd2c8ed055067cf47b705436ec13109ed238313a217ac9",
+      "candidate": "aa29a2f3acc7832f8791bba2b7d3e37e3e2729842f0912a96bf71a1f413e94c1"
+    },
+    "vllm/v1/qwen4_bi_qsa_threshold_safe.py": {
+      "baseline": null,
+      "candidate": "a39429d1d0ab3909054378429fd3f3df44e2caf41e7c887931891a6d431e838b"
+    }
+  },
+  "dependencies": {
+    "vllm/third_party/flash_linear_attention/ops/layernorm_guard.py": "64ffce7f1f394b6fedabbca74d5dbca7b7b20c6af5d7a3988120764d5234d0de",
+    "vllm/model_executor/determinism/batch_invariant.py": "94d52b1461bfb8982cc9fa7f1b7fb33b5b97cba4d033c52d534a138af79fa85c",
+    "vllm/model_executor/determinism/batch_invariant_configs.py": "c76c3f24aaab067a72b869c73e5c767c08418e162508290a41ee79217abc4bb3",
+    "vllm/model_executor/layers/linear.py": "086d7846cbe362d96f90276641462bde294f5c4af19c3f20fc3a79a8503cace0",
+    "vllm/models/qwen4_exp/nvidia/ops/hc.py": "9452a8c52ebd90df6b9d5d5287c6c8a0d95e85748493fbf86cdec481aec8c7c4",
+    "vllm/models/qwen4_exp/nvidia/model.py": "e8519db0ead8818c05136b90f19a5e16ffae884a4752250c3cc2880629ed1541"
+  },
+  "probe_sha256": "17ccade2ac96d9f2c7272b956ce057079f63cb99d2fa073f7efef8e1045c4bfa",
+  "cases_sha256": "08f294ce0afb1caeda1daac50b7200ae588a1b983e0176f7ca6848b80e6bef56",
+  "checkpoint_revision": "849378c8db0d4537b7c6731738147378729d8920",
+  "status": "error",
+  "completed_calls": 0,
+  "budget_candidate": 258,
+  "budget_regression_worker_sha256": "0ef2a96fc9cc98b918070288ad030f0c2284bb05134780a2fb27a6fed96866ea",
+  "hc_down_worker_sha256": "d877c18c3a3781a199e71c6463e25e4caf5153c39b07aa1510bc6da1d8f24e0a",
+  "hc_down_modules": {},
+  "threshold_worker_sha256": "c61e76bcb2b8ede64bad0e6c98a8508450821d484eed4393bb4878be9bf1ada0",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "error": "AssertionError: "
+}

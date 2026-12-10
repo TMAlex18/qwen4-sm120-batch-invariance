@@ -1,0 +1,76 @@
+{
+  "scope": "real checkpoint, constrained Eager BI smoke; Top-20 returned logprobs only",
+  "overlay": {
+    "vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py": {
+      "baseline": "7c174c46867216771c1d05eee0c49358f295bb662850e518a42ec5e4030032b1",
+      "candidate": "cde5b072e28a166a5c0613d00fd3a827e6cd31c37d3dd8dc983e8dd3c5837b99"
+    },
+    "vllm/v1/attention/backends/gdn_attn.py": {
+      "baseline": "7d21df1536efe8cf88bde2757f6cb1d8e87c666cedd030db50532eb1c1bbe91e",
+      "candidate": "9e1cd19e8252683b6ea53f00629d0f1d11be58bd8d92772966710fb98d6687b8"
+    },
+    "vllm/v1/attention/selector.py": {
+      "baseline": "b0a898629f620e52f6195aecd56787c22fb79f1dbf7062188edbbb3812030081",
+      "candidate": "d2bcb62b0bddbc0d54669b58218a9d5d466d2ae96c0f16a705f1f37cf71f7437"
+    },
+    "vllm/v1/core/sched/scheduler.py": {
+      "baseline": "7b5133b17505030b2e06d97a2716beef4f3d75a9cc180f78657a78fbe9045078",
+      "candidate": "2c594bc1ebd474189f65a4c5fd44c50d6c75e191dacdca60bd3f67785d6b32bb"
+    },
+    "vllm/v1/qwen4_bi.py": {
+      "baseline": null,
+      "candidate": "fbc4e4cfa7b5ae8889e32865c24a0e4b2695725e45a6777b5f60553220e49c02"
+    },
+    "vllm/models/qwen4_exp/nvidia/qsa.py": {
+      "baseline": "870f85f546728d6d507f7ae74e02779c30d2c082ef4c383bcb7f58bd765dfc87",
+      "candidate": "e7b58c6de1277e845183502470ba87fa892a41d24d4537ed286b7447b8d7fc94"
+    },
+    "vllm/models/qwen4_exp/nvidia/ops/qsa.py": {
+      "baseline": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+      "candidate": "777c56279906b2ccdb4a2d699fa48fef432f4685c7651b1d7103168be4f01bef"
+    }
+  },
+  "probe_sha256": "5e0f7f59e14b4ac30be6a335794c95304065bc0bf6042b05f3d4849f32503c0b",
+  "cases_sha256": "08f294ce0afb1caeda1daac50b7200ae588a1b983e0176f7ca6848b80e6bef56",
+  "checkpoint_revision": "849378c8db0d4537b7c6731738147378729d8920",
+  "status": "error",
+  "rows": [],
+  "pass_gate": false,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "params": {
+    "model": "/content/Qwen4-35B-A3B",
+    "tokenizer": "/content/Qwen4-35B-A3B/tokenizer-compat",
+    "tokenizer_mode": "hf",
+    "trust_remote_code": false,
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "language_model_only": true,
+    "gpu_memory_utilization": 0.94,
+    "max_model_len": 1024,
+    "max_num_seqs": 4,
+    "max_num_batched_tokens": 256,
+    "enable_chunked_prefill": true,
+    "long_prefill_token_threshold": 128,
+    "async_scheduling": false,
+    "enable_prefix_caching": false,
+    "kv_cache_dtype": "bfloat16",
+    "mamba_cache_dtype": "bfloat16",
+    "mamba_ssm_cache_dtype": "float32",
+    "attention_config": {
+      "indexer_kv_dtype": "fp8"
+    },
+    "enforce_eager": true,
+    "kernel_config": {
+      "enable_flashinfer_autotune": false
+    },
+    "additional_config": {
+      "qwen4_sm120_bi": true,
+      "gdn_prefill_backend": "triton"
+    },
+    "generation_config": "vllm",
+    "disable_log_stats": false
+  },
+  "error": "RuntimeError: VLLM batch_invariant mode is not supported for PLE_SHORT_CONV_ATTN."
+}

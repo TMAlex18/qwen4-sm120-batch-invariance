@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "eager_rows": 518,
+  "eager_exact": 518,
+  "graph_rows": 90,
+  "graph_exact": 90,
+  "reference_exact": 608,
+  "candidate_reference_exact": 608,
+  "certified_rows": 608,
+  "malformed_exact": 8,
+  "malformed_rows": 8,
+  "failures": [],
+  "gate_pass": true,
+  "limitations": [
+    "synthetic rows only, not real paged scores or fused prepare",
+    "not timed; no performance or serving acceptance",
+    "all -1 rejected output is diagnostic only"
+  ]
+}

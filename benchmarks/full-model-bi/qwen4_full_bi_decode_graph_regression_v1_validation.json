@@ -1,0 +1,82 @@
+{
+  "comparisons": 1162,
+  "token_exact": 1162,
+  "output_exact": 1162,
+  "verified_calls": 583,
+  "route_exact_calls": 583,
+  "verified_single_iteration_calls": 466,
+  "graph_calls": 117,
+  "max_context_requests": 9,
+  "by_suite": {
+    "long": {
+      "comparisons": 103,
+      "token_exact": 103,
+      "output_exact": 103
+    },
+    "mixed": {
+      "comparisons": 38,
+      "token_exact": 38,
+      "output_exact": 38
+    },
+    "frozen": {
+      "comparisons": 1021,
+      "token_exact": 1021,
+      "output_exact": 1021
+    }
+  },
+  "captured_graphs": [
+    {
+      "mode": "FULL",
+      "tokens": 1,
+      "requests": 1,
+      "uniform": 1,
+      "ubatches": 1
+    },
+    {
+      "mode": "FULL",
+      "tokens": 2,
+      "requests": 2,
+      "uniform": 1,
+      "ubatches": 1
+    },
+    {
+      "mode": "FULL",
+      "tokens": 3,
+      "requests": 3,
+      "uniform": 1,
+      "ubatches": 1
+    },
+    {
+      "mode": "FULL",
+      "tokens": 4,
+      "requests": 4,
+      "uniform": 1,
+      "ubatches": 1
+    }
+  ],
+  "graph_replay_steps": 5037,
+  "replay_widths": {
+    "1": 2154,
+    "2": 2126,
+    "4": 747,
+    "3": 10
+  },
+  "scheduler_phases": {
+    "prefill": 1364,
+    "decode": 5037,
+    "mixed": 830
+  },
+  "eager_phases": {
+    "prefill": 1364,
+    "mixed": 830
+  },
+  "graph_rows": 9424,
+  "competitive_graph_rows": 2809,
+  "graph_page_open_rows": 16,
+  "graph_competitive_boundary_rows": 13,
+  "max_graph_visible_groups": 4095,
+  "coverage_pass": true,
+  "failed": [],
+  "accounting_failures": [],
+  "gate_pass": true
+}

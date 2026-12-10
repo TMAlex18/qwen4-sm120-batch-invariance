@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "budget": 258,
+  "graph_gate": {
+    "comparisons": 1162,
+    "token_exact": 1162,
+    "output_exact": 1162,
+    "verified_calls": 583,
+    "route_exact_calls": 583,
+    "verified_single_iteration_calls": 466,
+    "graph_calls": 117,
+    "max_context_requests": 9,
+    "by_suite": {
+      "long": {
+        "comparisons": 103,
+        "token_exact": 103,
+        "output_exact": 103
+      },
+      "mixed": {
+        "comparisons": 38,
+        "token_exact": 38,
+        "output_exact": 38
+      },
+      "frozen": {
+        "comparisons": 1021,
+        "token_exact": 1021,
+        "output_exact": 1021
+      }
+    },
+    "captured_graphs": [
+      {
+        "mode": "FULL",
+        "tokens": 1,
+        "requests": 1,
+        "uniform": 1,
+        "ubatches": 1
+      },
+      {
+        "mode": "FULL",
+        "tokens": 2,
+        "requests": 2,
+        "uniform": 1,
+        "ubatches": 1
+      },
+      {
+        "mode": "FULL",
+        "tokens": 3,
+        "requests": 3,
+        "uniform": 1,
+        "ubatches": 1
+      },
+      {
+        "mode": "FULL",
+        "tokens": 4,
+        "requests": 4,
+        "uniform": 1,
+        "ubatches": 1
+      }
+    ],
+    "graph_replay_steps": 5037,
+    "replay_widths": {
+      "1": 2119,
+      "2": 2090,
+      "4": 757,
+      "3": 71
+    },
+    "scheduler_phases": {
+      "prefill": 1359,
+      "decode": 5037,
+      "mixed": 760
+    },
+    "eager_phases": {
+      "prefill": 1359,
+      "mixed": 760
+    },
+    "graph_rows": 9540,
+    "competitive_graph_rows": 2863,
+    "graph_page_open_rows": 16,
+    "graph_competitive_boundary_rows": 14,
+    "max_graph_visible_groups": 4095,
+    "coverage_pass": true,
+    "failed": [],
+    "accounting_failures": [],
+    "gate_pass": true
+  },
+  "actual_hc_capture_groups": 1,
+  "actual_hc_capture_events": 4,
+  "actual_threshold_routes": {
+    "threshold_calls": 28790,
+    "threshold_fast_rows": 3621100,
+    "threshold_recovered_rows": 0,
+    "graph_strict_replay_calls": 5037,
+    "graph_strict_fast_rows": 95400,
+    "graph_strict_recovered_rows": 0
+  },
+  "prior_hc_graph_comparison": {
+    "comparisons": 1162,
+    "token_exact": 1162,
+    "output_exact": 1162,
+    "by_suite": {
+      "long": {
+        "comparisons": 103,
+        "token_exact": 103,
+        "output_exact": 103
+      },
+      "mixed": {
+        "comparisons": 38,
+        "token_exact": 38,
+        "output_exact": 38
+      },
+      "frozen": {
+        "comparisons": 1021,
+        "token_exact": 1021,
+        "output_exact": 1021
+      }
+    },
+    "failures": []
+  },
+  "actual_eager_hc_calls": 171639,
+  "actual_eager_hc_rows": 29330910,
+  "expanded_budget_steps": 183,
+  "prior_budget258_comparison": {
+    "comparisons": 1162,
+    "token_exact": 1162,
+    "output_exact": 1162,
+    "by_suite": {
+      "long": {
+        "comparisons": 103,
+        "token_exact": 103,
+        "output_exact": 103
+      },
+      "mixed": {
+        "comparisons": 38,
+        "token_exact": 38,
+        "output_exact": 38
+      },
+      "frozen": {
+        "comparisons": 1021,
+        "token_exact": 1021,
+        "output_exact": 1021
+      }
+    },
+    "failures": []
+  },
+  "report_sha256": "6809f8852460239f7cdb1a57df06b7fbf97df648456542bcaf3e9476e36bc82d",
+  "records_sha256": "db1b2ea9a1b478cd0c4a13e7fd01e2f61c3a03d34494e6c845c4115909c8f84e",
+  "gate_pass": true,
+  "limitations": [
+    "capture metadata is host-observed during actual CUDA capture; actual retained status tensors read after real replay, not during capture; no timing claim",
+    "bounded exact-shape decode only; no prefill/mixed Graph or general serving guarantee",
+    "returned Top-20 only, not full vocabulary or task accuracy"
+  ]
+}

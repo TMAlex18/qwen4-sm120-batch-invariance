@@ -1,0 +1,690 @@
+{
+  "reproduced_prior_outputs": true,
+  "nonreproduced_runs": [],
+  "comparisons": [
+    {
+      "label": "arithmetic/pair",
+      "first_logprob_difference": 2,
+      "first_token_difference": null,
+      "first_differing_traced_step": 2,
+      "steps": [
+        {
+          "step": 0,
+          "common_events": 1451,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 1,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 2,
+          "common_events": 1661,
+          "different_events": 86,
+          "first_reference_order": "L37/module.linear_attn.norm#0",
+          "first_actual_order": "L37/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L37/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "eb0e05fd2b98b765da27534b39e8d9daffefc1f1833483a78e397d0ca6364e85"
+          },
+          "first_actual_event": {
+            "key": "L37/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "6c8fc69252fab431df82fe155db4c24af103f3657f9f78d79180a4ee5621990f"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L37/module.linear_attn.norm#0",
+            "L37/module.linear_attn.out_proj.0#0",
+            "L37/module.linear_attn#0",
+            "L37/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L37/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L37/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L37/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L37/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L37/module.mlp.shared_expert.down_proj.0#0",
+            "L37/module.mlp.gate.0#0",
+            "L37/module.mlp.experts#0",
+            "L37/module.mlp.routed#0"
+          ]
+        },
+        {
+          "step": 3,
+          "common_events": 1661,
+          "different_events": 55,
+          "first_reference_order": "L38/gdn.conv_state_before#0",
+          "first_actual_order": "L38/gdn.conv_state_before#0",
+          "first_reference_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "6fe36871009e29267cbab154d37a98283dd892db91c2af3be21b7315dd62002c"
+          },
+          "first_actual_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "c031c2302ee5aa379668690971b6787f61be77047b11e608110ac62e7280ec42"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L38/gdn.conv_state_before#0",
+            "L38/gdn.recurrent_state_before#0",
+            "L38/gdn.conv_decode_out#0",
+            "L38/gdn.recurrent_q#0",
+            "L38/gdn.recurrent_k#0",
+            "L38/gdn.recurrent_v#0",
+            "L38/gdn.recurrent_out#0",
+            "L38/gdn.core_out#0",
+            "L38/gdn.conv_state_after#0",
+            "L38/gdn.recurrent_state_after#0",
+            "L38/module.linear_attn.norm#0",
+            "L38/module.linear_attn.out_proj.0#0"
+          ]
+        },
+        {
+          "step": 4,
+          "common_events": 1661,
+          "different_events": 58,
+          "first_reference_order": "L38/gdn.conv_state_before#0",
+          "first_actual_order": "L38/gdn.conv_state_before#0",
+          "first_reference_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "dc446876876fe7b2349ad23b93b04131d0feadf26071c5cb5e5a2a1b393e2001"
+          },
+          "first_actual_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "16144f8de1da554eedab7c610c11787a642f12d6f0da597cb96bed02d176528e"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L38/gdn.conv_state_before#0",
+            "L38/gdn.recurrent_state_before#0",
+            "L38/gdn.conv_decode_out#0",
+            "L38/gdn.recurrent_q#0",
+            "L38/gdn.recurrent_k#0",
+            "L38/gdn.recurrent_v#0",
+            "L38/gdn.recurrent_out#0",
+            "L38/gdn.core_out#0",
+            "L38/gdn.conv_state_after#0",
+            "L38/gdn.recurrent_state_after#0",
+            "L38/module.linear_attn.norm#0",
+            "L38/module.linear_attn.out_proj.0#0"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "arithmetic/reverse",
+      "first_logprob_difference": 2,
+      "first_token_difference": null,
+      "first_differing_traced_step": 2,
+      "steps": [
+        {
+          "step": 0,
+          "common_events": 1451,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 1,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 2,
+          "common_events": 1661,
+          "different_events": 86,
+          "first_reference_order": "L37/module.linear_attn.norm#0",
+          "first_actual_order": "L37/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L37/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "eb0e05fd2b98b765da27534b39e8d9daffefc1f1833483a78e397d0ca6364e85"
+          },
+          "first_actual_event": {
+            "key": "L37/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "6c8fc69252fab431df82fe155db4c24af103f3657f9f78d79180a4ee5621990f"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L37/module.linear_attn.norm#0",
+            "L37/module.linear_attn.out_proj.0#0",
+            "L37/module.linear_attn#0",
+            "L37/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L37/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L37/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L37/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L37/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L37/module.mlp.shared_expert.down_proj.0#0",
+            "L37/module.mlp.gate.0#0",
+            "L37/module.mlp.experts#0",
+            "L37/module.mlp.routed#0"
+          ]
+        },
+        {
+          "step": 3,
+          "common_events": 1661,
+          "different_events": 55,
+          "first_reference_order": "L38/gdn.conv_state_before#0",
+          "first_actual_order": "L38/gdn.conv_state_before#0",
+          "first_reference_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "6fe36871009e29267cbab154d37a98283dd892db91c2af3be21b7315dd62002c"
+          },
+          "first_actual_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "c031c2302ee5aa379668690971b6787f61be77047b11e608110ac62e7280ec42"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L38/gdn.conv_state_before#0",
+            "L38/gdn.recurrent_state_before#0",
+            "L38/gdn.conv_decode_out#0",
+            "L38/gdn.recurrent_q#0",
+            "L38/gdn.recurrent_k#0",
+            "L38/gdn.recurrent_v#0",
+            "L38/gdn.recurrent_out#0",
+            "L38/gdn.core_out#0",
+            "L38/gdn.conv_state_after#0",
+            "L38/gdn.recurrent_state_after#0",
+            "L38/module.linear_attn.norm#0",
+            "L38/module.linear_attn.out_proj.0#0"
+          ]
+        },
+        {
+          "step": 4,
+          "common_events": 1661,
+          "different_events": 58,
+          "first_reference_order": "L38/gdn.conv_state_before#0",
+          "first_actual_order": "L38/gdn.conv_state_before#0",
+          "first_reference_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "dc446876876fe7b2349ad23b93b04131d0feadf26071c5cb5e5a2a1b393e2001"
+          },
+          "first_actual_event": {
+            "key": "L38/gdn.conv_state_before#0",
+            "shape": [
+              3,
+              8192
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "16144f8de1da554eedab7c610c11787a642f12d6f0da597cb96bed02d176528e"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L38/gdn.conv_state_before#0",
+            "L38/gdn.recurrent_state_before#0",
+            "L38/gdn.conv_decode_out#0",
+            "L38/gdn.recurrent_q#0",
+            "L38/gdn.recurrent_k#0",
+            "L38/gdn.recurrent_v#0",
+            "L38/gdn.recurrent_out#0",
+            "L38/gdn.core_out#0",
+            "L38/gdn.conv_state_after#0",
+            "L38/gdn.recurrent_state_after#0",
+            "L38/module.linear_attn.norm#0",
+            "L38/module.linear_attn.out_proj.0#0"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "science_en/pair",
+      "first_logprob_difference": 4,
+      "first_token_difference": 15,
+      "first_differing_traced_step": 4,
+      "steps": [
+        {
+          "step": 0,
+          "common_events": 1451,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 1,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 2,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 3,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 4,
+          "common_events": 1661,
+          "different_events": 1024,
+          "first_reference_order": "L12/module.linear_attn.norm#0",
+          "first_actual_order": "L12/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L12/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "0f2a1a6bda9e56e30c7272314baffa0be1995fb155950a73e322e1904c939bef"
+          },
+          "first_actual_event": {
+            "key": "L12/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "577e3838ca8fce7aba885b61083d28a6d88cd1286e9baf1f9f6c2c4ac57c0af7"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L12/module.linear_attn.norm#0",
+            "L12/module.linear_attn.out_proj.0#0",
+            "L12/module.linear_attn#0",
+            "L12/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L12/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L12/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L12/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L12/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L12/module.mlp.shared_expert.down_proj.0#0",
+            "L12/module.mlp.gate.0#0",
+            "L12/module.mlp.experts#0",
+            "L12/module.mlp.routed#0"
+          ]
+        },
+        {
+          "step": 5,
+          "common_events": 1661,
+          "different_events": 1116,
+          "first_reference_order": "L10/module.linear_attn.norm#0",
+          "first_actual_order": "L10/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L10/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "cd5b39dc17948a542a65eeb63e442a850a0e0ca9c488c0e31a55613bc9ec23fa"
+          },
+          "first_actual_event": {
+            "key": "L10/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "55bacaf8f2755b18638b0f2546ce5ef8caddbabae5858c883f9eef0cc56e5daf"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L10/module.linear_attn.norm#0",
+            "L10/module.linear_attn.out_proj.0#0",
+            "L10/module.linear_attn#0",
+            "L10/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L10/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L10/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L10/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L10/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L10/module.mlp.shared_expert.down_proj.0#0",
+            "L10/module.mlp.gate.0#0",
+            "L10/module.mlp.experts#0",
+            "L10/module.mlp.routed#0"
+          ]
+        },
+        {
+          "step": 6,
+          "common_events": 1661,
+          "different_events": 1136,
+          "first_reference_order": "L09/module.linear_attn.norm#0",
+          "first_actual_order": "L09/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L09/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "ca8a725e9cb321ac941d4cbfb0ad001fa9f8ca16b2d2cd68fdbc2c3a67665700"
+          },
+          "first_actual_event": {
+            "key": "L09/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "86bf1b8467ed75cdb0e206dc8071360e60eacaefbf34648488376d7aa3257c5c"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L09/module.linear_attn.norm#0",
+            "L09/module.linear_attn.out_proj.0#0",
+            "L09/module.linear_attn#0",
+            "L09/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L09/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L09/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L09/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L09/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L09/module.mlp.shared_expert.down_proj.0#0",
+            "L09/module.mlp.gate.0#0",
+            "L09/module.mlp.experts#0",
+            "L09/module.mlp.routed#0"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "science_en/reverse",
+      "first_logprob_difference": 4,
+      "first_token_difference": 15,
+      "first_differing_traced_step": 4,
+      "steps": [
+        {
+          "step": 0,
+          "common_events": 1451,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 1,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 2,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 3,
+          "common_events": 1661,
+          "different_events": 0,
+          "first_reference_order": null,
+          "first_actual_order": null,
+          "first_reference_event": null,
+          "first_actual_event": null,
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": []
+        },
+        {
+          "step": 4,
+          "common_events": 1661,
+          "different_events": 1024,
+          "first_reference_order": "L12/module.linear_attn.norm#0",
+          "first_actual_order": "L12/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L12/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "0f2a1a6bda9e56e30c7272314baffa0be1995fb155950a73e322e1904c939bef"
+          },
+          "first_actual_event": {
+            "key": "L12/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "577e3838ca8fce7aba885b61083d28a6d88cd1286e9baf1f9f6c2c4ac57c0af7"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L12/module.linear_attn.norm#0",
+            "L12/module.linear_attn.out_proj.0#0",
+            "L12/module.linear_attn#0",
+            "L12/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L12/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L12/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L12/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L12/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L12/module.mlp.shared_expert.down_proj.0#0",
+            "L12/module.mlp.gate.0#0",
+            "L12/module.mlp.experts#0",
+            "L12/module.mlp.routed#0"
+          ]
+        },
+        {
+          "step": 5,
+          "common_events": 1661,
+          "different_events": 1116,
+          "first_reference_order": "L10/module.linear_attn.norm#0",
+          "first_actual_order": "L10/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L10/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "cd5b39dc17948a542a65eeb63e442a850a0e0ca9c488c0e31a55613bc9ec23fa"
+          },
+          "first_actual_event": {
+            "key": "L10/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "55bacaf8f2755b18638b0f2546ce5ef8caddbabae5858c883f9eef0cc56e5daf"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L10/module.linear_attn.norm#0",
+            "L10/module.linear_attn.out_proj.0#0",
+            "L10/module.linear_attn#0",
+            "L10/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L10/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L10/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L10/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L10/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L10/module.mlp.shared_expert.down_proj.0#0",
+            "L10/module.mlp.gate.0#0",
+            "L10/module.mlp.experts#0",
+            "L10/module.mlp.routed#0"
+          ]
+        },
+        {
+          "step": 6,
+          "common_events": 1661,
+          "different_events": 1136,
+          "first_reference_order": "L09/module.linear_attn.norm#0",
+          "first_actual_order": "L09/module.linear_attn.norm#0",
+          "first_reference_event": {
+            "key": "L09/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "ca8a725e9cb321ac941d4cbfb0ad001fa9f8ca16b2d2cd68fdbc2c3a67665700"
+          },
+          "first_actual_event": {
+            "key": "L09/module.linear_attn.norm#0",
+            "shape": [
+              1,
+              32,
+              128
+            ],
+            "dtype": "torch.bfloat16",
+            "sha256": "86bf1b8467ed75cdb0e206dc8071360e60eacaefbf34648488376d7aa3257c5c"
+          },
+          "missing_from_reference": [],
+          "missing_from_candidate": [],
+          "first_differing_events": [
+            "L09/module.linear_attn.norm#0",
+            "L09/module.linear_attn.out_proj.0#0",
+            "L09/module.linear_attn#0",
+            "L09/module.mlp_hyper_connection.input_mix_weight_down_block_inject#0",
+            "L09/module.mlp_hyper_connection.input_mix_weight_up#0",
+            "L09/hc.mlp_hyper_connection.combine_and_mix.0#0",
+            "L09/hc.mlp_hyper_connection.combine_and_mix.1#0",
+            "L09/module.mlp.shared_expert.gate_up_proj.0#0",
+            "L09/module.mlp.shared_expert.down_proj.0#0",
+            "L09/module.mlp.gate.0#0",
+            "L09/module.mlp.experts#0",
+            "L09/module.mlp.routed#0"
+          ]
+        }
+      ]
+    }
+  ]
+}

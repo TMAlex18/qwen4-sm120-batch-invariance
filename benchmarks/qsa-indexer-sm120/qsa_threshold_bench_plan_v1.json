@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "source_sha256": "daade148e46032260645532ab10da88a1cab56e2de435546b77e0e6ea2bd1bff",
+  "scope": "observed V4 256 score geometries; synthetic score values and visibility distributions, not captured activations",
+  "seed": 202612105,
+  "blocks": 5,
+  "inner": 30,
+  "graph_inner": 50,
+  "cases": [
+    {
+      "name": "dec_1_4352_under",
+      "rows": 1,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 140,
+      "pattern": "under",
+      "graph": true
+    },
+    {
+      "name": "dec_1_4352_competitive",
+      "rows": 1,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 140,
+      "pattern": "competitive",
+      "graph": true
+    },
+    {
+      "name": "dec_2_4352_under",
+      "rows": 2,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 30,
+      "pattern": "under",
+      "graph": true
+    },
+    {
+      "name": "dec_2_4352_competitive",
+      "rows": 2,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 30,
+      "pattern": "competitive",
+      "graph": true
+    },
+    {
+      "name": "dec_2_4352_mixed",
+      "rows": 2,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 30,
+      "pattern": "mixed",
+      "graph": true
+    },
+    {
+      "name": "dec_3_4352_under",
+      "rows": 3,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": true
+    },
+    {
+      "name": "dec_3_4352_competitive",
+      "rows": 3,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "competitive",
+      "graph": true
+    },
+    {
+      "name": "dec_3_4352_mixed",
+      "rows": 3,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "mixed",
+      "graph": true
+    },
+    {
+      "name": "dec_4_4352_under",
+      "rows": 4,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": true
+    },
+    {
+      "name": "dec_4_4352_competitive",
+      "rows": 4,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "competitive",
+      "graph": true
+    },
+    {
+      "name": "dec_4_4352_mixed",
+      "rows": 4,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "mixed",
+      "graph": true
+    },
+    {
+      "name": "pre_64_64_under",
+      "rows": 64,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_64_2048_under",
+      "rows": 64,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_64_2048_competitive",
+      "rows": 64,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_64_2048_mixed",
+      "rows": 64,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_128_64_under",
+      "rows": 128,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_128_1088_under",
+      "rows": 128,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_128_1088_competitive",
+      "rows": 128,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_128_1088_mixed",
+      "rows": 128,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_128_2048_under",
+      "rows": 128,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_128_2048_competitive",
+      "rows": 128,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_128_2048_mixed",
+      "rows": 128,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_128_4096_under",
+      "rows": 128,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_128_4096_competitive",
+      "rows": 128,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_128_4096_mixed",
+      "rows": 128,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_192_64_under",
+      "rows": 192,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_192_1088_under",
+      "rows": 192,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_192_1088_competitive",
+      "rows": 192,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_192_1088_mixed",
+      "rows": 192,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_192_4096_under",
+      "rows": 192,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_192_4096_competitive",
+      "rows": 192,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_192_4096_mixed",
+      "rows": 192,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_256_64_under",
+      "rows": 256,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 50,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_256_1024_under",
+      "rows": 256,
+      "width": 1024,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_256_1024_competitive",
+      "rows": 256,
+      "width": 1024,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_256_1024_mixed",
+      "rows": 256,
+      "width": 1024,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "mixed",
+      "graph": false
+    },
+    {
+      "name": "pre_256_4096_under",
+      "rows": 256,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false
+    },
+    {
+      "name": "pre_256_4096_competitive",
+      "rows": 256,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false
+    },
+    {
+      "name": "pre_256_4096_mixed",
+      "rows": 256,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false
+    }
+  ]
+}

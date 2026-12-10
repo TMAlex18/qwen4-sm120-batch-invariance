@@ -1,0 +1,51 @@
+{
+  "source": "vLLM wheel extracted from the verified G4 Runtime Package",
+  "wheel": "vllm-0.35.0rc1.dev273+g020d3b0e4-cp38-abi3-manylinux_2_28_x86_64.whl",
+  "wheel_sha256": "577d0d720f03049868f10b51f23b05226725dccb2f4ad7168509bdd8aa96e8e0",
+  "version": "vllm-0.35.0rc1.dev273+g020d3b0e4",
+  "source_commit_abbrev": "g020d3b0e4",
+  "file_count": 32,
+  "source_bytes": 1322254,
+  "files": [
+    "vllm/models/qwen4_exp/nvidia/model.py",
+    "vllm/models/qwen4_exp/nvidia/model_state.py",
+    "vllm/models/qwen4_exp/nvidia/mtp.py",
+    "vllm/models/qwen4_exp/nvidia/hyperconnection.py",
+    "vllm/models/qwen4_exp/nvidia/low_latency_gemm.py",
+    "vllm/models/qwen4_exp/nvidia/ple_layer.py",
+    "vllm/models/qwen4_exp/nvidia/qsa.py",
+    "vllm/models/qwen4_exp/nvidia/qsa_indexer.py",
+    "vllm/models/qwen4_exp/nvidia/ops/qsa.py",
+    "vllm/models/qwen4_exp/common/hyperconnection.py",
+    "vllm/models/qwen4_exp/common/ops/ple.py",
+    "vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py",
+    "vllm/model_executor/layers/mamba/abstract.py",
+    "vllm/v1/core/sched/scheduler.py",
+    "vllm/v1/attention/backend.py",
+    "vllm/v1/attention/selector.py",
+    "vllm/model_executor/layers/linear.py",
+    "vllm/model_executor/layers/fused_moe/fused_moe.py",
+    "vllm/model_executor/layers/fused_moe/modular_kernel.py",
+    "vllm/model_executor/layers/fused_moe/router/gate_linear.py",
+    "vllm/model_executor/layers/fused_moe/router/fused_topk_bias_router.py",
+    "vllm/model_executor/layers/fused_moe/router/grouped_topk_router.py",
+    "vllm/model_executor/layers/fused_moe/experts/fused_humming_moe.py",
+    "vllm/model_executor/determinism/batch_invariant.py",
+    "vllm/model_executor/determinism/batch_invariant_configs.py",
+    "vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py",
+    "vllm/models/qwen4_exp/nvidia/ops/qsa_fp8.py",
+    "vllm/model_executor/layers/layernorm.py",
+    "vllm/model_executor/layers/mamba/ops/gdn_prefill_conv.py",
+    "vllm/model_executor/layers/mamba/ops/causal_conv1d.py",
+    "vllm/v1/attention/backends/gdn_attn.py",
+    "vllm/models/qwen4_exp/common/qsa_indexer.py"
+  ],
+  "supplemental_sources": [
+    {
+      "path": "vllm/models/qwen4_exp/common/qsa_indexer.py",
+      "bytes": 39095,
+      "sha256": "24bbe175c54f74f71f11017d7cc945c000c5631888f8d1b07f9ff6cc34dabf66",
+      "source": "Retrieved from hash-pinned installed G4 runtime; verified against QSA indexer core report"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+--- a/vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py
++++ b/vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py
+@@ -110,6 +110,7 @@
+     FLASHINFER_GDN_CHECKPOINT_ALIGNMENT,
+     GDNAttentionMetadata,
+ )
++from vllm.v1.qwen4_bi import enabled as qwen4_bi_enabled, require_config as require_qwen4_bi_config
+ from vllm.v1.worker.workspace import current_workspace_manager
+ 
+ # Optional ROCm AITER Triton kernels for the GDN decode path.
+@@ -358,6 +359,8 @@
+         else "auto"
+     )
+     backend = str(backend_cfg).strip().lower()
++    if require_qwen4_bi_config(vllm_config, envs.VLLM_BATCH_INVARIANT):
++        return backend, "triton"
+ 
+     if backend == "sycl" and not current_platform.is_xpu():
+         raise ValueError("GDN prefill backend 'sycl' is only supported on XPU.")
+@@ -822,6 +825,12 @@
+ 
+ @PluggableLayer.register("qwen_gated_delta_net_attention")
+ class QwenGatedDeltaNetAttention(GatedDeltaNetAttention):
++    def get_attn_backend(self):
++        if getattr(self, "_qwen4_sm120_bi", False):
++            from vllm.v1.attention.backends.gdn_attn import Qwen4ExperimentalBIGDNAttentionBackend
++            return Qwen4ExperimentalBIGDNAttentionBackend
++        return super().get_attn_backend()
++
+     def get_state_shape(
+         self,
+     ) -> tuple[tuple[int, ...], ...]:
+@@ -861,6 +870,10 @@
+         a_log_dtype: torch.dtype = torch.float32,
+     ) -> None:
+         super().__init__(config, vllm_config, prefix)
++        self._qwen4_sm120_bi = require_qwen4_bi_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
++        if self._qwen4_sm120_bi and (not current_platform.is_cuda()
++                or torch.cuda.get_device_capability() != (12, 0)):
++            raise ValueError("Experimental Qwen4 BI requires SM120")
+ 
+         self.beta_scale = (
+             2.0 if getattr(config, "linear_allow_neg_eigval", False) else 1.0
+@@ -1035,7 +1048,8 @@
+                 state_len=self.conv_kernel_size - 1
+             )
+         self.enable_packed_recurrent_decode = (
+-            envs.VLLM_ENABLE_FLA_PACKED_RECURRENT_DECODE and self.beta_scale == 1.0
++            not self._qwen4_sm120_bi
++            and envs.VLLM_ENABLE_FLA_PACKED_RECURRENT_DECODE and self.beta_scale == 1.0
+         )
+         # Off by default; the Qwen3.5 NVIDIA variant passes a fused gated RMS
+         # norm that reads z strided from the packed qkvz projection and
+@@ -1070,6 +1084,8 @@
+         # (ring_start, num_committed), and the non-spec decode branch decodes
+         # through fused_recurrent_gated_delta_rule_replayssm.
+         self.use_replayssm = self.cache_config.use_replayssm
++        if self._qwen4_sm120_bi and self.get_state_dtype() != (torch.bfloat16, torch.float32):
++            raise ValueError("Experimental Qwen4 BI requires BF16 conv and FP32 recurrent state")
+         if self.use_replayssm and (
+             reason := self._replayssm_unsupported_reason(vllm_config, self.beta_scale)
+         ):
+@@ -2200,6 +2216,12 @@
+             return
+ 
+         assert isinstance(attn_metadata, GDNAttentionMetadata)
++        if self._qwen4_sm120_bi and (attn_metadata.num_spec_decodes
++                or attn_metadata.spec_sequence_masks is not None
++                or attn_metadata.checkpoint is not None
++                or self.use_replayssm or self.enable_packed_recurrent_decode
++                or self.gdn_prefill_backend != "triton"):
++            raise RuntimeError("Unsupported GDN BI execution metadata or dispatch")
+ 
+         if (
+             (self.use_replayssm or self.enable_packed_recurrent_decode)
+@@ -2283,8 +2305,35 @@
+         # 1.2: Process the remaining part
+         conv_input_non_spec = mixed_qkv_non_spec
+         prefill_post_conv = None
+-        if (
+-            attn_metadata.num_prefills > 0
++        if (self._qwen4_sm120_bi and attn_metadata.num_prefills > 0
++                and attn_metadata.num_decodes > 0):
++            # The builder has already rebased its conv launch metadata to the
++            # prefill tail. Decode always uses the same update kernel.
++            assert mixed_qkv_non_spec is not None
++            assert non_spec_state_indices_tensor is not None
++            ndec = attn_metadata.num_decode_tokens
++            assert ndec == attn_metadata.num_decodes
++            assert attn_metadata.prefill_query_start_loc is not None
++            assert attn_metadata.prefill_state_indices is not None
++            assert attn_metadata.prefill_has_initial_state is not None
++            decode_conv = causal_conv1d_update(
++                mixed_qkv_non_spec[:ndec].clone(), conv_state, conv_weights,
++                self.conv1d.bias, self.activation,
++                conv_state_indices=non_spec_state_indices_tensor[:ndec],
++                validate_data=True,
++            )
++            prefill_conv = causal_conv1d_fn(
++                mixed_qkv_non_spec[ndec:].transpose(0, 1), conv_weights,
++                self.conv1d.bias, conv_states=conv_state,
++                has_initial_state=attn_metadata.prefill_has_initial_state,
++                cache_indices=attn_metadata.prefill_state_indices,
++                query_start_loc=attn_metadata.prefill_query_start_loc,
++                activation=self.activation, metadata=attn_metadata,
++            ).transpose(0, 1)
++            mixed_qkv_non_spec = torch.cat((decode_conv, prefill_conv), dim=0)
++        elif (
++            not self._qwen4_sm120_bi
++            and attn_metadata.num_prefills > 0
+             and attn_metadata.num_decodes == 0
+             and self.conv1d.bias is None
+             and self.activation in ("silu", "swish")
+--- a/vllm/v1/attention/backends/gdn_attn.py
++++ b/vllm/v1/attention/backends/gdn_attn.py
+@@ -8,6 +8,7 @@
+ 
+ import torch
+ 
++from vllm import envs
+ from vllm._aiter_ops import rocm_aiter_ops
+ from vllm.config import VllmConfig
+ from vllm.model_executor.layers.mamba.abstract import (
+@@ -40,6 +41,7 @@
+     split_decodes_and_prefills,
+ )
+ from vllm.v1.kv_cache_interface import KVCacheSpec, MambaSpec
++from vllm.v1.qwen4_bi import require_config as require_qwen4_bi_config
+ 
+ # FlashInfer's GDN prefill emits states every N tokens, N a multiple of its
+ # 64-token chunk, so checkpoint offsets must be multiples of 64.
+@@ -147,6 +149,13 @@
+         return True
+ 
+ 
++class Qwen4ExperimentalBIGDNAttentionBackend(GDNAttentionBackend):
++    # Only selected through the explicitly validated Qwen4 experiment.
++    @classmethod
++    def supports_batch_invariance(cls) -> bool:
++        return True
++
++
+ @dataclass
+ class GDNAttentionMetadata:
+     num_prefills: int
+@@ -228,6 +237,7 @@
+         device: torch.device,
+     ):
+         super().__init__(kv_cache_spec, layer_names, vllm_config, device)
++        self.qwen4_sm120_bi = require_qwen4_bi_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
+         self.num_speculative_blocks = get_mamba_num_speculative_blocks(vllm_config)
+         self.checkpoint_alignment = get_kv_cache_checkpoint_alignment(vllm_config)
+         self.compilation_config = vllm_config.compilation_config
+@@ -487,6 +497,11 @@
+                 no_prior_state &= m.is_prefilling
+             else:
+                 no_prior_state = torch.zeros_like(no_prior_state)
++            if self.qwen4_sm120_bi and m.is_prefilling is not None:
++                resumed_prefill = m.is_prefilling & (query_lens_cpu > 0) & ~no_prior_state
++                prior = m.seq_lens_cpu_upper_bound - query_lens_cpu
++                if bool((resumed_prefill & ((query_lens_cpu == 1) | (prior % 64 != 0))).any()):
++                    raise RuntimeError("Unexpected unaligned or single-token resumed BI prefill")
+             num_decodes, num_prefills, num_decode_tokens, num_prefill_tokens = (
+                 split_decodes_and_prefills(
+                     m.replace(is_prefilling=no_prior_state),
+@@ -682,7 +697,7 @@
+                 assert non_spec_query_start_loc_cpu is not None
+             nums_dict, batch_ptr, token_chunk_offset_ptr = (
+                 compute_causal_conv1d_metadata(
+-                    non_spec_query_start_loc_cpu,
++                    prefill_query_start_loc_cpu if self.qwen4_sm120_bi else non_spec_query_start_loc_cpu,
+                     device=query_start_loc.device,
+                 )
+             )
+--- a/vllm/v1/attention/selector.py
++++ b/vllm/v1/attention/selector.py
+@@ -237,6 +237,14 @@
+     mamba_type: MambaAttentionBackendEnum,
+ ) -> type[AttentionBackend]:
+     """Select which mamba attention backend to use and lazily import it."""
++    # Config-dependent experimental selection must not enter the global cache.
++    if mamba_type == MambaAttentionBackendEnum.GDN_ATTN:
++        from vllm.config import get_current_vllm_config_or_none
++        from vllm.v1.qwen4_bi import require_config
++        config = get_current_vllm_config_or_none()
++        if config is not None and require_config(config, envs.VLLM_BATCH_INVARIANT):
++            from vllm.v1.attention.backends.gdn_attn import Qwen4ExperimentalBIGDNAttentionBackend
++            return Qwen4ExperimentalBIGDNAttentionBackend
+     return _cached_get_mamba_attn_backend(mamba_type)
+ 
+ 
+--- a/vllm/v1/core/sched/scheduler.py
++++ b/vllm/v1/core/sched/scheduler.py
+@@ -8,6 +8,7 @@
+ from math import lcm
+ from typing import Any
+ 
++from vllm import envs
+ from vllm.compilation.cuda_graph import CUDAGraphStat
+ from vllm.config import KVEventsConfig, VllmConfig
+ from vllm.distributed.aux_output_connector.connector import (
+@@ -90,6 +91,7 @@
+ )
+ from vllm.v1.outputs import DraftTokenIds, KVConnectorOutput, ModelRunnerOutput
+ from vllm.v1.request import Request, RequestStatus, StreamingUpdate
++from vllm.v1.qwen4_bi import limit_prefill, require_config as require_qwen4_bi_config
+ from vllm.v1.spec_decode.dynamic.utils import build_dynamic_sd_schedule_lookup
+ from vllm.v1.spec_decode.metrics import SpecDecodingStats
+ from vllm.v1.structured_output import StructuredOutputManager
+@@ -114,6 +116,7 @@
+         collect_stats: bool = False,
+     ) -> None:
+         self.vllm_config = vllm_config
++        self.qwen4_sm120_bi = require_qwen4_bi_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
+         self.scheduler_config = vllm_config.scheduler_config
+         self.cache_config = vllm_config.cache_config
+         self.lora_config = vllm_config.lora_config
+@@ -887,6 +890,10 @@
+             num_new_tokens = self._reserve_prefill_lookahead(
+                 request, request.num_computed_tokens, num_new_tokens
+             )
++            if self.qwen4_sm120_bi:
++                num_new_tokens = limit_prefill(
++                    request.num_computed_tokens, request.num_prompt_tokens, num_new_tokens
++                )
+ 
+             if num_new_tokens == 0:
+                 # The request cannot be scheduled because one of the following
+@@ -1458,6 +1465,10 @@
+                     num_new_tokens = self._reserve_prefill_lookahead(
+                         request, num_computed_tokens, num_new_tokens
+                     )
++                    if self.qwen4_sm120_bi:
++                        num_new_tokens = limit_prefill(
++                            num_computed_tokens, request.num_prompt_tokens, num_new_tokens
++                        )
+ 
+                     if (
+                         request.has_encoder_inputs
+@@ -1889,6 +1900,8 @@
+         tokens out of order, and for connectors with a pending KV hand-off,
+         which the preemption's block free would leave without valid KV.
+         """
++        if self.qwen4_sm120_bi:
++            raise RuntimeError("Preemption is outside the experimental Qwen4 BI contract")
+         assert request.status == RequestStatus.RUNNING, (
+             "Only running requests can be preempted"
+         )
+@@ -3225,6 +3238,8 @@
+         return request_id in self.requests
+ 
+     def add_request(self, request: Request) -> None:
++        if self.qwen4_sm120_bi and (request.has_encoder_inputs or request.resumable):
++            raise ValueError("Experimental Qwen4 BI supports only non-streaming text input")
+         self._idle_step = None
+         existing = self.requests.get(request.request_id)
+         if existing is not None:
+--- /dev/null
++++ b/vllm/v1/qwen4_bi.py
+@@ -0,0 +1,81 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Experimental, deliberately constrained Qwen4 SM120 BI policy.
++
++This module contains no device imports, so scheduler policy can be tested on CPU.
++"""
++CHUNK = 64
++
++
++def enabled(config):
++    extra = getattr(config, "additional_config", None)
++    return isinstance(extra, dict) and extra.get("qwen4_sm120_bi") is True
++
++
++def require_config(config, global_bi):
++    """Fail closed for modes outside the first integration experiment."""
++    if not enabled(config):
++        return False
++    model, cache, sched, parallel = (
++        config.model_config, config.cache_config, config.scheduler_config, config.parallel_config
++    )
++    text = model.hf_text_config
++    checks = (
++        (global_bi, "VLLM_BATCH_INVARIANT=1 is required"),
++        (type(text).__name__ == "Qwen4ExpTextConfig", "Qwen4ExpTextConfig is required"),
++        (str(model.dtype) == "torch.bfloat16", "BF16 model dtype is required"),
++        (getattr(text, "linear_num_key_heads", None) == 16
++         and getattr(text, "linear_num_value_heads", None) == 32
++         and getattr(text, "linear_key_head_dim", None) == 128
++         and getattr(text, "linear_value_head_dim", None) == 128
++         and getattr(text, "linear_conv_kernel_dim", None) == 4
++         and not getattr(text, "linear_allow_neg_eigval", False), "untested GDN geometry"),
++        (model.enforce_eager, "Eager mode is required"),
++        (config.quant_config is None, "quantized weights are unsupported"),
++        (model.runner_type == "generate" and not model.is_encoder_decoder, "text generation only"),
++        (cache.cache_dtype in ("auto", "bfloat16"), "BF16 main KV is required"),
++        (not cache.enable_prefix_caching, "prefix caching is unsupported"),
++        (not cache.use_replayssm and not cache.use_kda_recoverssm, "ReplaySSM/RecoverSSM are unsupported"),
++        (config.speculative_config is None, "speculative decoding is unsupported"),
++        (config.kv_transfer_config is None and config.ec_transfer_config is None, "KV/EC transfer is unsupported"),
++        (config.lora_config is None, "LoRA is unsupported"),
++        (not sched.async_scheduling, "async scheduling is unsupported"),
++        (parallel.tensor_parallel_size == parallel.pipeline_parallel_size == parallel.data_parallel_size == 1,
++         "only single-device TP/PP/DP=1 is supported"),
++        (getattr(parallel, "prefill_context_parallel_size", 1) == 1
++         and getattr(parallel, "decode_context_parallel_size", 1) == 1, "context parallelism is unsupported"),
++        (sched.max_num_batched_tokens >= CHUNK + 1
++         and (sched.max_num_scheduled_tokens is None or sched.max_num_scheduled_tokens >= CHUNK + 1),
++         "token budget must be at least 65"),
++        (sched.long_prefill_token_threshold == 0 or sched.long_prefill_token_threshold >= CHUNK + 1,
++         "long-prefill cap must be zero or at least 65"),
++    )
++    for ok, reason in checks:
++        if not ok:
++            raise ValueError("Experimental Qwen4 SM120 BI: " + reason)
++    requested = config.additional_config.get("gdn_prefill_backend", "auto")
++    if requested not in ("auto", "triton"):
++        raise ValueError("Experimental Qwen4 SM120 BI requires the Triton GDN backend")
++    return True
++
++
++def limit_prefill(computed, prompt_length, proposed):
++    """Bound a fresh prompt's chunk; never send a one-token resumed prefill.
++
++    Non-final chunks are multiples of 64, and final chunks may have any
++    length except 1 when a previous prefill chunk already exists.
++    """
++    if min(computed, prompt_length, proposed) < 0:
++        raise ValueError("negative scheduler counter")
++    if computed >= prompt_length or proposed == 0:
++        return proposed
++    if computed % CHUNK:
++        raise RuntimeError("BI prefill resumed at an unaligned position")
++    remaining = prompt_length - computed
++    if computed and remaining == 1:
++        raise RuntimeError("BI prefill resumed with a single-token tail")
++    if proposed >= remaining:
++        return remaining
++    cut = proposed // CHUNK * CHUNK
++    if remaining - cut == 1:
++        cut = max(0, cut - CHUNK)
++    return cut

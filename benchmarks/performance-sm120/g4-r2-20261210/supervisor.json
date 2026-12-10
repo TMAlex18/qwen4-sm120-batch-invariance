@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "run_id": "g4-r2-20261210",
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "status": "completed",
+  "mode_order": [
+    "off_eager",
+    "bi_eager",
+    "bi_graph"
+  ],
+  "started_unix": 1796868592.9396908,
+  "runs": [
+    {
+      "mode": "off_eager",
+      "status": "completed",
+      "started_unix": 1796868592.9491065,
+      "worker_pid": 7186,
+      "elapsed_seconds": 965.0395953770001,
+      "returncode": 0,
+      "finished_unix": 1796869557.9914463,
+      "report_sha256": "fedf68bd1425d5b4fd21e5a15450af611d4d80dc6c919186bbb9e40f30b93d18",
+      "report_status": "completed",
+      "completed_timed": 70,
+      "log_sha256": "8d95738b778e978f1d2d8b07d1c46527faaeb1ffbaf3c0acea432de195de3fd6"
+    },
+    {
+      "mode": "bi_eager",
+      "status": "completed",
+      "started_unix": 1796869569.7461545,
+      "worker_pid": 11515,
+      "elapsed_seconds": 975.0364606290004,
+      "returncode": 0,
+      "finished_unix": 1796870544.7864091,
+      "report_sha256": "945cd1e0415e8a1584573cc3d84a35b24dc04130201108d428c40d94354bb379",
+      "report_status": "completed",
+      "completed_timed": 70,
+      "log_sha256": "0803748b2954588c5ab3af2f11b3ab30c1bcc3728eabb0d6222323ccade0ec2c"
+    },
+    {
+      "mode": "bi_graph",
+      "status": "completed",
+      "started_unix": 1796870557.5539067,
+      "worker_pid": 15662,
+      "elapsed_seconds": 935.0376168680004,
+      "returncode": 0,
+      "finished_unix": 1796871492.5946455,
+      "report_sha256": "58f8df88dee83b86fbefe1f47201b6310c281ee7ab3d22530fe85a99cc3076ba",
+      "report_status": "completed",
+      "completed_timed": 70,
+      "log_sha256": "cb60d92101523347fd4a142d394a0f6d1baf36f662dec60d2719fc8332898839"
+    }
+  ],
+  "finished_unix": 1796871492.5976632
+}

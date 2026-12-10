@@ -1,0 +1,97 @@
+{
+  "verified_calls": 583,
+  "route_exact_calls": 583,
+  "verified_single_iteration_calls": 466,
+  "frozen": {
+    "single_token": {
+      "1": {
+        "n": 183,
+        "top1": 183,
+        "exact_top20": 183,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "2": {
+        "n": 366,
+        "top1": 366,
+        "exact_top20": 366,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "3": {
+        "n": 120,
+        "top1": 120,
+        "exact_top20": 120,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "4": {
+        "n": 240,
+        "top1": 240,
+        "exact_top20": 240,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      }
+    },
+    "long_generation_vs_serial": {
+      "n": 112,
+      "exact_token_ids": 112,
+      "exact_output": 112
+    },
+    "repeated_conditions": {
+      "n": 140,
+      "exact_output": 140
+    }
+  },
+  "frozen_gate": true,
+  "mixed": {
+    "comparisons": 32,
+    "token_exact": 32,
+    "output_exact": 32
+  },
+  "long": {
+    "comparisons": 88,
+    "token_exact": 88,
+    "output_exact": 88
+  },
+  "prior_v3_comparison": {
+    "comparisons": 1059,
+    "token_exact": 1059,
+    "output_exact": 1059
+  },
+  "prior_v3_by_suite": {
+    "frozen": {
+      "comparisons": 1021,
+      "token_exact": 1021,
+      "output_exact": 1021
+    },
+    "mixed": {
+      "comparisons": 38,
+      "token_exact": 38,
+      "output_exact": 38
+    }
+  },
+  "scheduler_phases": {
+    "prefill": 1364,
+    "decode": 5037,
+    "mixed": 830
+  },
+  "long_scheduler_phases": {
+    "prefill": 826,
+    "decode": 3213,
+    "mixed": 778
+  },
+  "competitive_query_rows": 191405,
+  "canonical_query_rows": 3716500,
+  "fixed_norm_calls": 216930,
+  "max_visible_groups": 4095,
+  "max_context_requests": 9,
+  "missing_mixed_coverage": [],
+  "accounting_failures": [],
+  "long_failed": [],
+  "mixed_failed": [],
+  "prior_v3_failed": [],
+  "observed_batch_invariance": true,
+  "prior_v3_compatibility": true,
+  "gate_pass": true
+}

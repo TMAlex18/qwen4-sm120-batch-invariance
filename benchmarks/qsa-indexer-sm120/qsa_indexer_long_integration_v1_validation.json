@@ -1,0 +1,19 @@
+{
+  "batch_exact": 51,
+  "batch_total": 51,
+  "partition_exact": 5,
+  "partition_total": 5,
+  "history_exact": 3,
+  "history_total": 3,
+  "tensor_comparisons": 481,
+  "exact_tensor_comparisons": 481,
+  "canonical_comparisons": 59,
+  "untouched_comparisons": 59,
+  "competitive_query_rows": 3117,
+  "boundary_tie_query_rows": 877,
+  "reference_samples": 6,
+  "reference_max_rel_l2": 0.0028452356345951557,
+  "reference_pass": true,
+  "failed": [],
+  "gate_pass": true
+}

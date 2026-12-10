@@ -1,0 +1,22 @@
+# Strict threshold decode-only Graph candidate
+
+The accepted bounded strict Eager 258 has passed both full-model gates: 583/583, 1162/1162 exact, 3716500 actual selector rows; warmed 70/70 timed and 217 exact sequences with median observed throughput ratio 1.01557 versus HC Eager258. Preserve the accepted Eager and HC Graph references.
+
+Patch 0013 extends the byte-pinned strict Eager overlay only in its policy module. It composes the accepted HC Graph policy with the existing strict opt-in checks; exact decode request sizes 1/2/3/4, FULL_DECODE_ONLY, no prefill captures, compile mode NONE, budget258/static cap128, single device and all inherited guards. The strict selector, indexer ops, HC and all other source bytes are unchanged.
+
+```
+python tools/build_qwen4_threshold_graph_candidate.py artifacts/qwen4-strict-threshold-graph-overlay-v1 --patch patches/vllm/0013-qwen4-strict-threshold-decode-graph.patch --zip artifacts/qwen4-strict-threshold-graph-overlay-v1.zip
+```
+ZIP SHA-256 `8a9e15d55a3065a61abbdbc2116547406ecfb5ef5f31a6f31594aff837a837f3`; policy `69d2e85f3f7da6742935bd31d24626e1a2c4839aac5bf1e8eeb836332a10be14`.
+
+The real Graph worker is submitted after independent revalidation of the strict Eager gates. It reuses the frozen 583-call 258 Graph workload/coverage, compares all 1162 binary output fingerprints against strict Eager, and separately compares to accepted HC Graph outputs, exact scheduler steps and actual replay descriptors. The original 81-HC-calls-per-captured-forward contract remains. Each actual capture must execute ten strict selector calls, each producing a status tensor of exact request width; retain the distinct status buffers as diagnostic evidence, without host reads or sync in capture. After each actual recorded replay, read these buffers outside capture and verify every certificate status; reject a legacy selector dispatch in capture or audited Eager. This deliberately adds untimed synchronization and retained buffers for correctness only. Expected 5037 replay steps, 95400 replay certificate rows, 3621100 Eager certificate rows; no synthetic replay observations. Verify all original route/cache/context requirements. If capture or exactness fails, preserve actual negative evidence rather than relax checks.
+
+Worker `experiments/qwen4_threshold_graph_regression_v1.py`, checker `tools/check_qwen4_threshold_graph_regression.py`, controller `tools/run_qwen4_threshold_graph_regression.py`. Results under artifacts/threshold-graph-regression-v1. CPU tests cover policy-only reproducibility, explicit import provenance, capture metadata and the complete independent checker using temporary fixtures derived from frozen prior evidence (not GPU observations). Separate warmed Graph performance remains pending; do not use audited replay latency as a performance measure.
+
+## Full-model numerical PASS; warmed Graph submitted
+
+The [actual Graph regression](../benchmarks/performance-sm120/threshold-graph-regression-v1/README.md) passed all 583 calls, all 1162 exact outputs against both strict Eager and HC Graph, 5037 actual replays, all 95400 replay-produced certificate rows and 3621100 Eager certificate rows, zero recovery. Separate warmed Graph worker `experiments/qwen4_threshold_graph_performance_v1.py`, independent checker `tools/check_qwen4_threshold_graph_performance.py` and controller `tools/run_qwen4_threshold_graph_performance.py` are submitted. Identical overlay, 14 profiles, 28 warmups, 70 timed calls; first warmup audits actual replay descriptors and Eager strict/HC paths, but does not retain diagnostic status buffers or read replay status. The timed calls remove all diagnostic hooks. Compare sequence groups and medians to both strict Eager258 and accepted HC Graph258; sequential same-device control, not clock-locked. No Graph speedup or warmed acceptance claimed yet.
+
+## Final bounded acceptance
+
+Both strict Eager and strict Graph full-model numerical and warmed gates passed. The [latest warmed Graph result](../benchmarks/performance-sm120/threshold-graph-performance-v1/README.md) records 70/70 timed calls, 217/217 exact sequences, zero timed JIT, 504 actual first-warmup replays and 1536010 certified Eager audit rows, zero recovery. Latest Graph median observed throughput 102.23% versus HC Graph and 117.39% versus original Off Eager for generation/mixed. Sequential clocks differ; no causal attribution. All previous references are frozen. No subsequent GPU job submitted by the final archival step.

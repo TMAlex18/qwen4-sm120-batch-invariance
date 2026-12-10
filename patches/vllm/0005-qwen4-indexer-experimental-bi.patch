@@ -1,0 +1,151 @@
+--- a/vllm/models/qwen4_exp/common/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/common/qsa_indexer.py
+@@ -19,6 +19,7 @@
+ import torch
+ from torch import nn
+ 
++from vllm import envs
+ from vllm.config import (
+     CacheConfig,
+     VllmConfig,
+@@ -54,6 +55,31 @@
+     MLAAttentionSpec,
+     SparseCacheRole,
+ )
++
++
++from vllm.v1.qwen4_bi import require_config as require_qwen4_bi_config
++
++
++def require_indexer_config(config):
++    if not require_qwen4_bi_config(config, envs.VLLM_BATCH_INVARIANT):
++        return False
++    model=config.model_config
++    sched=config.scheduler_config
++    text=model.hf_text_config
++    if (
++        not 1 <= model.max_model_len <= 1024
++        or not 1 <= sched.max_num_batched_tokens <= 1024
++        or not 1 <= sched.max_num_seqs <= 4
++        or not model.uses_mrope
++        or text.indexer_n_heads != 4 or text.indexer_kv_heads != 1
++        or text.indexer_head_dim != 128 or text.indexer_compress_ratio != 4
++        or text.indexer_budget != 2048
++        or config.attention_config.resolve_indexer_kv_dtype("bf16") != "fp8"
++        or config.kernel_config.sparse_indexer_topk_backend != "auto"
++        or getattr(config.attention_config,"hisparse_config",None) is not None
++    ):
++        raise ValueError("Experimental Qwen4 BI indexer requires tested short-context configuration")
++    return True
+ 
+ 
+ def canonical_qsa_rope_positions(positions: torch.Tensor) -> torch.Tensor:
+@@ -849,6 +875,39 @@
+         return (KVCacheLayout.BLNHC, KVCacheLayout.BLHNC)
+ 
+ 
++class Qwen4ExperimentalBIIndexerMetadataBuilder(QSAIndexerMetadataBuilder):
++    def __init__(self, kv_cache_spec, layer_names, vllm_config, device):
++        if not require_indexer_config(vllm_config):
++            raise ValueError("Experimental Qwen4 BI indexer requires explicit opt-in")
++        if device.type != "cuda" or torch.cuda.get_device_capability(device) != (12, 0):
++            raise ValueError("Experimental Qwen4 BI indexer requires SM120")
++        super().__init__(kv_cache_spec, layer_names, vllm_config, device)
++        if self.is_circular_buffer:
++            valid = self.storage_block_size == 4 and kv_cache_spec.dtype == torch.bfloat16 and kv_cache_spec.head_size == 140
++        else:
++            valid = (self.storage_block_size == 272 and self.compress_ratio == 4
++                     and kv_cache_spec.dtype == torch.float8_e4m3fn and kv_cache_spec.head_size == 128)
++        if not valid:
++            raise ValueError("Unsupported Qwen4 BI indexer cache spec")
++
++    def build(self, common_prefix_len, common_attn_metadata, fast_build=False):
++        md=super().build(common_prefix_len,common_attn_metadata,fast_build)
++        if (md.max_seq_len > 1024 or md.num_actual_tokens > 1024
++                or md.decode_query_len > 1):
++            raise RuntimeError("Unsupported Qwen4 BI indexer metadata")
++        return md
++
++
++class Qwen4ExperimentalBIIndexerBackend(QSAIndexerBackend):
++    @staticmethod
++    def get_builder_cls():
++        return Qwen4ExperimentalBIIndexerMetadataBuilder
++
++    @classmethod
++    def supports_batch_invariance(cls) -> bool:
++        return True
++
++
+ class _QSAIndexerCache(nn.Module, AttentionLayerBase):
+     supports_dcp = False
+ 
+@@ -863,6 +922,12 @@
+         compress_ratio: int = 1,
+     ) -> None:
+         super().__init__()
++        self._qwen4_sm120_bi = require_indexer_config(vllm_config)
++        if self._qwen4_sm120_bi and (
++            compress_ratio != 4
++            or (head_size, dtype) not in ((140, torch.bfloat16), (128, torch.float8_e4m3fn))
++        ):
++            raise ValueError("Unsupported Qwen4 BI indexer key cache")
+         if head_size <= 0:
+             raise ValueError("QSA cache head size must be positive")
+         if compress_ratio <= 0:
+@@ -898,6 +963,8 @@
+         super().bind_kv_cache(kv_cache.transpose(1, 2))
+ 
+     def get_attn_backend(self) -> type[AttentionBackend]:
++        if self._qwen4_sm120_bi:
++            return Qwen4ExperimentalBIIndexerBackend
+         return QSAIndexerBackend
+ 
+     def get_block_size_alignment(self, vllm_config: VllmConfig) -> int:
+--- a/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
+@@ -21,6 +21,7 @@
+     QSAIndexerMetadata,
+     QSARawKeyCache,
+     canonical_qsa_rope_positions,
++    require_indexer_config,
+ )
+ from .ops.qsa_prepare import qsa_prepare
+ 
+@@ -107,6 +108,7 @@
+         prefix: str = "",
+     ) -> None:
+         super().__init__()
++        self._qwen4_sm120_bi = require_indexer_config(vllm_config)
+         if vllm_config.cache_config is None:
+             raise ValueError("QSA requires a paged KV cache")
+         if vllm_config.model_config.dtype != torch.bfloat16:
+@@ -140,6 +142,11 @@
+             self.index_kv_heads,
+             self.compress_ratio,
+         )
++        if self._qwen4_sm120_bi and (
++            not self.use_fused_pre_indexer
++            or tuple(getattr(rotary_emb,"mrope_section",()) or ()) != (11,11,10)
++        ):
++            raise ValueError("Unsupported Qwen4 BI indexer rotary or fused prepare")
+         self.prefix = prefix
+         # MTP step 0 selects the target-aligned rows; later steps reuse them
+         # while continuing to update the QSA indexer cache.
+@@ -273,6 +280,16 @@
+         )
+ 
+         raw_metadata, compressed_metadata = metadata
++        if self._qwen4_sm120_bi and (
++            not attn.use_fused_qsa_prepare or self.skip_topk
++            or self.topk_backend != "auto"
++            or raw_metadata.max_seq_len > 1024 or compressed_metadata.max_seq_len > 1024
++            or raw_metadata.num_actual_tokens > 1024
++            or raw_metadata.storage_block_size != 4
++            or compressed_metadata.storage_block_size != 272
++            or compressed_metadata.compress_ratio != 4
++        ):
++            raise RuntimeError("Unsupported Qwen4 BI indexer dispatch")
+         num_tokens = raw_metadata.num_actual_tokens
+         projected_qk = projected_qk[:num_tokens]
+         positions = positions[..., :num_tokens]

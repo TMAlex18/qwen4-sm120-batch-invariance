@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "budget": 258,
+  "manifest": {
+    "scope": "experimental HC Eager 258 strict threshold; repaired indexer import; full model gate pending",
+    "files": {
+      "vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py": {
+        "baseline": "7c174c46867216771c1d05eee0c49358f295bb662850e518a42ec5e4030032b1",
+        "candidate": "a8b6943b806fdfd3209aa3b6ab5d9a762d291eb790e20bdc022e8041f6f04152"
+      },
+      "vllm/v1/attention/backends/gdn_attn.py": {
+        "baseline": "7d21df1536efe8cf88bde2757f6cb1d8e87c666cedd030db50532eb1c1bbe91e",
+        "candidate": "9e1cd19e8252683b6ea53f00629d0f1d11be58bd8d92772966710fb98d6687b8"
+      },
+      "vllm/v1/attention/selector.py": {
+        "baseline": "b0a898629f620e52f6195aecd56787c22fb79f1dbf7062188edbbb3812030081",
+        "candidate": "d2bcb62b0bddbc0d54669b58218a9d5d466d2ae96c0f16a705f1f37cf71f7437"
+      },
+      "vllm/v1/core/sched/scheduler.py": {
+        "baseline": "7b5133b17505030b2e06d97a2716beef4f3d75a9cc180f78657a78fbe9045078",
+        "candidate": "2c594bc1ebd474189f65a4c5fd44c50d6c75e191dacdca60bd3f67785d6b32bb"
+      },
+      "vllm/v1/qwen4_bi.py": {
+        "baseline": null,
+        "candidate": "b0edfa3024080204460bc838bad717d9fe752309499500ce751205c7cbaecab3"
+      },
+      "vllm/models/qwen4_exp/nvidia/qsa.py": {
+        "baseline": "870f85f546728d6d507f7ae74e02779c30d2c082ef4c383bcb7f58bd765dfc87",
+        "candidate": "e7b58c6de1277e845183502470ba87fa892a41d24d4537ed286b7447b8d7fc94"
+      },
+      "vllm/models/qwen4_exp/nvidia/ops/qsa.py": {
+        "baseline": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+        "candidate": "777c56279906b2ccdb4a2d699fa48fef432f4685c7651b1d7103168be4f01bef"
+      },
+      "vllm/models/qwen4_exp/nvidia/ple_layer.py": {
+        "baseline": "b344ea19def91955d54e43df517b605f39d5029ffb7332c43e8676699ee49bbd",
+        "candidate": "8195a44d74e4d3f3ef24403f0b53051182a8cf61ce0afe128344bd9808acac30"
+      },
+      "vllm/models/qwen4_exp/common/qsa_indexer.py": {
+        "baseline": "24bbe175c54f74f71f11017d7cc945c000c5631888f8d1b07f9ff6cc34dabf66",
+        "candidate": "1baab3c90f097d91859b57321af40fd22ece667d3bfaf2c2f4bfba3198bad289"
+      },
+      "vllm/models/qwen4_exp/nvidia/qsa_indexer.py": {
+        "baseline": "36099fd07515359669518fbbbefc0bd59de7afe3ac382e76d020f699d4516202",
+        "candidate": "d7b2d56aa7be9ad219279b22f83ed19c88bc80b02c45d9657ca8de18f43300d5"
+      },
+      "vllm/v1/qwen4_bi_gdn_norm.py": {
+        "baseline": null,
+        "candidate": "47abc9c35b21a177d135f63a66689a73c8059a6b1656292be772f87cfa80a014"
+      },
+      "vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py": {
+        "baseline": "797514a28795df414cf9d7266c6156d6e36485a149445abf1462ac0f115a69d6",
+        "candidate": "47f1346d67c7a085653751ff691d0cae55f89848bbe16e14c25a60e228ae643d"
+      },
+      "vllm/v1/qwen4_bi_qsa_topk.py": {
+        "baseline": null,
+        "candidate": "416195a87cfedb644a31287c77e20473c174ffffb01038e4f1757166274b6415"
+      },
+      "vllm/models/qwen4_exp/nvidia/hyperconnection.py": {
+        "baseline": "32927826670ec210d6fd2c8ed055067cf47b705436ec13109ed238313a217ac9",
+        "candidate": "aa29a2f3acc7832f8791bba2b7d3e37e3e2729842f0912a96bf71a1f413e94c1"
+      },
+      "vllm/v1/qwen4_bi_qsa_threshold_safe.py": {
+        "baseline": null,
+        "candidate": "a39429d1d0ab3909054378429fd3f3df44e2caf41e7c887931891a6d431e838b"
+      }
+    },
+    "dependencies": {
+      "vllm/third_party/flash_linear_attention/ops/layernorm_guard.py": "64ffce7f1f394b6fedabbca74d5dbca7b7b20c6af5d7a3988120764d5234d0de",
+      "vllm/model_executor/determinism/batch_invariant.py": "94d52b1461bfb8982cc9fa7f1b7fb33b5b97cba4d033c52d534a138af79fa85c",
+      "vllm/model_executor/determinism/batch_invariant_configs.py": "c76c3f24aaab067a72b869c73e5c767c08418e162508290a41ee79217abc4bb3",
+      "vllm/model_executor/layers/linear.py": "086d7846cbe362d96f90276641462bde294f5c4af19c3f20fc3a79a8503cace0",
+      "vllm/models/qwen4_exp/nvidia/ops/hc.py": "9452a8c52ebd90df6b9d5d5287c6c8a0d95e85748493fbf86cdec481aec8c7c4",
+      "vllm/models/qwen4_exp/nvidia/model.py": "e8519db0ead8818c05136b90f19a5e16ffae884a4752250c3cc2880629ed1541"
+    }
+  },
+  "prior_hc_comparison": {
+    "comparisons": 1162,
+    "token_exact": 1162,
+    "output_exact": 1162,
+    "by_suite": {
+      "long": {
+        "comparisons": 103,
+        "token_exact": 103,
+        "output_exact": 103
+      },
+      "mixed": {
+        "comparisons": 38,
+        "token_exact": 38,
+        "output_exact": 38
+      },
+      "frozen": {
+        "comparisons": 1021,
+        "token_exact": 1021,
+        "output_exact": 1021
+      }
+    },
+    "failures": []
+  },
+  "original_v4_gate": {
+    "verified_calls": 583,
+    "route_exact_calls": 583,
+    "verified_single_iteration_calls": 466,
+    "frozen": {
+      "single_token": {
+        "1": {
+          "n": 183,
+          "top1": 183,
+          "exact_top20": 183,
+          "mean_overlap": 20,
+          "mean_common_logprob_mae": 0.0
+        },
+        "2": {
+          "n": 366,
+          "top1": 366,
+          "exact_top20": 366,
+          "mean_overlap": 20,
+          "mean_common_logprob_mae": 0.0
+        },
+        "3": {
+          "n": 120,
+          "top1": 120,
+          "exact_top20": 120,
+          "mean_overlap": 20,
+          "mean_common_logprob_mae": 0.0
+        },
+        "4": {
+          "n": 240,
+          "top1": 240,
+          "exact_top20": 240,
+          "mean_overlap": 20,
+          "mean_common_logprob_mae": 0.0
+        }
+      },
+      "long_generation_vs_serial": {
+        "n": 112,
+        "exact_token_ids": 112,
+        "exact_output": 112
+      },
+      "repeated_conditions": {
+        "n": 140,
+        "exact_output": 140
+      }
+    },
+    "frozen_gate": true,
+    "mixed": {
+      "comparisons": 32,
+      "token_exact": 32,
+      "output_exact": 32
+    },
+    "long": {
+      "comparisons": 88,
+      "token_exact": 88,
+      "output_exact": 88
+    },
+    "prior_v3_comparison": {
+      "comparisons": 1059,
+      "token_exact": 1059,
+      "output_exact": 1059
+    },
+    "prior_v3_by_suite": {
+      "frozen": {
+        "comparisons": 1021,
+        "token_exact": 1021,
+        "output_exact": 1021
+      },
+      "mixed": {
+        "comparisons": 38,
+        "token_exact": 38,
+        "output_exact": 38
+      }
+    },
+    "scheduler_phases": {
+      "prefill": 1359,
+      "decode": 5037,
+      "mixed": 760
+    },
+    "long_scheduler_phases": {
+      "prefill": 823,
+      "decode": 3213,
+      "mixed": 708
+    },
+    "competitive_query_rows": 191405,
+    "canonical_query_rows": 3716500,
+    "fixed_norm_calls": 214680,
+    "max_visible_groups": 4095,
+    "max_context_requests": 9,
+    "missing_mixed_coverage": [],
+    "accounting_failures": [],
+    "long_failed": [],
+    "mixed_failed": [],
+    "prior_v3_failed": [],
+    "observed_batch_invariance": true,
+    "prior_v3_compatibility": true,
+    "gate_pass": true
+  },
+  "actual_threshold_routes": {
+    "calls": 79160,
+    "fast_rows": 3716500,
+    "recovered_rows": 0,
+    "total_rows": 3716500
+  },
+  "actual_hc_routes": {
+    "steps": 7156,
+    "scheduled_tokens": 371650,
+    "hc_calls": 579636,
+    "hc_merged_calls": 572480,
+    "hc_final_calls": 7156,
+    "hc_rows": 30103650
+  },
+  "report_sha256": "da8f76f4920bc3c09eeb26985a7c837258b5e33a3164da349ba49f70c42a2ef0",
+  "records_sha256": "3ab5d7e5ee82ba8d4b0a04ce1ab1d55f18f78fd4cc6a6e5548c64078880f9063",
+  "gate_pass": true,
+  "limitations": [
+    "Eager 258 only; no Graph change or timed performance evidence",
+    "returned Top-20 and exact sampled schedule, not full-vocabulary equivalence or task accuracy",
+    "invalid valid score/geometry aborts CUDA context"
+  ]
+}

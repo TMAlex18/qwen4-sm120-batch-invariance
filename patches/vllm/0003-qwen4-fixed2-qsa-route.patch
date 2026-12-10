@@ -1,0 +1,171 @@
+--- a/vllm/models/qwen4_exp/nvidia/qsa.py
++++ b/vllm/models/qwen4_exp/nvidia/qsa.py
+@@ -63,6 +63,7 @@
+     SparseCacheRole,
+     get_kv_quant_mode,
+ )
++from vllm.v1.qwen4_bi import require_config as require_qwen4_bi_config
+ from vllm.v1.worker.workspace import current_workspace_manager
+ 
+ from ..common.qsa_indexer import QSAIndexerMetadata, qsa_kv_cache_dtype
+@@ -211,7 +212,8 @@
+             vllm_config.parallel_config
+         )
+         self.is_nvfp4 = kv_cache_spec.kv_quant_mode.is_nvfp4
+-        self.use_flashinfer = not self.is_nvfp4 and is_flashinfer_qsa_supported(
++        self.qwen4_sm120_bi = require_qwen4_bi_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
++        self.use_flashinfer = not self.qwen4_sm120_bi and not self.is_nvfp4 and is_flashinfer_qsa_supported(
+             kv_cache_spec.dtype,
+             self.block_size,
+             block_topk,
+@@ -406,6 +408,12 @@
+     @classmethod
+     def supports_kv_connector(cls) -> bool:
+         return False
++
++
++class Qwen4ExperimentalBIQSABackend(Qwen4ExpQSABackend):
++    @classmethod
++    def supports_batch_invariance(cls) -> bool:
++        return True
+ 
+ 
+ class Qwen4ExpQSAHiSparseBackend(Qwen4ExpQSABackend):
+@@ -590,6 +598,8 @@
+                 return output
+             prefill_rows = slice(num_decode_tokens, num_tokens)
+             flashinfer_prefill = nvidia_metadata.flashinfer_prefill
++            if getattr(layer, "_qwen4_sm120_bi", False) and flashinfer_prefill is not None:
++                raise RuntimeError("Unexpected FlashInfer prefill metadata in Qwen4 BI")
+             if flashinfer_prefill is None:
+                 self.attend(
+                     layer,
+@@ -700,6 +710,7 @@
+             positions=positions,
+             compress_ratio=layer.indexer.compress_ratio if valid_counts is None else 0,
+             valid_counts=valid_counts,
++            bi_fixed_split=getattr(layer, "_qwen4_sm120_bi", False),
+         )
+ 
+ 
+@@ -720,6 +731,7 @@
+         prefix: str = "",
+     ) -> None:
+         nn.Module.__init__(self)
++        self._qwen4_sm120_bi = require_qwen4_bi_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
+         cache_config = vllm_config.cache_config
+         model_config = vllm_config.model_config
+         if cache_config is None:
+@@ -863,9 +875,18 @@
+         )
+         self.index_group = index_group
+         self.hisparse_cache = index_group.cache(0) if index_group else None
+-        self.attn_backend = (
+-            Qwen4ExpQSAHiSparseBackend if index_group else Qwen4ExpQSABackend
+-        )
++        if self._qwen4_sm120_bi:
++            if (index_group is not None or self.kv_cache_torch_dtype != torch.bfloat16
++                    or self.num_heads != 16 or self.num_kv_heads != 2 or self.head_dim != 256
++                    or config.indexer_compress_ratio != 4 or config.indexer_budget != 2048
++                    or vllm_config.attention_config.resolve_indexer_kv_dtype("bf16") != "fp8"
++                    or not current_platform.is_cuda() or torch.cuda.get_device_capability() != (12, 0)):
++                raise ValueError("Unsupported experimental Qwen4 BI QSA geometry/backend")
++            self.attn_backend = Qwen4ExperimentalBIQSABackend
++        else:
++            self.attn_backend = (
++                Qwen4ExpQSAHiSparseBackend if index_group else Qwen4ExpQSABackend
++            )
+         self.impl: Qwen4ExpQSAImpl = Qwen4ExpQSAImpl(  # type: ignore[assignment]
+             self.num_heads,
+             self.head_dim,
+@@ -890,7 +911,8 @@
+             else torch.bfloat16
+         )
+         self.flashinfer_qsa_supported = (
+-            index_group is None
++            not self._qwen4_sm120_bi
++            and index_group is None
+             and not self.impl.is_nvfp4
+             and is_flashinfer_qsa_supported(
+                 self.kv_cache_torch_dtype,
+--- a/vllm/models/qwen4_exp/nvidia/ops/qsa.py
++++ b/vllm/models/qwen4_exp/nvidia/ops/qsa.py
+@@ -5,6 +5,8 @@
+ from functools import lru_cache
+ 
+ import torch
++
++from vllm import envs
+ 
+ from vllm.model_executor.warmup.jit_warmup_triton_helper import (
+     TritonWarmupTensor,
+@@ -659,6 +661,8 @@
+     use_prefill_config: bool,
+     num_columns: int,
+     is_fp8: bool = False,
++    *,
++    bi_fixed_split: bool = False,
+ ) -> tuple[int, int, int, int]:
+     """Select (block_n, num_warps, num_tiles, num_splits) for the kernel.
+ 
+@@ -669,6 +673,11 @@
+     sm_90 (Hopper) to _select_sm90_config, and sm_100 (B200/GB200) to
+     _select_sm100_config.
+     """
++    if bi_fixed_split:
++        if not _is_sm120() or is_fp8 or num_kv_heads != 2 or num_columns <= 0:
++            raise ValueError("Unsupported fixed-2 QSA configuration")
++        tiles = triton.cdiv(num_columns, 64)
++        return 64, 2, tiles, min(2, tiles)
+     base_programs = num_rows * num_kv_heads
+     if _is_sm120():
+         BLOCK_N, target_splits, num_warps = _select_sm120_config(
+@@ -726,6 +735,7 @@
+     positions: torch.Tensor | None = None,
+     compress_ratio: int = 0,
+     valid_counts: torch.Tensor | None = None,
++    bi_fixed_split: bool = False,
+ ) -> torch.Tensor:
+     """Run sparse GQA directly over paged BF16 or FP8-e4m3 K/V caches.
+ 
+@@ -814,6 +824,14 @@
+     if not q.shape[0]:
+         return out
+ 
++    if bi_fixed_split and (
++        not envs.VLLM_BATCH_INVARIANT or not _is_sm120()
++        or q.dtype != torch.bfloat16 or k_cache.dtype != torch.bfloat16
++        or v_cache.dtype != torch.bfloat16 or valid_counts is not None
++        or q.shape[1:] != (16, 256) or k_cache.shape[2] != 2
++        or compress_ratio != 4 or indices.shape[1] != 512
++    ):
++        raise ValueError("Unsupported experimental Qwen4 BI QSA tensors")
+     if valid_counts is None and qsa_fp8.use_fp8_decode_kernel(
+         q.shape[0] * k_cache.shape[2], k_cache.dtype
+     ):
+@@ -847,6 +865,7 @@
+         positions=positions,
+         compress_ratio=compress_ratio,
+         valid_counts=valid_counts,
++        bi_fixed_split=bi_fixed_split,
+     )
+ 
+ 
+@@ -866,6 +885,7 @@
+     positions: torch.Tensor | None,
+     compress_ratio: int,
+     valid_counts: torch.Tensor | None,
++    bi_fixed_split: bool = False,
+ ) -> torch.Tensor:
+     """The split-K kernel (and merge) at _select_config's config."""
+     is_fp8 = k_cache.dtype != torch.bfloat16
+@@ -882,7 +902,8 @@
+         block_topk = 0
+         selection_width = indices.shape[1]
+     block_n, partial_warps, num_tiles, num_splits = _select_config(
+-        q.shape[0], k_cache.shape[2], use_prefill_config, selection_width, is_fp8
++        q.shape[0], k_cache.shape[2], use_prefill_config, selection_width, is_fp8,
++        bi_fixed_split=bi_fixed_split,
+     )
+ 
+     # Split=1 writes output directly and compiles out all workspace accesses.

@@ -1,0 +1,67 @@
+{
+  "frozen": {
+    "single_token": {
+      "1": {
+        "n": 183,
+        "top1": 183,
+        "exact_top20": 183,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "2": {
+        "n": 366,
+        "top1": 366,
+        "exact_top20": 366,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "3": {
+        "n": 120,
+        "top1": 120,
+        "exact_top20": 120,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "4": {
+        "n": 240,
+        "top1": 240,
+        "exact_top20": 240,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      }
+    },
+    "long_generation_vs_serial": {
+      "n": 112,
+      "exact_token_ids": 112,
+      "exact_output": 112
+    },
+    "repeated_conditions": {
+      "n": 140,
+      "exact_output": 140
+    }
+  },
+  "frozen_gate": true,
+  "mixed": {
+    "calls": 12,
+    "comparisons": 32,
+    "exact_token_ids": 32,
+    "exact_output": 32,
+    "missing_mixed_coverage": [],
+    "failed_comparisons": []
+  },
+  "verified_single_iteration_calls": 466,
+  "route_exact_calls": 532,
+  "scheduler_phases": {
+    "prefill": 538,
+    "decode": 1824,
+    "mixed": 52
+  },
+  "fixed_norm_calls": 72420,
+  "prior_v2_singleton_comparisons": {
+    "total": 205,
+    "token_exact": 181,
+    "output_exact": 3
+  },
+  "accounting_failures": [],
+  "observed_batch_invariance": true
+}

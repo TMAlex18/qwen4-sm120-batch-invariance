@@ -1,0 +1,1655 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "source_sha256": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+  "candidate_sha256": "14dabc0b04a4a99c3b0fb57b0ecfa275e28246869fd7b626b7bb533f06229d6b",
+  "lengths": [
+    63,
+    1089,
+    2051,
+    4097
+  ],
+  "memory_cap_fraction": 0.009,
+  "reference": "independent FP32 attention on selected logical tokens",
+  "rows": [
+    {
+      "mode": "original",
+      "condition": "single0",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "single1",
+      "request": 1,
+      "prefill_config": [
+        32,
+        8,
+        65,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028579297941178083,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "single2",
+      "request": 2,
+      "prefill_config": [
+        32,
+        8,
+        65,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028729948680847883,
+        "max_abs": 0.000127522274851799
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "single3",
+      "request": 3,
+      "prefill_config": [
+        32,
+        8,
+        65,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.00279775308445096,
+        "max_abs": 9.420141577720642e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "mixed",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "mixed",
+      "request": 1,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0029303659684956074,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "mixed",
+      "request": 2,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028712523635476828,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "mixed",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "reverse",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "reverse",
+      "request": 2,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028712523635476828,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "reverse",
+      "request": 1,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0029303659684956074,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "reverse",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "relocation",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "relocation",
+      "request": 1,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0029303659684956074,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "relocation",
+      "request": 2,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028712523635476828,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "relocation",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "changed_other_kv",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "original",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "single0",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "single1",
+      "request": 1,
+      "prefill_config": [
+        32,
+        8,
+        65,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028579297941178083,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "single2",
+      "request": 2,
+      "prefill_config": [
+        32,
+        8,
+        65,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028729948680847883,
+        "max_abs": 0.000127522274851799
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "single3",
+      "request": 3,
+      "prefill_config": [
+        32,
+        8,
+        65,
+        8
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.00279775308445096,
+        "max_abs": 9.420141577720642e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "mixed",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "mixed",
+      "request": 1,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0029303659684956074,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "mixed",
+      "request": 2,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028712523635476828,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "mixed",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "reverse",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "reverse",
+      "request": 2,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028712523635476828,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "reverse",
+      "request": 1,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0029303659684956074,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "reverse",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "relocation",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "relocation",
+      "request": 1,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0029303659684956074,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "relocation",
+      "request": 2,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.0028712523635476828,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "relocation",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "changed_other_kv",
+      "request": 0,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_off",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        2,
+        33,
+        4
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": false,
+      "prefill_ref": {
+        "rel_l2": 0.002841709414497018,
+        "max_abs": 0.00010844320058822632
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "single0",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "single1",
+      "request": 1,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "single2",
+      "request": 2,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "single3",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "mixed",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "mixed",
+      "request": 1,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "mixed",
+      "request": 2,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "mixed",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "reverse",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "reverse",
+      "request": 2,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "reverse",
+      "request": 1,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "reverse",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "relocation",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "relocation",
+      "request": 1,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      },
+      "decode_ref": {
+        "rel_l2": 0.002825594274327159,
+        "max_abs": 0.00017762184143066406
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "relocation",
+      "request": 2,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      },
+      "decode_ref": {
+        "rel_l2": 0.0028735699597746134,
+        "max_abs": 0.00011661835014820099
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "relocation",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "changed_other_kv",
+      "request": 0,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      },
+      "decode_ref": {
+        "rel_l2": 0.0029139183461666107,
+        "max_abs": 0.0006139948964118958
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    },
+    {
+      "mode": "candidate_on",
+      "condition": "duplicate_long",
+      "request": 3,
+      "prefill_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "decode_config": [
+        64,
+        8,
+        33,
+        33
+      ],
+      "exact_bits": true,
+      "prefill_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      },
+      "decode_ref": {
+        "rel_l2": 0.002781459130346775,
+        "max_abs": 9.956955909729004e-05
+      }
+    }
+  ],
+  "installed_source_unchanged": true,
+  "peak_allocated_bytes": 373145600
+}

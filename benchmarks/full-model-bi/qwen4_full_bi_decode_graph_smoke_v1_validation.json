@@ -1,0 +1,62 @@
+{
+  "comparisons": 62,
+  "token_exact": 62,
+  "output_exact": 62,
+  "verified_calls": 28,
+  "route_exact_calls": 28,
+  "captured_graphs": [
+    {
+      "mode": "FULL",
+      "tokens": 1,
+      "requests": 1,
+      "uniform": 1,
+      "ubatches": 1
+    },
+    {
+      "mode": "FULL",
+      "tokens": 2,
+      "requests": 2,
+      "uniform": 1,
+      "ubatches": 1
+    },
+    {
+      "mode": "FULL",
+      "tokens": 3,
+      "requests": 3,
+      "uniform": 1,
+      "ubatches": 1
+    },
+    {
+      "mode": "FULL",
+      "tokens": 4,
+      "requests": 4,
+      "uniform": 1,
+      "ubatches": 1
+    }
+  ],
+  "graph_replay_steps": 1512,
+  "replay_widths": {
+    "1": 788,
+    "2": 521,
+    "4": 93,
+    "3": 110
+  },
+  "scheduler_phases": {
+    "prefill": 577,
+    "decode": 1512,
+    "mixed": 460
+  },
+  "eager_phases": {
+    "prefill": 577,
+    "mixed": 460
+  },
+  "graph_rows": 2532,
+  "competitive_graph_rows": 1406,
+  "graph_page_open_rows": 9,
+  "graph_competitive_boundary_rows": 1,
+  "max_graph_visible_groups": 4095,
+  "coverage_pass": true,
+  "failed": [],
+  "accounting_failures": [],
+  "gate_pass": true
+}

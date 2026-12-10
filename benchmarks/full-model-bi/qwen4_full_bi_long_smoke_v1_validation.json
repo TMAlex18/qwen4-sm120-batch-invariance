@@ -1,0 +1,19 @@
+{
+  "comparisons": 32,
+  "token_exact": 32,
+  "output_exact": 32,
+  "verified_calls": 18,
+  "scheduler_phases": {
+    "prefill": 341,
+    "decode": 126,
+    "mixed": 85
+  },
+  "competitive_query_rows": 65348,
+  "canonical_query_rows": 953230,
+  "fixed_norm_calls": 16560,
+  "max_visible_groups": 4081,
+  "missing_mixed_coverage": [],
+  "accounting_failures": [],
+  "failed_comparisons": [],
+  "gate_pass": true
+}

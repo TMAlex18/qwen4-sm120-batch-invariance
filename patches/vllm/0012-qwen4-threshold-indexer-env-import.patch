@@ -1,0 +1,10 @@
+--- a/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
+@@ -8,6 +8,7 @@
+ from torch import nn
+ from transformers import Qwen4ExpTextConfig
+ 
++import vllm.envs as envs
+ from vllm.config import VllmConfig
+ from vllm.forward_context import get_forward_context
+ from vllm.model_executor.layers.layernorm import GemmaRMSNorm

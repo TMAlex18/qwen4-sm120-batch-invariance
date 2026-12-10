@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "eager_comparisons": 1548,
+  "eager_exact": 1548,
+  "graph_comparisons": 60,
+  "graph_exact": 60,
+  "failures": [],
+  "gate_pass": true,
+  "limitations": [
+    "selected real weights with explicit zero pad and synthetic activations; not installed model padding or full model outputs",
+    "integer M=1..258 sampled with two layouts; not proof for all input values",
+    "direct captured GEMM, not whole-engine Graph integration"
+  ]
+}

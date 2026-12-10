@@ -1,0 +1,685 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "source_sha256": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+  "candidate_sha256": "14dabc0b04a4a99c3b0fb57b0ecfa275e28246869fd7b626b7bb533f06229d6b",
+  "probe_sha256": "0128d3827d4be4d4df4d695f4a81de5322c386fdc6c1ba7e78c4745f67655c10",
+  "cache_dtype": "bfloat16",
+  "page_size": 1088,
+  "head_dim": 256,
+  "q_heads": 16,
+  "kv_heads": 2,
+  "compression_ratio": 4,
+  "topk_blocks": 512,
+  "timing": "CUDA event elapsed time per call, 5 alternating paired groups x 15 calls, prebuilt input, excludes JIT warmup; includes output/workspace allocation and Python launch gaps",
+  "rows": [
+    {
+      "context": 63,
+      "mode": "prefill_config",
+      "query_rows": 1,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.101867039998375,
+      "on_us": 43.362132708231606,
+      "on_over_off": 1.006038385019185,
+      "off_samples_us": [
+        46.21013402938843,
+        43.724799156188965,
+        42.97173420588175,
+        43.101867039998375,
+        42.97813177108765
+      ],
+      "on_samples_us": [
+        43.96373430887858,
+        44.68693335851034,
+        43.362132708231606,
+        43.19146474202474,
+        43.323731422424316
+      ],
+      "off_peak_increment_bytes": 551424,
+      "on_peak_increment_bytes": 551424
+    },
+    {
+      "context": 63,
+      "mode": "prefill_config",
+      "query_rows": 4,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 44.03626521428426,
+      "on_us": 43.52853298187256,
+      "on_over_off": 0.9884701341055824,
+      "off_samples_us": [
+        44.03626521428426,
+        43.02719831466675,
+        44.11093393961588,
+        44.66986656188965,
+        42.809601624806724
+      ],
+      "on_samples_us": [
+        44.31146780649821,
+        43.72053146362305,
+        43.52853298187256,
+        42.47039953867594,
+        42.76053508122762
+      ],
+      "off_peak_increment_bytes": 2204160,
+      "on_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 63,
+      "mode": "prefill_config",
+      "query_rows": 32,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 44.245334466298424,
+      "on_us": 43.92533302307129,
+      "on_over_off": 0.9927675664092701,
+      "off_samples_us": [
+        45.67039807637533,
+        44.245334466298424,
+        45.05386749903361,
+        42.653866608937584,
+        42.36373504002889
+      ],
+      "on_samples_us": [
+        45.26933431625366,
+        43.8101331392924,
+        43.92533302307129,
+        43.80160172780355,
+        44.05973354975382
+      ],
+      "off_peak_increment_bytes": 4472832,
+      "on_peak_increment_bytes": 17631232
+    },
+    {
+      "context": 63,
+      "mode": "prefill_config",
+      "query_rows": 128,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.002297163475304842,
+      "off_us": 44.20479933420817,
+      "on_us": 107.53280321756999,
+      "on_over_off": 2.432604713451443,
+      "off_samples_us": [
+        45.145599047342934,
+        44.20479933420817,
+        45.04319826761881,
+        43.6352014541626,
+        43.00160010655721
+      ],
+      "on_samples_us": [
+        107.53280321756999,
+        107.61173566182454,
+        107.33013153076172,
+        107.64799912770589,
+        107.2661320368449
+      ],
+      "off_peak_increment_bytes": 17891328,
+      "on_peak_increment_bytes": 70524928
+    },
+    {
+      "context": 63,
+      "mode": "decode_config",
+      "query_rows": 1,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.30453475316366,
+      "on_us": 43.67786645889282,
+      "on_over_off": 1.008621076472872,
+      "off_samples_us": [
+        45.354668299357094,
+        44.002131621042885,
+        43.14666589101156,
+        42.98453330993652,
+        43.30453475316366
+      ],
+      "on_samples_us": [
+        44.02559995651245,
+        44.26026741663615,
+        43.67786645889282,
+        43.325865268707275,
+        43.50293477376302
+      ],
+      "off_peak_increment_bytes": 551424,
+      "on_peak_increment_bytes": 551424
+    },
+    {
+      "context": 63,
+      "mode": "decode_config",
+      "query_rows": 2,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.98293495178223,
+      "on_us": 43.379199504852295,
+      "on_over_off": 0.9862734160966794,
+      "off_samples_us": [
+        44.76799964904785,
+        43.98293495178223,
+        43.53280067443848,
+        46.91840012868246,
+        42.916266123453774
+      ],
+      "on_samples_us": [
+        44.9621319770813,
+        43.75253518422445,
+        43.016533056894936,
+        43.379199504852295,
+        43.11039845148722
+      ],
+      "off_peak_increment_bytes": 1102336,
+      "on_peak_increment_bytes": 1102336
+    },
+    {
+      "context": 63,
+      "mode": "decode_config",
+      "query_rows": 4,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.50293477376302,
+      "on_us": 43.41973463694254,
+      "on_over_off": 0.9980874822065876,
+      "off_samples_us": [
+        44.70826784769694,
+        42.94826587041219,
+        43.6245322227478,
+        43.50293477376302,
+        43.381333351135254
+      ],
+      "on_samples_us": [
+        44.0661350886027,
+        44.16853189468384,
+        43.41973463694254,
+        42.73706674575806,
+        42.66026814778646
+      ],
+      "off_peak_increment_bytes": 2204160,
+      "on_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1089,
+      "mode": "prefill_config",
+      "query_rows": 1,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.58400106430054,
+      "on_us": 43.25120051701864,
+      "on_over_off": 0.9923641579672571,
+      "off_samples_us": [
+        45.350400606791176,
+        43.15946499506632,
+        43.58400106430054,
+        44.9130654335022,
+        43.29386552174886
+      ],
+      "on_samples_us": [
+        44.7872002919515,
+        43.931734561920166,
+        43.25120051701864,
+        43.17866563796997,
+        42.62826840082804
+      ],
+      "off_peak_increment_bytes": 551424,
+      "on_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "prefill_config",
+      "query_rows": 4,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.737598260243736,
+      "on_us": 42.982399463653564,
+      "on_over_off": 0.982733418691702,
+      "off_samples_us": [
+        44.80213324228922,
+        43.74613364537557,
+        43.737598260243736,
+        43.673598766326904,
+        43.21279923121134
+      ],
+      "on_samples_us": [
+        44.78933413823446,
+        42.982399463653564,
+        42.466131846110024,
+        42.87999868392944,
+        43.85066827138265
+      ],
+      "off_peak_increment_bytes": 2204160,
+      "on_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1089,
+      "mode": "prefill_config",
+      "query_rows": 32,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0023101894184947014,
+      "off_us": 44.57813501358032,
+      "on_us": 45.25226751963297,
+      "on_over_off": 1.015122492357459,
+      "off_samples_us": [
+        46.404266357421875,
+        44.82133388519287,
+        43.59680016835531,
+        44.57813501358032,
+        43.53919823964437
+      ],
+      "on_samples_us": [
+        45.25653521219889,
+        45.196799437204994,
+        46.233598391215004,
+        45.10080019632975,
+        45.25226751963297
+      ],
+      "off_peak_increment_bytes": 4472832,
+      "on_peak_increment_bytes": 17631232
+    },
+    {
+      "context": 1089,
+      "mode": "prefill_config",
+      "query_rows": 128,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0029890802688896656,
+      "off_us": 78.79892985026042,
+      "on_us": 156.07040723164877,
+      "on_over_off": 1.9806158221720187,
+      "off_samples_us": [
+        80.06827036539714,
+        78.79892985026042,
+        78.84586652119954,
+        78.71146996815999,
+        78.55359713236491
+      ],
+      "on_samples_us": [
+        156.74667358398438,
+        156.61226908365884,
+        156.07040723164877,
+        156.01919492085776,
+        155.97440401713052
+      ],
+      "off_peak_increment_bytes": 17891328,
+      "on_peak_increment_bytes": 70524928
+    },
+    {
+      "context": 1089,
+      "mode": "prefill_config",
+      "query_rows": 256,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.00271332124248147,
+      "off_us": 163.52426211039224,
+      "on_us": 328.4181276957194,
+      "on_over_off": 2.0083755367996114,
+      "off_samples_us": [
+        164.84692891438803,
+        163.76105944315592,
+        163.08053334554037,
+        163.52426211039224,
+        163.37919235229492
+      ],
+      "on_samples_us": [
+        329.10505930582684,
+        329.0965398152669,
+        327.71838506062824,
+        328.4181276957194,
+        327.72693634033203
+      ],
+      "off_peak_increment_bytes": 18939904,
+      "on_peak_increment_bytes": 141049856
+    },
+    {
+      "context": 1089,
+      "mode": "decode_config",
+      "query_rows": 1,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 42.756267388661705,
+      "on_us": 42.89706548055013,
+      "on_over_off": 1.0032930398392486,
+      "off_samples_us": [
+        44.14079984029134,
+        43.22133461634318,
+        42.756267388661705,
+        42.26560195287069,
+        42.12266604105631
+      ],
+      "on_samples_us": [
+        43.45599810282389,
+        43.534934520721436,
+        41.86880191167196,
+        42.64320135116577,
+        42.89706548055013
+      ],
+      "off_peak_increment_bytes": 551424,
+      "on_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "decode_config",
+      "query_rows": 2,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.099733193715416,
+      "on_us": 43.35360129674276,
+      "on_over_off": 1.0058902476701261,
+      "off_samples_us": [
+        43.76533428827921,
+        43.067733446756996,
+        43.099733193715416,
+        43.048532803853355,
+        43.41973463694254
+      ],
+      "on_samples_us": [
+        44.23253138860067,
+        43.9082662264506,
+        43.35360129674276,
+        42.570666472117104,
+        43.31520001093546
+      ],
+      "off_peak_increment_bytes": 1102336,
+      "on_peak_increment_bytes": 1102336
+    },
+    {
+      "context": 1089,
+      "mode": "decode_config",
+      "query_rows": 4,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.69706710179647,
+      "on_us": 43.91253391901652,
+      "on_over_off": 1.0049309217187985,
+      "off_samples_us": [
+        44.95786825815836,
+        44.433065255482994,
+        43.69706710179647,
+        42.85440047581991,
+        42.739200592041016
+      ],
+      "on_samples_us": [
+        44.12800073623657,
+        44.15359894434611,
+        43.83360147476196,
+        43.91253391901652,
+        43.22986602783203
+      ],
+      "off_peak_increment_bytes": 2204160,
+      "on_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 4097,
+      "mode": "prefill_config",
+      "query_rows": 1,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 42.69653161366781,
+      "on_us": 42.58986711502075,
+      "on_over_off": 0.9975017994526536,
+      "off_samples_us": [
+        43.394132455190025,
+        42.521599928538,
+        42.92266766230265,
+        42.653866608937584,
+        42.69653161366781
+      ],
+      "on_samples_us": [
+        43.240535259246826,
+        42.93973445892334,
+        42.521599928538,
+        42.10773309071859,
+        42.58986711502075
+      ],
+      "off_peak_increment_bytes": 551424,
+      "on_peak_increment_bytes": 551424
+    },
+    {
+      "context": 4097,
+      "mode": "prefill_config",
+      "query_rows": 4,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 42.995198567708336,
+      "on_us": 43.342932065327965,
+      "on_over_off": 1.00808772861165,
+      "off_samples_us": [
+        45.420801639556885,
+        43.66079966227213,
+        42.84586509068807,
+        42.58773326873779,
+        42.995198567708336
+      ],
+      "on_samples_us": [
+        44.761598110198975,
+        43.8101331392924,
+        43.2149330774943,
+        43.33226680755615,
+        43.342932065327965
+      ],
+      "off_peak_increment_bytes": 2204160,
+      "on_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 4097,
+      "mode": "prefill_config",
+      "query_rows": 32,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0026958768721669912,
+      "off_us": 44.727468490600586,
+      "on_us": 54.163201649983726,
+      "on_over_off": 1.2109605903890144,
+      "off_samples_us": [
+        46.13973299662272,
+        44.75733439127604,
+        44.087465604146324,
+        44.63573296864828,
+        44.727468490600586
+      ],
+      "on_samples_us": [
+        54.33173179626465,
+        54.163201649983726,
+        54.09066677093506,
+        54.07359997431437,
+        54.23786640167236
+      ],
+      "off_peak_increment_bytes": 4472832,
+      "on_peak_increment_bytes": 17631232
+    },
+    {
+      "context": 4097,
+      "mode": "prefill_config",
+      "query_rows": 128,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.003060466842725873,
+      "off_us": 135.19573211669922,
+      "on_us": 194.9824015299479,
+      "on_over_off": 1.442223053029822,
+      "off_samples_us": [
+        136.2943967183431,
+        135.47520637512207,
+        135.19573211669922,
+        134.88853772481283,
+        135.01866658528647
+      ],
+      "on_samples_us": [
+        195.68853378295898,
+        195.46240170796713,
+        194.68372662862143,
+        194.69226201375326,
+        194.9824015299479
+      ],
+      "off_peak_increment_bytes": 17891328,
+      "on_peak_increment_bytes": 70524928
+    },
+    {
+      "context": 4097,
+      "mode": "prefill_config",
+      "query_rows": 256,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.002933186711743474,
+      "off_us": 291.00799560546875,
+      "on_us": 435.85065205891925,
+      "on_over_off": 1.497727411757509,
+      "off_samples_us": [
+        292.9514567057292,
+        291.00799560546875,
+        290.4213269551595,
+        291.12958908081055,
+        290.70078531901044
+      ],
+      "on_samples_us": [
+        435.85065205891925,
+        436.2346649169922,
+        435.7354799906413,
+        436.7487907409668,
+        435.38986841837567
+      ],
+      "off_peak_increment_bytes": 18939904,
+      "on_peak_increment_bytes": 141049856
+    },
+    {
+      "context": 4097,
+      "mode": "decode_config",
+      "query_rows": 1,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.06559960047404,
+      "on_us": 43.28746795654297,
+      "on_over_off": 1.005151869662265,
+      "off_samples_us": [
+        43.67573261260986,
+        42.726401487986244,
+        43.06559960047404,
+        43.189334869384766,
+        42.88853406906128
+      ],
+      "on_samples_us": [
+        43.790932496388756,
+        43.601067860921226,
+        43.28746795654297,
+        42.32319990793864,
+        42.378667990366615
+      ],
+      "off_peak_increment_bytes": 551424,
+      "on_peak_increment_bytes": 551424
+    },
+    {
+      "context": 4097,
+      "mode": "decode_config",
+      "query_rows": 2,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 42.85226662953695,
+      "on_us": 42.95893510182699,
+      "on_over_off": 1.002489214239522,
+      "off_samples_us": [
+        44.25173203150431,
+        43.08266639709473,
+        42.47680107752482,
+        42.135465145111084,
+        42.85226662953695
+      ],
+      "on_samples_us": [
+        43.28960180282593,
+        43.38986476262411,
+        42.95893510182699,
+        42.77120033899943,
+        42.93760061264038
+      ],
+      "off_peak_increment_bytes": 1102336,
+      "on_peak_increment_bytes": 1102336
+    },
+    {
+      "context": 4097,
+      "mode": "decode_config",
+      "query_rows": 4,
+      "off_matches_original": true,
+      "on_repeat_exact": true,
+      "on_target_matches_single": true,
+      "finite": true,
+      "on_off_relative_l2": 0.0,
+      "off_us": 43.2426651318868,
+      "on_us": 42.98880100250244,
+      "on_over_off": 0.9941293135238058,
+      "off_samples_us": [
+        43.78453493118286,
+        42.809601624806724,
+        43.2426651318868,
+        43.362132708231606,
+        42.65600045522054
+      ],
+      "on_samples_us": [
+        43.96373430887858,
+        43.8591996828715,
+        42.98880100250244,
+        42.47039953867594,
+        42.85226662953695
+      ],
+      "off_peak_increment_bytes": 2204160,
+      "on_peak_increment_bytes": 2204160
+    }
+  ],
+  "installed_source_unchanged": true,
+  "pass": true
+}

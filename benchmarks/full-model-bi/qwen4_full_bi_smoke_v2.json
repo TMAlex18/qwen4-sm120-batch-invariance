@@ -1,0 +1,5165 @@
+{
+  "scope": "real checkpoint, constrained Eager BI smoke; Top-20 returned logprobs only",
+  "overlay": {
+    "vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py": {
+      "baseline": "7c174c46867216771c1d05eee0c49358f295bb662850e518a42ec5e4030032b1",
+      "candidate": "cde5b072e28a166a5c0613d00fd3a827e6cd31c37d3dd8dc983e8dd3c5837b99"
+    },
+    "vllm/v1/attention/backends/gdn_attn.py": {
+      "baseline": "7d21df1536efe8cf88bde2757f6cb1d8e87c666cedd030db50532eb1c1bbe91e",
+      "candidate": "9e1cd19e8252683b6ea53f00629d0f1d11be58bd8d92772966710fb98d6687b8"
+    },
+    "vllm/v1/attention/selector.py": {
+      "baseline": "b0a898629f620e52f6195aecd56787c22fb79f1dbf7062188edbbb3812030081",
+      "candidate": "d2bcb62b0bddbc0d54669b58218a9d5d466d2ae96c0f16a705f1f37cf71f7437"
+    },
+    "vllm/v1/core/sched/scheduler.py": {
+      "baseline": "7b5133b17505030b2e06d97a2716beef4f3d75a9cc180f78657a78fbe9045078",
+      "candidate": "2c594bc1ebd474189f65a4c5fd44c50d6c75e191dacdca60bd3f67785d6b32bb"
+    },
+    "vllm/v1/qwen4_bi.py": {
+      "baseline": null,
+      "candidate": "fbc4e4cfa7b5ae8889e32865c24a0e4b2695725e45a6777b5f60553220e49c02"
+    },
+    "vllm/models/qwen4_exp/nvidia/qsa.py": {
+      "baseline": "870f85f546728d6d507f7ae74e02779c30d2c082ef4c383bcb7f58bd765dfc87",
+      "candidate": "e7b58c6de1277e845183502470ba87fa892a41d24d4537ed286b7447b8d7fc94"
+    },
+    "vllm/models/qwen4_exp/nvidia/ops/qsa.py": {
+      "baseline": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+      "candidate": "777c56279906b2ccdb4a2d699fa48fef432f4685c7651b1d7103168be4f01bef"
+    },
+    "vllm/models/qwen4_exp/nvidia/ple_layer.py": {
+      "baseline": "b344ea19def91955d54e43df517b605f39d5029ffb7332c43e8676699ee49bbd",
+      "candidate": "8195a44d74e4d3f3ef24403f0b53051182a8cf61ce0afe128344bd9808acac30"
+    },
+    "vllm/models/qwen4_exp/common/qsa_indexer.py": {
+      "baseline": "24bbe175c54f74f71f11017d7cc945c000c5631888f8d1b07f9ff6cc34dabf66",
+      "candidate": "288457f685af22c4b6a43d378bee8ba23c284a23096b50dc88cb4ff9f1ef5eb4"
+    },
+    "vllm/models/qwen4_exp/nvidia/qsa_indexer.py": {
+      "baseline": "36099fd07515359669518fbbbefc0bd59de7afe3ac382e76d020f699d4516202",
+      "candidate": "22adf97c7c3deb112c170ce5797e494ba809e68c0760c0c34a7f5cc0581efa3b"
+    }
+  },
+  "probe_sha256": "2d80faf0a82b89cebb71d6450bbe7fd7833bc5e9dc68867e4191f81316926e2b",
+  "cases_sha256": "08f294ce0afb1caeda1daac50b7200ae588a1b983e0176f7ca6848b80e6bef56",
+  "checkpoint_revision": "849378c8db0d4537b7c6731738147378729d8920",
+  "status": "completed",
+  "rows": [
+    {
+      "label": "serial/arithmetic",
+      "names": [
+        "arithmetic"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 41.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.7690155169993886,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/science_en",
+      "names": [
+        "science_en"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 36.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.40572073299972544,
+      "outputs": [
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/translation",
+      "names": [
+        "translation"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 33.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.6773565690000396,
+      "outputs": [
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/geography",
+      "names": [
+        "geography"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 31.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.6969467779999832,
+      "outputs": [
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "duplicate/arithmetic",
+      "names": [
+        "arithmetic",
+        "arithmetic",
+        "arithmetic",
+        "arithmetic"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 164.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.05847998900026141,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "duplicate/science_en",
+      "names": [
+        "science_en",
+        "science_en",
+        "science_en",
+        "science_en"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 144.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.6999903579999227,
+      "outputs": [
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "duplicate/translation",
+      "names": [
+        "translation",
+        "translation",
+        "translation",
+        "translation"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 132.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.05802242899972043,
+      "outputs": [
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "duplicate/geography",
+      "names": [
+        "geography",
+        "geography",
+        "geography",
+        "geography"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 124.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.056580608999865944,
+      "outputs": [
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "mixed",
+      "names": [
+        "arithmetic",
+        "science_en",
+        "translation",
+        "geography"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 141.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.0658436290004829,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "mixed_reverse",
+      "names": [
+        "geography",
+        "translation",
+        "science_en",
+        "arithmetic"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 141.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.06585733900010382,
+      "outputs": [
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "mixed_repeat",
+      "names": [
+        "arithmetic",
+        "science_en",
+        "translation",
+        "geography"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": true,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 141.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.06584834800014505,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf928b3940000000",
+              "9726": "c011928b40000000",
+              "16": "c017128b40000000",
+              "332": "c019928b40000000",
+              "79749": "c0210945a0000000",
+              "1": "c021c945a0000000",
+              "8160": "c0220945a0000000",
+              "561": "c0224945a0000000",
+              "15877": "c0242945a0000000",
+              "14917": "c024e945a0000000",
+              "46158": "c024e945a0000000",
+              "9": "c0258945a0000000",
+              "16721": "c0266945a0000000",
+              "1919": "c0272945a0000000",
+              "11235": "c027e945a0000000",
+              "13577": "c0284945a0000000",
+              "4639": "c0288945a0000000",
+              "103881": "c028a945a0000000",
+              "109239": "c028e945a0000000",
+              "17": "c0298945a0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "translation",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial8/arithmetic",
+      "names": [
+        "arithmetic"
+      ],
+      "limit": 8,
+      "reference": true,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 8,
+        "iteration_tokens": 48.0
+      },
+      "trace": {
+        "schedule_calls": 8,
+        "scheduled_steps": 8,
+        "multi_token_steps": 1,
+        "gdn_calls": 240,
+        "gdn_candidate": 240,
+        "gdn_prefill": 30,
+        "ple_calls": 8,
+        "ple_candidate": 8,
+        "indexer_calls": 80,
+        "indexer_candidate": 80,
+        "qsa_calls": 80,
+        "qsa_fixed2": 80,
+        "gdn_decode": 210
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.34474988500005566,
+      "outputs": [
+        {
+          "ids": [
+            18,
+            24,
+            16,
+            248069,
+            18,
+            24,
+            16,
+            271
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            },
+            {
+              "24": "bee63ff840000000",
+              "248046": "c028200160000000",
+              "332": "c02b400160000000",
+              "23": "c02b800160000000",
+              "248069": "c02cc00160000000",
+              "16": "c02da00160000000",
+              "22": "c02e000160000000",
+              "19": "c02e400160000000",
+              "15": "c02ec00160000000",
+              "21": "c02f000160000000",
+              "18": "c02f200160000000",
+              "271": "c0304000c0000000",
+              "61": "c0304000c0000000",
+              "50382": "c030b000c0000000",
+              "198": "c030c000c0000000",
+              "20": "c030e000c0000000",
+              "3": "c0315000c0000000",
+              "220": "c0317000c0000000",
+              "11862": "c0318000c0000000",
+              "17": "c0318000c0000000"
+            },
+            {
+              "16": "bee5fff880000000",
+              "248046": "c028000160000000",
+              "22": "c02b000160000000",
+              "15": "c02c000160000000",
+              "24": "c02d200160000000",
+              "18": "c02d400160000000",
+              "17": "c02da00160000000",
+              "20": "c02e800160000000",
+              "29969": "c02fc00160000000",
+              "248069": "c02fc00160000000",
+              "23": "c0302000a0000000",
+              "21": "c0306000a0000000",
+              "19": "c0307000a0000000",
+              "57487": "c030a000a0000000",
+              "13": "c0324800a0000000",
+              "220": "c0329000a0000000",
+              "198": "c0334800a0000000",
+              "19496": "c0334800a0000000",
+              "75": "c0338000a0000000",
+              "271": "c0338800a0000000"
+            },
+            {
+              "248069": "c02a6000a0000000",
+              "248046": "bed4fffc80000000",
+              "271": "c02b0000a0000000",
+              "248058": "c02ba000a0000000",
+              "13": "c02e4000a0000000",
+              "18": "c030b00060000000",
+              "16": "c030f00060000000",
+              "198": "c031000060000000",
+              "332": "c031000060000000",
+              "11": "c031d00060000000",
+              "9251": "c031d00060000000",
+              "24": "c032100060000000",
+              "17": "c032a00060000000",
+              "2228": "c032d00060000000",
+              "22": "c032e00060000000",
+              "60": "c032f00060000000",
+              "25": "c032f00060000000",
+              "303": "c033300060000000",
+              "0": "c033500060000000",
+              "50615": "c033800060000000"
+            },
+            {
+              "18": "bfb5cf5ce0000000",
+              "332": "c005ae7ae0000000",
+              "16": "c013d73d80000000",
+              "760": "c014d73d80000000",
+              "40": "c01bd73d80000000",
+              "90700": "c01c573d80000000",
+              "22": "c0232b9ec0000000",
+              "2064": "c0234b9ec0000000",
+              "623": "c0238b9ec0000000",
+              "4639": "c0242b9ec0000000",
+              "337": "c0244b9ec0000000",
+              "1919": "c0246b9ec0000000",
+              "8160": "c0246b9ec0000000",
+              "9764": "c0248b9ec0000000",
+              "56749": "c024cb9ec0000000",
+              "77264": "c0252b9ec0000000",
+              "38493": "c0254b9ec0000000",
+              "10": "c0258b9ec0000000",
+              "969": "c025ab9ec0000000",
+              "1": "c0262b9ec0000000"
+            },
+            {
+              "24": "bed87ffb40000000",
+              "22": "c02a6000c0000000",
+              "16": "c02b8000c0000000",
+              "248046": "c02c0000c0000000",
+              "23": "c02de000c0000000",
+              "18": "c02e4000c0000000",
+              "19": "c02e8000c0000000",
+              "15": "c02ea000c0000000",
+              "21": "c02f2000c0000000",
+              "332": "c02f8000c0000000",
+              "20": "c030100060000000",
+              "17": "c030600060000000",
+              "61": "c030700060000000",
+              "136": "c030900060000000",
+              "198": "c031200060000000",
+              "248069": "c031500060000000",
+              "220": "c031600060000000",
+              "11": "c031700060000000",
+              "271": "c031800060000000",
+              "3": "c031d80060000000"
+            },
+            {
+              "16": "beb7fffee0000000",
+              "248046": "c02c400020000000",
+              "17": "c02dc00020000000",
+              "22": "c02fc00020000000",
+              "20": "c02fe00020000000",
+              "15": "c030f00020000000",
+              "248069": "c031500020000000",
+              "24": "c031a00020000000",
+              "18": "c031f00020000000",
+              "21": "c032100020000000",
+              "29969": "c032700020000000",
+              "19": "c032a00020000000",
+              "23": "c033200020000000",
+              "40": "c033c80020000000",
+              "57487": "c034780020000000",
+              "220": "c034980020000000",
+              "271": "c034a00020000000",
+              "13": "c034b00020000000",
+              "75": "c034b80020000000",
+              "198": "c034d80020000000"
+            },
+            {
+              "271": "c020403680000000",
+              "248046": "bf3b3c8d00000000",
+              "13": "c024803680000000",
+              "18": "c025e03680000000",
+              "248069": "c026c03680000000",
+              "369": "c027e03680000000",
+              "11": "c028603680000000",
+              "16": "c028a03680000000",
+              "283": "c029003680000000",
+              "198": "c029803680000000",
+              "332": "c029e03680000000",
+              "248058": "c02a203680000000",
+              "1892": "c02a203680000000",
+              "50615": "c02ac03680000000",
+              "2972": "c02b203680000000",
+              "22": "c02ba03680000000",
+              "0": "c02c003680000000",
+              "23985": "c02c203680000000",
+              "17": "c02c403680000000",
+              "56014": "c02ca03680000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "duplicate8/arithmetic",
+      "names": [
+        "arithmetic",
+        "arithmetic",
+        "arithmetic",
+        "arithmetic"
+      ],
+      "limit": 8,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 8,
+        "iteration_tokens": 192.0
+      },
+      "trace": {
+        "schedule_calls": 8,
+        "scheduled_steps": 32,
+        "multi_token_steps": 4,
+        "gdn_calls": 240,
+        "gdn_candidate": 240,
+        "gdn_prefill": 30,
+        "ple_calls": 8,
+        "ple_candidate": 8,
+        "indexer_calls": 80,
+        "indexer_candidate": 80,
+        "qsa_calls": 80,
+        "qsa_fixed2": 80,
+        "gdn_decode": 210
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.35849622400019143,
+      "outputs": [
+        {
+          "ids": [
+            18,
+            24,
+            16,
+            248069,
+            18,
+            24,
+            16,
+            271
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            },
+            {
+              "24": "bee63ff840000000",
+              "248046": "c028200160000000",
+              "332": "c02b400160000000",
+              "23": "c02b800160000000",
+              "248069": "c02cc00160000000",
+              "16": "c02da00160000000",
+              "22": "c02e000160000000",
+              "19": "c02e400160000000",
+              "15": "c02ec00160000000",
+              "21": "c02f000160000000",
+              "18": "c02f200160000000",
+              "271": "c0304000c0000000",
+              "61": "c0304000c0000000",
+              "50382": "c030b000c0000000",
+              "198": "c030c000c0000000",
+              "20": "c030e000c0000000",
+              "3": "c0315000c0000000",
+              "220": "c0317000c0000000",
+              "11862": "c0318000c0000000",
+              "17": "c0318000c0000000"
+            },
+            {
+              "16": "bee5fff880000000",
+              "248046": "c028000160000000",
+              "22": "c02b000160000000",
+              "15": "c02c000160000000",
+              "24": "c02d200160000000",
+              "18": "c02d400160000000",
+              "17": "c02da00160000000",
+              "20": "c02e800160000000",
+              "29969": "c02fc00160000000",
+              "248069": "c02fc00160000000",
+              "23": "c0302000a0000000",
+              "21": "c0306000a0000000",
+              "19": "c0307000a0000000",
+              "57487": "c030a000a0000000",
+              "13": "c0324800a0000000",
+              "220": "c0329000a0000000",
+              "198": "c0334800a0000000",
+              "19496": "c0334800a0000000",
+              "75": "c0338000a0000000",
+              "271": "c0338800a0000000"
+            },
+            {
+              "248069": "c02a6000a0000000",
+              "248046": "bed4fffc80000000",
+              "271": "c02b0000a0000000",
+              "248058": "c02ba000a0000000",
+              "13": "c02e4000a0000000",
+              "18": "c030b00060000000",
+              "16": "c030f00060000000",
+              "198": "c031000060000000",
+              "332": "c031000060000000",
+              "11": "c031d00060000000",
+              "9251": "c031d00060000000",
+              "24": "c032100060000000",
+              "17": "c032a00060000000",
+              "2228": "c032d00060000000",
+              "22": "c032e00060000000",
+              "60": "c032f00060000000",
+              "25": "c032f00060000000",
+              "303": "c033300060000000",
+              "0": "c033500060000000",
+              "50615": "c033800060000000"
+            },
+            {
+              "18": "bfb5cf5ce0000000",
+              "332": "c005ae7ae0000000",
+              "16": "c013d73d80000000",
+              "760": "c014d73d80000000",
+              "40": "c01bd73d80000000",
+              "90700": "c01c573d80000000",
+              "22": "c0232b9ec0000000",
+              "2064": "c0234b9ec0000000",
+              "623": "c0238b9ec0000000",
+              "4639": "c0242b9ec0000000",
+              "337": "c0244b9ec0000000",
+              "1919": "c0246b9ec0000000",
+              "8160": "c0246b9ec0000000",
+              "9764": "c0248b9ec0000000",
+              "56749": "c024cb9ec0000000",
+              "77264": "c0252b9ec0000000",
+              "38493": "c0254b9ec0000000",
+              "10": "c0258b9ec0000000",
+              "969": "c025ab9ec0000000",
+              "1": "c0262b9ec0000000"
+            },
+            {
+              "24": "bed87ffb40000000",
+              "22": "c02a6000c0000000",
+              "16": "c02b8000c0000000",
+              "248046": "c02c0000c0000000",
+              "23": "c02de000c0000000",
+              "18": "c02e4000c0000000",
+              "19": "c02e8000c0000000",
+              "15": "c02ea000c0000000",
+              "21": "c02f2000c0000000",
+              "332": "c02f8000c0000000",
+              "20": "c030100060000000",
+              "17": "c030600060000000",
+              "61": "c030700060000000",
+              "136": "c030900060000000",
+              "198": "c031200060000000",
+              "248069": "c031500060000000",
+              "220": "c031600060000000",
+              "11": "c031700060000000",
+              "271": "c031800060000000",
+              "3": "c031d80060000000"
+            },
+            {
+              "16": "beb7fffee0000000",
+              "248046": "c02c400020000000",
+              "17": "c02dc00020000000",
+              "22": "c02fc00020000000",
+              "20": "c02fe00020000000",
+              "15": "c030f00020000000",
+              "248069": "c031500020000000",
+              "24": "c031a00020000000",
+              "18": "c031f00020000000",
+              "21": "c032100020000000",
+              "29969": "c032700020000000",
+              "19": "c032a00020000000",
+              "23": "c033200020000000",
+              "40": "c033c80020000000",
+              "57487": "c034780020000000",
+              "220": "c034980020000000",
+              "271": "c034a00020000000",
+              "13": "c034b00020000000",
+              "75": "c034b80020000000",
+              "198": "c034d80020000000"
+            },
+            {
+              "271": "c020403680000000",
+              "248046": "bf3b3c8d00000000",
+              "13": "c024803680000000",
+              "18": "c025e03680000000",
+              "248069": "c026c03680000000",
+              "369": "c027e03680000000",
+              "11": "c028603680000000",
+              "16": "c028a03680000000",
+              "283": "c029003680000000",
+              "198": "c029803680000000",
+              "332": "c029e03680000000",
+              "248058": "c02a203680000000",
+              "1892": "c02a203680000000",
+              "50615": "c02ac03680000000",
+              "2972": "c02b203680000000",
+              "22": "c02ba03680000000",
+              "0": "c02c003680000000",
+              "23985": "c02c203680000000",
+              "17": "c02c403680000000",
+              "56014": "c02ca03680000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18,
+            24,
+            16,
+            248069,
+            18,
+            24,
+            16,
+            271
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            },
+            {
+              "24": "bee63ff840000000",
+              "248046": "c028200160000000",
+              "332": "c02b400160000000",
+              "23": "c02b800160000000",
+              "248069": "c02cc00160000000",
+              "16": "c02da00160000000",
+              "22": "c02e000160000000",
+              "19": "c02e400160000000",
+              "15": "c02ec00160000000",
+              "21": "c02f000160000000",
+              "18": "c02f200160000000",
+              "271": "c0304000c0000000",
+              "61": "c0304000c0000000",
+              "50382": "c030b000c0000000",
+              "198": "c030c000c0000000",
+              "20": "c030e000c0000000",
+              "3": "c0315000c0000000",
+              "220": "c0317000c0000000",
+              "11862": "c0318000c0000000",
+              "17": "c0318000c0000000"
+            },
+            {
+              "16": "bee5fff880000000",
+              "248046": "c028000160000000",
+              "22": "c02b000160000000",
+              "15": "c02c000160000000",
+              "24": "c02d200160000000",
+              "18": "c02d400160000000",
+              "17": "c02da00160000000",
+              "20": "c02e800160000000",
+              "29969": "c02fc00160000000",
+              "248069": "c02fc00160000000",
+              "23": "c0302000a0000000",
+              "21": "c0306000a0000000",
+              "19": "c0307000a0000000",
+              "57487": "c030a000a0000000",
+              "13": "c0324800a0000000",
+              "220": "c0329000a0000000",
+              "198": "c0334800a0000000",
+              "19496": "c0334800a0000000",
+              "75": "c0338000a0000000",
+              "271": "c0338800a0000000"
+            },
+            {
+              "248069": "c02a6000a0000000",
+              "248046": "bed4fffc80000000",
+              "271": "c02b0000a0000000",
+              "248058": "c02ba000a0000000",
+              "13": "c02e4000a0000000",
+              "18": "c030b00060000000",
+              "16": "c030f00060000000",
+              "198": "c031000060000000",
+              "332": "c031000060000000",
+              "11": "c031d00060000000",
+              "9251": "c031d00060000000",
+              "24": "c032100060000000",
+              "17": "c032a00060000000",
+              "2228": "c032d00060000000",
+              "22": "c032e00060000000",
+              "60": "c032f00060000000",
+              "25": "c032f00060000000",
+              "303": "c033300060000000",
+              "0": "c033500060000000",
+              "50615": "c033800060000000"
+            },
+            {
+              "18": "bfb5cf5ce0000000",
+              "332": "c005ae7ae0000000",
+              "16": "c013d73d80000000",
+              "760": "c014d73d80000000",
+              "40": "c01bd73d80000000",
+              "90700": "c01c573d80000000",
+              "22": "c0232b9ec0000000",
+              "2064": "c0234b9ec0000000",
+              "623": "c0238b9ec0000000",
+              "4639": "c0242b9ec0000000",
+              "337": "c0244b9ec0000000",
+              "1919": "c0246b9ec0000000",
+              "8160": "c0246b9ec0000000",
+              "9764": "c0248b9ec0000000",
+              "56749": "c024cb9ec0000000",
+              "77264": "c0252b9ec0000000",
+              "38493": "c0254b9ec0000000",
+              "10": "c0258b9ec0000000",
+              "969": "c025ab9ec0000000",
+              "1": "c0262b9ec0000000"
+            },
+            {
+              "24": "bed87ffb40000000",
+              "22": "c02a6000c0000000",
+              "16": "c02b8000c0000000",
+              "248046": "c02c0000c0000000",
+              "23": "c02de000c0000000",
+              "18": "c02e4000c0000000",
+              "19": "c02e8000c0000000",
+              "15": "c02ea000c0000000",
+              "21": "c02f2000c0000000",
+              "332": "c02f8000c0000000",
+              "20": "c030100060000000",
+              "17": "c030600060000000",
+              "61": "c030700060000000",
+              "136": "c030900060000000",
+              "198": "c031200060000000",
+              "248069": "c031500060000000",
+              "220": "c031600060000000",
+              "11": "c031700060000000",
+              "271": "c031800060000000",
+              "3": "c031d80060000000"
+            },
+            {
+              "16": "beb7fffee0000000",
+              "248046": "c02c400020000000",
+              "17": "c02dc00020000000",
+              "22": "c02fc00020000000",
+              "20": "c02fe00020000000",
+              "15": "c030f00020000000",
+              "248069": "c031500020000000",
+              "24": "c031a00020000000",
+              "18": "c031f00020000000",
+              "21": "c032100020000000",
+              "29969": "c032700020000000",
+              "19": "c032a00020000000",
+              "23": "c033200020000000",
+              "40": "c033c80020000000",
+              "57487": "c034780020000000",
+              "220": "c034980020000000",
+              "271": "c034a00020000000",
+              "13": "c034b00020000000",
+              "75": "c034b80020000000",
+              "198": "c034d80020000000"
+            },
+            {
+              "271": "c020403680000000",
+              "248046": "bf3b3c8d00000000",
+              "13": "c024803680000000",
+              "18": "c025e03680000000",
+              "248069": "c026c03680000000",
+              "369": "c027e03680000000",
+              "11": "c028603680000000",
+              "16": "c028a03680000000",
+              "283": "c029003680000000",
+              "198": "c029803680000000",
+              "332": "c029e03680000000",
+              "248058": "c02a203680000000",
+              "1892": "c02a203680000000",
+              "50615": "c02ac03680000000",
+              "2972": "c02b203680000000",
+              "22": "c02ba03680000000",
+              "0": "c02c003680000000",
+              "23985": "c02c203680000000",
+              "17": "c02c403680000000",
+              "56014": "c02ca03680000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18,
+            24,
+            16,
+            248069,
+            18,
+            24,
+            16,
+            271
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            },
+            {
+              "24": "bee63ff840000000",
+              "248046": "c028200160000000",
+              "332": "c02b400160000000",
+              "23": "c02b800160000000",
+              "248069": "c02cc00160000000",
+              "16": "c02da00160000000",
+              "22": "c02e000160000000",
+              "19": "c02e400160000000",
+              "15": "c02ec00160000000",
+              "21": "c02f000160000000",
+              "18": "c02f200160000000",
+              "271": "c0304000c0000000",
+              "61": "c0304000c0000000",
+              "50382": "c030b000c0000000",
+              "198": "c030c000c0000000",
+              "20": "c030e000c0000000",
+              "3": "c0315000c0000000",
+              "220": "c0317000c0000000",
+              "11862": "c0318000c0000000",
+              "17": "c0318000c0000000"
+            },
+            {
+              "16": "bee5fff880000000",
+              "248046": "c028000160000000",
+              "22": "c02b000160000000",
+              "15": "c02c000160000000",
+              "24": "c02d200160000000",
+              "18": "c02d400160000000",
+              "17": "c02da00160000000",
+              "20": "c02e800160000000",
+              "29969": "c02fc00160000000",
+              "248069": "c02fc00160000000",
+              "23": "c0302000a0000000",
+              "21": "c0306000a0000000",
+              "19": "c0307000a0000000",
+              "57487": "c030a000a0000000",
+              "13": "c0324800a0000000",
+              "220": "c0329000a0000000",
+              "198": "c0334800a0000000",
+              "19496": "c0334800a0000000",
+              "75": "c0338000a0000000",
+              "271": "c0338800a0000000"
+            },
+            {
+              "248069": "c02a6000a0000000",
+              "248046": "bed4fffc80000000",
+              "271": "c02b0000a0000000",
+              "248058": "c02ba000a0000000",
+              "13": "c02e4000a0000000",
+              "18": "c030b00060000000",
+              "16": "c030f00060000000",
+              "198": "c031000060000000",
+              "332": "c031000060000000",
+              "11": "c031d00060000000",
+              "9251": "c031d00060000000",
+              "24": "c032100060000000",
+              "17": "c032a00060000000",
+              "2228": "c032d00060000000",
+              "22": "c032e00060000000",
+              "60": "c032f00060000000",
+              "25": "c032f00060000000",
+              "303": "c033300060000000",
+              "0": "c033500060000000",
+              "50615": "c033800060000000"
+            },
+            {
+              "18": "bfb5cf5ce0000000",
+              "332": "c005ae7ae0000000",
+              "16": "c013d73d80000000",
+              "760": "c014d73d80000000",
+              "40": "c01bd73d80000000",
+              "90700": "c01c573d80000000",
+              "22": "c0232b9ec0000000",
+              "2064": "c0234b9ec0000000",
+              "623": "c0238b9ec0000000",
+              "4639": "c0242b9ec0000000",
+              "337": "c0244b9ec0000000",
+              "1919": "c0246b9ec0000000",
+              "8160": "c0246b9ec0000000",
+              "9764": "c0248b9ec0000000",
+              "56749": "c024cb9ec0000000",
+              "77264": "c0252b9ec0000000",
+              "38493": "c0254b9ec0000000",
+              "10": "c0258b9ec0000000",
+              "969": "c025ab9ec0000000",
+              "1": "c0262b9ec0000000"
+            },
+            {
+              "24": "bed87ffb40000000",
+              "22": "c02a6000c0000000",
+              "16": "c02b8000c0000000",
+              "248046": "c02c0000c0000000",
+              "23": "c02de000c0000000",
+              "18": "c02e4000c0000000",
+              "19": "c02e8000c0000000",
+              "15": "c02ea000c0000000",
+              "21": "c02f2000c0000000",
+              "332": "c02f8000c0000000",
+              "20": "c030100060000000",
+              "17": "c030600060000000",
+              "61": "c030700060000000",
+              "136": "c030900060000000",
+              "198": "c031200060000000",
+              "248069": "c031500060000000",
+              "220": "c031600060000000",
+              "11": "c031700060000000",
+              "271": "c031800060000000",
+              "3": "c031d80060000000"
+            },
+            {
+              "16": "beb7fffee0000000",
+              "248046": "c02c400020000000",
+              "17": "c02dc00020000000",
+              "22": "c02fc00020000000",
+              "20": "c02fe00020000000",
+              "15": "c030f00020000000",
+              "248069": "c031500020000000",
+              "24": "c031a00020000000",
+              "18": "c031f00020000000",
+              "21": "c032100020000000",
+              "29969": "c032700020000000",
+              "19": "c032a00020000000",
+              "23": "c033200020000000",
+              "40": "c033c80020000000",
+              "57487": "c034780020000000",
+              "220": "c034980020000000",
+              "271": "c034a00020000000",
+              "13": "c034b00020000000",
+              "75": "c034b80020000000",
+              "198": "c034d80020000000"
+            },
+            {
+              "271": "c020403680000000",
+              "248046": "bf3b3c8d00000000",
+              "13": "c024803680000000",
+              "18": "c025e03680000000",
+              "248069": "c026c03680000000",
+              "369": "c027e03680000000",
+              "11": "c028603680000000",
+              "16": "c028a03680000000",
+              "283": "c029003680000000",
+              "198": "c029803680000000",
+              "332": "c029e03680000000",
+              "248058": "c02a203680000000",
+              "1892": "c02a203680000000",
+              "50615": "c02ac03680000000",
+              "2972": "c02b203680000000",
+              "22": "c02ba03680000000",
+              "0": "c02c003680000000",
+              "23985": "c02c203680000000",
+              "17": "c02c403680000000",
+              "56014": "c02ca03680000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18,
+            24,
+            16,
+            248069,
+            18,
+            24,
+            16,
+            271
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            },
+            {
+              "24": "bee63ff840000000",
+              "248046": "c028200160000000",
+              "332": "c02b400160000000",
+              "23": "c02b800160000000",
+              "248069": "c02cc00160000000",
+              "16": "c02da00160000000",
+              "22": "c02e000160000000",
+              "19": "c02e400160000000",
+              "15": "c02ec00160000000",
+              "21": "c02f000160000000",
+              "18": "c02f200160000000",
+              "271": "c0304000c0000000",
+              "61": "c0304000c0000000",
+              "50382": "c030b000c0000000",
+              "198": "c030c000c0000000",
+              "20": "c030e000c0000000",
+              "3": "c0315000c0000000",
+              "220": "c0317000c0000000",
+              "11862": "c0318000c0000000",
+              "17": "c0318000c0000000"
+            },
+            {
+              "16": "bee5fff880000000",
+              "248046": "c028000160000000",
+              "22": "c02b000160000000",
+              "15": "c02c000160000000",
+              "24": "c02d200160000000",
+              "18": "c02d400160000000",
+              "17": "c02da00160000000",
+              "20": "c02e800160000000",
+              "29969": "c02fc00160000000",
+              "248069": "c02fc00160000000",
+              "23": "c0302000a0000000",
+              "21": "c0306000a0000000",
+              "19": "c0307000a0000000",
+              "57487": "c030a000a0000000",
+              "13": "c0324800a0000000",
+              "220": "c0329000a0000000",
+              "198": "c0334800a0000000",
+              "19496": "c0334800a0000000",
+              "75": "c0338000a0000000",
+              "271": "c0338800a0000000"
+            },
+            {
+              "248069": "c02a6000a0000000",
+              "248046": "bed4fffc80000000",
+              "271": "c02b0000a0000000",
+              "248058": "c02ba000a0000000",
+              "13": "c02e4000a0000000",
+              "18": "c030b00060000000",
+              "16": "c030f00060000000",
+              "198": "c031000060000000",
+              "332": "c031000060000000",
+              "11": "c031d00060000000",
+              "9251": "c031d00060000000",
+              "24": "c032100060000000",
+              "17": "c032a00060000000",
+              "2228": "c032d00060000000",
+              "22": "c032e00060000000",
+              "60": "c032f00060000000",
+              "25": "c032f00060000000",
+              "303": "c033300060000000",
+              "0": "c033500060000000",
+              "50615": "c033800060000000"
+            },
+            {
+              "18": "bfb5cf5ce0000000",
+              "332": "c005ae7ae0000000",
+              "16": "c013d73d80000000",
+              "760": "c014d73d80000000",
+              "40": "c01bd73d80000000",
+              "90700": "c01c573d80000000",
+              "22": "c0232b9ec0000000",
+              "2064": "c0234b9ec0000000",
+              "623": "c0238b9ec0000000",
+              "4639": "c0242b9ec0000000",
+              "337": "c0244b9ec0000000",
+              "1919": "c0246b9ec0000000",
+              "8160": "c0246b9ec0000000",
+              "9764": "c0248b9ec0000000",
+              "56749": "c024cb9ec0000000",
+              "77264": "c0252b9ec0000000",
+              "38493": "c0254b9ec0000000",
+              "10": "c0258b9ec0000000",
+              "969": "c025ab9ec0000000",
+              "1": "c0262b9ec0000000"
+            },
+            {
+              "24": "bed87ffb40000000",
+              "22": "c02a6000c0000000",
+              "16": "c02b8000c0000000",
+              "248046": "c02c0000c0000000",
+              "23": "c02de000c0000000",
+              "18": "c02e4000c0000000",
+              "19": "c02e8000c0000000",
+              "15": "c02ea000c0000000",
+              "21": "c02f2000c0000000",
+              "332": "c02f8000c0000000",
+              "20": "c030100060000000",
+              "17": "c030600060000000",
+              "61": "c030700060000000",
+              "136": "c030900060000000",
+              "198": "c031200060000000",
+              "248069": "c031500060000000",
+              "220": "c031600060000000",
+              "11": "c031700060000000",
+              "271": "c031800060000000",
+              "3": "c031d80060000000"
+            },
+            {
+              "16": "beb7fffee0000000",
+              "248046": "c02c400020000000",
+              "17": "c02dc00020000000",
+              "22": "c02fc00020000000",
+              "20": "c02fe00020000000",
+              "15": "c030f00020000000",
+              "248069": "c031500020000000",
+              "24": "c031a00020000000",
+              "18": "c031f00020000000",
+              "21": "c032100020000000",
+              "29969": "c032700020000000",
+              "19": "c032a00020000000",
+              "23": "c033200020000000",
+              "40": "c033c80020000000",
+              "57487": "c034780020000000",
+              "220": "c034980020000000",
+              "271": "c034a00020000000",
+              "13": "c034b00020000000",
+              "75": "c034b80020000000",
+              "198": "c034d80020000000"
+            },
+            {
+              "271": "c020403680000000",
+              "248046": "bf3b3c8d00000000",
+              "13": "c024803680000000",
+              "18": "c025e03680000000",
+              "248069": "c026c03680000000",
+              "369": "c027e03680000000",
+              "11": "c028603680000000",
+              "16": "c028a03680000000",
+              "283": "c029003680000000",
+              "198": "c029803680000000",
+              "332": "c029e03680000000",
+              "248058": "c02a203680000000",
+              "1892": "c02a203680000000",
+              "50615": "c02ac03680000000",
+              "2972": "c02b203680000000",
+              "22": "c02ba03680000000",
+              "0": "c02c003680000000",
+              "23985": "c02c203680000000",
+              "17": "c02c403680000000",
+              "56014": "c02ca03680000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial8/science_en",
+      "names": [
+        "science_en"
+      ],
+      "limit": 8,
+      "reference": true,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 8,
+        "iteration_tokens": 43.0
+      },
+      "trace": {
+        "schedule_calls": 8,
+        "scheduled_steps": 8,
+        "multi_token_steps": 1,
+        "gdn_calls": 240,
+        "gdn_candidate": 240,
+        "gdn_prefill": 30,
+        "ple_calls": 8,
+        "ple_candidate": 8,
+        "indexer_calls": 80,
+        "indexer_candidate": 80,
+        "qsa_calls": 80,
+        "qsa_fixed2": 80,
+        "gdn_decode": 210
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.3442897949998951,
+      "outputs": [
+        {
+          "ids": [
+            29108,
+            4009,
+            369,
+            35742,
+            539,
+            33470,
+            303,
+            279
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            },
+            {
+              "4009": "bf0a9fd3c0000000",
+              "8412": "c0268006a0000000",
+              "29252": "c026c006a0000000",
+              "30596": "c0278006a0000000",
+              "3000": "c028a006a0000000",
+              "57572": "c028c006a0000000",
+              "7917": "c02aa006a0000000",
+              "22602": "c02bc006a0000000",
+              "37728": "c02c0006a0000000",
+              "42655": "c02c0006a0000000",
+              "6139": "c02cc006a0000000",
+              "723": "c02de006a0000000",
+              "5603": "c02e4006a0000000",
+              "11855": "c02e4006a0000000",
+              "28606": "c02ea006a0000000",
+              "13512": "c02ee006a0000000",
+              "102331": "c02f0006a0000000",
+              "11278": "c02f2006a0000000",
+              "13430": "c02f2006a0000000",
+              "4670": "c02f6006a0000000"
+            },
+            {
+              "369": "bff1bf3cc0000000",
+              "15783": "bff3bf3cc0000000",
+              "27891": "bffbbf3cc0000000",
+              "1100": "c006df9e60000000",
+              "12611": "c00cdf9e60000000",
+              "18176": "c00cdf9e60000000",
+              "69377": "c00ddf9e60000000",
+              "18961": "c00edf9e60000000",
+              "35742": "c0106fcf40000000",
+              "23716": "c010efcf40000000",
+              "80291": "c015efcf40000000",
+              "5435": "c0176fcf40000000",
+              "494": "c0186fcf40000000",
+              "43244": "c01cafcf40000000",
+              "43000": "c01e6fcf40000000",
+              "11946": "c01eafcf40000000",
+              "33060": "c01eafcf40000000",
+              "32785": "c01eafcf40000000",
+              "21671": "c01eafcf40000000",
+              "20587": "c02057e7a0000000"
+            },
+            {
+              "35742": "bfcb55fa40000000",
+              "1801": "bffb6abf40000000",
+              "22687": "c0125aafe0000000",
+              "39647": "c01edaafe0000000",
+              "14336": "c01f5aafe0000000",
+              "74087": "c01fdaafe0000000",
+              "69377": "c0222d57e0000000",
+              "687": "c022ad57e0000000",
+              "10548": "c0232d57e0000000",
+              "9781": "c023cd57e0000000",
+              "43000": "c023ed57e0000000",
+              "27117": "c0242d57e0000000",
+              "14537": "c024ad57e0000000",
+              "11354": "c0254d57e0000000",
+              "14555": "c025cd57e0000000",
+              "29865": "c025cd57e0000000",
+              "45374": "c0266d57e0000000",
+              "12854": "c0268d57e0000000",
+              "76043": "c0268d57e0000000",
+              "135450": "c0272d57e0000000"
+            },
+            {
+              "539": "bfb9d687e0000000",
+              "303": "c002ceb440000000",
+              "777": "c01f675a20000000",
+              "1083": "c023f3ad00000000",
+              "6600": "c02453ad00000000",
+              "3808": "c02553ad00000000",
+              "974": "c02593ad00000000",
+              "1691": "c025d3ad00000000",
+              "430": "c025f3ad00000000",
+              "13280": "c027b3ad00000000",
+              "383": "c027d3ad00000000",
+              "2599": "c02833ad00000000",
+              "2526": "c02833ad00000000",
+              "18539": "c02893ad00000000",
+              "4473": "c02893ad00000000",
+              "8964": "c02893ad00000000",
+              "2545": "c028f3ad00000000",
+              "67401": "c028f3ad00000000",
+              "20648": "c028f3ad00000000",
+              "948": "c02913ad00000000"
+            },
+            {
+              "33470": "bfb223aae0000000",
+              "43034": "c007911d60000000",
+              "3594": "c014488ea0000000",
+              "13280": "c015c88ea0000000",
+              "44857": "c017488ea0000000",
+              "6605": "c01b488ea0000000",
+              "18167": "c01c488ea0000000",
+              "279": "c021e44760000000",
+              "2526": "c023644760000000",
+              "8964": "c023a44760000000",
+              "102015": "c024244760000000",
+              "45776": "c026a44760000000",
+              "42900": "c026e44760000000",
+              "78312": "c027a44760000000",
+              "16078": "c028244760000000",
+              "98035": "c029644760000000",
+              "31137": "c029c44760000000",
+              "22817": "c029e44760000000",
+              "8882": "c02a244760000000",
+              "67401": "c02a644760000000"
+            },
+            {
+              "303": "bf115fda40000000",
+              "321": "c0238008a0000000",
+              "314": "c0284008a0000000",
+              "13280": "c02e4008a0000000",
+              "95772": "c02e6008a0000000",
+              "5624": "c02e6008a0000000",
+              "258": "c02ea008a0000000",
+              "733": "c02ee008a0000000",
+              "777": "c02f0008a0000000",
+              "74631": "c02f4008a0000000",
+              "1546": "c02fa008a0000000",
+              "1691": "c030100460000000",
+              "2526": "c030300460000000",
+              "6600": "c030600460000000",
+              "1201": "c030b00460000000",
+              "18167": "c030c00460000000",
+              "43034": "c030d00460000000",
+              "2166": "c030e00460000000",
+              "623": "c031000460000000",
+              "29592": "c031200460000000"
+            },
+            {
+              "279": "bfa13f5de0000000",
+              "8964": "c00b44fd80000000",
+              "42373": "c025113f60000000",
+              "1719": "c027113f60000000",
+              "1004": "c029913f60000000",
+              "16078": "c02cd13f60000000",
+              "9114": "c02ed13f60000000",
+              "15595": "c030189fa0000000",
+              "101786": "c030389fa0000000",
+              "26648": "c030589fa0000000",
+              "424": "c030b89fa0000000",
+              "561": "c031089fa0000000",
+              "678": "c031189fa0000000",
+              "1754": "c031789fa0000000",
+              "42900": "c031889fa0000000",
+              "3594": "c031889fa0000000",
+              "25": "c031a89fa0000000",
+              "4156": "c031a89fa0000000",
+              "10288": "c031b89fa0000000",
+              "411": "c031d89fa0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "duplicate8/science_en",
+      "names": [
+        "science_en",
+        "science_en",
+        "science_en",
+        "science_en"
+      ],
+      "limit": 8,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 8,
+        "iteration_tokens": 172.0
+      },
+      "trace": {
+        "schedule_calls": 8,
+        "scheduled_steps": 32,
+        "multi_token_steps": 4,
+        "gdn_calls": 240,
+        "gdn_candidate": 240,
+        "gdn_prefill": 30,
+        "ple_calls": 8,
+        "ple_candidate": 8,
+        "indexer_calls": 80,
+        "indexer_candidate": 80,
+        "qsa_calls": 80,
+        "qsa_fixed2": 80,
+        "gdn_decode": 210
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.3574681240006612,
+      "outputs": [
+        {
+          "ids": [
+            29108,
+            4009,
+            369,
+            35742,
+            539,
+            33470,
+            303,
+            279
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            },
+            {
+              "4009": "bf0a9fd3c0000000",
+              "8412": "c0268006a0000000",
+              "29252": "c026c006a0000000",
+              "30596": "c0278006a0000000",
+              "3000": "c028a006a0000000",
+              "57572": "c028c006a0000000",
+              "7917": "c02aa006a0000000",
+              "22602": "c02bc006a0000000",
+              "37728": "c02c0006a0000000",
+              "42655": "c02c0006a0000000",
+              "6139": "c02cc006a0000000",
+              "723": "c02de006a0000000",
+              "5603": "c02e4006a0000000",
+              "11855": "c02e4006a0000000",
+              "28606": "c02ea006a0000000",
+              "13512": "c02ee006a0000000",
+              "102331": "c02f0006a0000000",
+              "11278": "c02f2006a0000000",
+              "13430": "c02f2006a0000000",
+              "4670": "c02f6006a0000000"
+            },
+            {
+              "369": "bff1bf3cc0000000",
+              "15783": "bff3bf3cc0000000",
+              "27891": "bffbbf3cc0000000",
+              "1100": "c006df9e60000000",
+              "12611": "c00cdf9e60000000",
+              "18176": "c00cdf9e60000000",
+              "69377": "c00ddf9e60000000",
+              "18961": "c00edf9e60000000",
+              "35742": "c0106fcf40000000",
+              "23716": "c010efcf40000000",
+              "80291": "c015efcf40000000",
+              "5435": "c0176fcf40000000",
+              "494": "c0186fcf40000000",
+              "43244": "c01cafcf40000000",
+              "43000": "c01e6fcf40000000",
+              "11946": "c01eafcf40000000",
+              "33060": "c01eafcf40000000",
+              "32785": "c01eafcf40000000",
+              "21671": "c01eafcf40000000",
+              "20587": "c02057e7a0000000"
+            },
+            {
+              "35742": "bfcb55fa40000000",
+              "1801": "bffb6abf40000000",
+              "22687": "c0125aafe0000000",
+              "39647": "c01edaafe0000000",
+              "14336": "c01f5aafe0000000",
+              "74087": "c01fdaafe0000000",
+              "69377": "c0222d57e0000000",
+              "687": "c022ad57e0000000",
+              "10548": "c0232d57e0000000",
+              "9781": "c023cd57e0000000",
+              "43000": "c023ed57e0000000",
+              "27117": "c0242d57e0000000",
+              "14537": "c024ad57e0000000",
+              "11354": "c0254d57e0000000",
+              "14555": "c025cd57e0000000",
+              "29865": "c025cd57e0000000",
+              "45374": "c0266d57e0000000",
+              "12854": "c0268d57e0000000",
+              "76043": "c0268d57e0000000",
+              "135450": "c0272d57e0000000"
+            },
+            {
+              "539": "bfb9d687e0000000",
+              "303": "c002ceb440000000",
+              "777": "c01f675a20000000",
+              "1083": "c023f3ad00000000",
+              "6600": "c02453ad00000000",
+              "3808": "c02553ad00000000",
+              "974": "c02593ad00000000",
+              "1691": "c025d3ad00000000",
+              "430": "c025f3ad00000000",
+              "13280": "c027b3ad00000000",
+              "383": "c027d3ad00000000",
+              "2599": "c02833ad00000000",
+              "2526": "c02833ad00000000",
+              "18539": "c02893ad00000000",
+              "4473": "c02893ad00000000",
+              "8964": "c02893ad00000000",
+              "2545": "c028f3ad00000000",
+              "67401": "c028f3ad00000000",
+              "20648": "c028f3ad00000000",
+              "948": "c02913ad00000000"
+            },
+            {
+              "33470": "bfb223aae0000000",
+              "43034": "c007911d60000000",
+              "3594": "c014488ea0000000",
+              "13280": "c015c88ea0000000",
+              "44857": "c017488ea0000000",
+              "6605": "c01b488ea0000000",
+              "18167": "c01c488ea0000000",
+              "279": "c021e44760000000",
+              "2526": "c023644760000000",
+              "8964": "c023a44760000000",
+              "102015": "c024244760000000",
+              "45776": "c026a44760000000",
+              "42900": "c026e44760000000",
+              "78312": "c027a44760000000",
+              "16078": "c028244760000000",
+              "98035": "c029644760000000",
+              "31137": "c029c44760000000",
+              "22817": "c029e44760000000",
+              "8882": "c02a244760000000",
+              "67401": "c02a644760000000"
+            },
+            {
+              "303": "bf115fda40000000",
+              "321": "c0238008a0000000",
+              "314": "c0284008a0000000",
+              "13280": "c02e4008a0000000",
+              "95772": "c02e6008a0000000",
+              "5624": "c02e6008a0000000",
+              "258": "c02ea008a0000000",
+              "733": "c02ee008a0000000",
+              "777": "c02f0008a0000000",
+              "74631": "c02f4008a0000000",
+              "1546": "c02fa008a0000000",
+              "1691": "c030100460000000",
+              "2526": "c030300460000000",
+              "6600": "c030600460000000",
+              "1201": "c030b00460000000",
+              "18167": "c030c00460000000",
+              "43034": "c030d00460000000",
+              "2166": "c030e00460000000",
+              "623": "c031000460000000",
+              "29592": "c031200460000000"
+            },
+            {
+              "279": "bfa13f5de0000000",
+              "8964": "c00b44fd80000000",
+              "42373": "c025113f60000000",
+              "1719": "c027113f60000000",
+              "1004": "c029913f60000000",
+              "16078": "c02cd13f60000000",
+              "9114": "c02ed13f60000000",
+              "15595": "c030189fa0000000",
+              "101786": "c030389fa0000000",
+              "26648": "c030589fa0000000",
+              "424": "c030b89fa0000000",
+              "561": "c031089fa0000000",
+              "678": "c031189fa0000000",
+              "1754": "c031789fa0000000",
+              "42900": "c031889fa0000000",
+              "3594": "c031889fa0000000",
+              "25": "c031a89fa0000000",
+              "4156": "c031a89fa0000000",
+              "10288": "c031b89fa0000000",
+              "411": "c031d89fa0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108,
+            4009,
+            369,
+            35742,
+            539,
+            33470,
+            303,
+            279
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            },
+            {
+              "4009": "bf0a9fd3c0000000",
+              "8412": "c0268006a0000000",
+              "29252": "c026c006a0000000",
+              "30596": "c0278006a0000000",
+              "3000": "c028a006a0000000",
+              "57572": "c028c006a0000000",
+              "7917": "c02aa006a0000000",
+              "22602": "c02bc006a0000000",
+              "37728": "c02c0006a0000000",
+              "42655": "c02c0006a0000000",
+              "6139": "c02cc006a0000000",
+              "723": "c02de006a0000000",
+              "5603": "c02e4006a0000000",
+              "11855": "c02e4006a0000000",
+              "28606": "c02ea006a0000000",
+              "13512": "c02ee006a0000000",
+              "102331": "c02f0006a0000000",
+              "11278": "c02f2006a0000000",
+              "13430": "c02f2006a0000000",
+              "4670": "c02f6006a0000000"
+            },
+            {
+              "369": "bff1bf3cc0000000",
+              "15783": "bff3bf3cc0000000",
+              "27891": "bffbbf3cc0000000",
+              "1100": "c006df9e60000000",
+              "12611": "c00cdf9e60000000",
+              "18176": "c00cdf9e60000000",
+              "69377": "c00ddf9e60000000",
+              "18961": "c00edf9e60000000",
+              "35742": "c0106fcf40000000",
+              "23716": "c010efcf40000000",
+              "80291": "c015efcf40000000",
+              "5435": "c0176fcf40000000",
+              "494": "c0186fcf40000000",
+              "43244": "c01cafcf40000000",
+              "43000": "c01e6fcf40000000",
+              "11946": "c01eafcf40000000",
+              "33060": "c01eafcf40000000",
+              "32785": "c01eafcf40000000",
+              "21671": "c01eafcf40000000",
+              "20587": "c02057e7a0000000"
+            },
+            {
+              "35742": "bfcb55fa40000000",
+              "1801": "bffb6abf40000000",
+              "22687": "c0125aafe0000000",
+              "39647": "c01edaafe0000000",
+              "14336": "c01f5aafe0000000",
+              "74087": "c01fdaafe0000000",
+              "69377": "c0222d57e0000000",
+              "687": "c022ad57e0000000",
+              "10548": "c0232d57e0000000",
+              "9781": "c023cd57e0000000",
+              "43000": "c023ed57e0000000",
+              "27117": "c0242d57e0000000",
+              "14537": "c024ad57e0000000",
+              "11354": "c0254d57e0000000",
+              "14555": "c025cd57e0000000",
+              "29865": "c025cd57e0000000",
+              "45374": "c0266d57e0000000",
+              "12854": "c0268d57e0000000",
+              "76043": "c0268d57e0000000",
+              "135450": "c0272d57e0000000"
+            },
+            {
+              "539": "bfb9d687e0000000",
+              "303": "c002ceb440000000",
+              "777": "c01f675a20000000",
+              "1083": "c023f3ad00000000",
+              "6600": "c02453ad00000000",
+              "3808": "c02553ad00000000",
+              "974": "c02593ad00000000",
+              "1691": "c025d3ad00000000",
+              "430": "c025f3ad00000000",
+              "13280": "c027b3ad00000000",
+              "383": "c027d3ad00000000",
+              "2599": "c02833ad00000000",
+              "2526": "c02833ad00000000",
+              "18539": "c02893ad00000000",
+              "4473": "c02893ad00000000",
+              "8964": "c02893ad00000000",
+              "2545": "c028f3ad00000000",
+              "67401": "c028f3ad00000000",
+              "20648": "c028f3ad00000000",
+              "948": "c02913ad00000000"
+            },
+            {
+              "33470": "bfb223aae0000000",
+              "43034": "c007911d60000000",
+              "3594": "c014488ea0000000",
+              "13280": "c015c88ea0000000",
+              "44857": "c017488ea0000000",
+              "6605": "c01b488ea0000000",
+              "18167": "c01c488ea0000000",
+              "279": "c021e44760000000",
+              "2526": "c023644760000000",
+              "8964": "c023a44760000000",
+              "102015": "c024244760000000",
+              "45776": "c026a44760000000",
+              "42900": "c026e44760000000",
+              "78312": "c027a44760000000",
+              "16078": "c028244760000000",
+              "98035": "c029644760000000",
+              "31137": "c029c44760000000",
+              "22817": "c029e44760000000",
+              "8882": "c02a244760000000",
+              "67401": "c02a644760000000"
+            },
+            {
+              "303": "bf115fda40000000",
+              "321": "c0238008a0000000",
+              "314": "c0284008a0000000",
+              "13280": "c02e4008a0000000",
+              "95772": "c02e6008a0000000",
+              "5624": "c02e6008a0000000",
+              "258": "c02ea008a0000000",
+              "733": "c02ee008a0000000",
+              "777": "c02f0008a0000000",
+              "74631": "c02f4008a0000000",
+              "1546": "c02fa008a0000000",
+              "1691": "c030100460000000",
+              "2526": "c030300460000000",
+              "6600": "c030600460000000",
+              "1201": "c030b00460000000",
+              "18167": "c030c00460000000",
+              "43034": "c030d00460000000",
+              "2166": "c030e00460000000",
+              "623": "c031000460000000",
+              "29592": "c031200460000000"
+            },
+            {
+              "279": "bfa13f5de0000000",
+              "8964": "c00b44fd80000000",
+              "42373": "c025113f60000000",
+              "1719": "c027113f60000000",
+              "1004": "c029913f60000000",
+              "16078": "c02cd13f60000000",
+              "9114": "c02ed13f60000000",
+              "15595": "c030189fa0000000",
+              "101786": "c030389fa0000000",
+              "26648": "c030589fa0000000",
+              "424": "c030b89fa0000000",
+              "561": "c031089fa0000000",
+              "678": "c031189fa0000000",
+              "1754": "c031789fa0000000",
+              "42900": "c031889fa0000000",
+              "3594": "c031889fa0000000",
+              "25": "c031a89fa0000000",
+              "4156": "c031a89fa0000000",
+              "10288": "c031b89fa0000000",
+              "411": "c031d89fa0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108,
+            4009,
+            369,
+            35742,
+            539,
+            33470,
+            303,
+            279
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            },
+            {
+              "4009": "bf0a9fd3c0000000",
+              "8412": "c0268006a0000000",
+              "29252": "c026c006a0000000",
+              "30596": "c0278006a0000000",
+              "3000": "c028a006a0000000",
+              "57572": "c028c006a0000000",
+              "7917": "c02aa006a0000000",
+              "22602": "c02bc006a0000000",
+              "37728": "c02c0006a0000000",
+              "42655": "c02c0006a0000000",
+              "6139": "c02cc006a0000000",
+              "723": "c02de006a0000000",
+              "5603": "c02e4006a0000000",
+              "11855": "c02e4006a0000000",
+              "28606": "c02ea006a0000000",
+              "13512": "c02ee006a0000000",
+              "102331": "c02f0006a0000000",
+              "11278": "c02f2006a0000000",
+              "13430": "c02f2006a0000000",
+              "4670": "c02f6006a0000000"
+            },
+            {
+              "369": "bff1bf3cc0000000",
+              "15783": "bff3bf3cc0000000",
+              "27891": "bffbbf3cc0000000",
+              "1100": "c006df9e60000000",
+              "12611": "c00cdf9e60000000",
+              "18176": "c00cdf9e60000000",
+              "69377": "c00ddf9e60000000",
+              "18961": "c00edf9e60000000",
+              "35742": "c0106fcf40000000",
+              "23716": "c010efcf40000000",
+              "80291": "c015efcf40000000",
+              "5435": "c0176fcf40000000",
+              "494": "c0186fcf40000000",
+              "43244": "c01cafcf40000000",
+              "43000": "c01e6fcf40000000",
+              "11946": "c01eafcf40000000",
+              "33060": "c01eafcf40000000",
+              "32785": "c01eafcf40000000",
+              "21671": "c01eafcf40000000",
+              "20587": "c02057e7a0000000"
+            },
+            {
+              "35742": "bfcb55fa40000000",
+              "1801": "bffb6abf40000000",
+              "22687": "c0125aafe0000000",
+              "39647": "c01edaafe0000000",
+              "14336": "c01f5aafe0000000",
+              "74087": "c01fdaafe0000000",
+              "69377": "c0222d57e0000000",
+              "687": "c022ad57e0000000",
+              "10548": "c0232d57e0000000",
+              "9781": "c023cd57e0000000",
+              "43000": "c023ed57e0000000",
+              "27117": "c0242d57e0000000",
+              "14537": "c024ad57e0000000",
+              "11354": "c0254d57e0000000",
+              "14555": "c025cd57e0000000",
+              "29865": "c025cd57e0000000",
+              "45374": "c0266d57e0000000",
+              "12854": "c0268d57e0000000",
+              "76043": "c0268d57e0000000",
+              "135450": "c0272d57e0000000"
+            },
+            {
+              "539": "bfb9d687e0000000",
+              "303": "c002ceb440000000",
+              "777": "c01f675a20000000",
+              "1083": "c023f3ad00000000",
+              "6600": "c02453ad00000000",
+              "3808": "c02553ad00000000",
+              "974": "c02593ad00000000",
+              "1691": "c025d3ad00000000",
+              "430": "c025f3ad00000000",
+              "13280": "c027b3ad00000000",
+              "383": "c027d3ad00000000",
+              "2599": "c02833ad00000000",
+              "2526": "c02833ad00000000",
+              "18539": "c02893ad00000000",
+              "4473": "c02893ad00000000",
+              "8964": "c02893ad00000000",
+              "2545": "c028f3ad00000000",
+              "67401": "c028f3ad00000000",
+              "20648": "c028f3ad00000000",
+              "948": "c02913ad00000000"
+            },
+            {
+              "33470": "bfb223aae0000000",
+              "43034": "c007911d60000000",
+              "3594": "c014488ea0000000",
+              "13280": "c015c88ea0000000",
+              "44857": "c017488ea0000000",
+              "6605": "c01b488ea0000000",
+              "18167": "c01c488ea0000000",
+              "279": "c021e44760000000",
+              "2526": "c023644760000000",
+              "8964": "c023a44760000000",
+              "102015": "c024244760000000",
+              "45776": "c026a44760000000",
+              "42900": "c026e44760000000",
+              "78312": "c027a44760000000",
+              "16078": "c028244760000000",
+              "98035": "c029644760000000",
+              "31137": "c029c44760000000",
+              "22817": "c029e44760000000",
+              "8882": "c02a244760000000",
+              "67401": "c02a644760000000"
+            },
+            {
+              "303": "bf115fda40000000",
+              "321": "c0238008a0000000",
+              "314": "c0284008a0000000",
+              "13280": "c02e4008a0000000",
+              "95772": "c02e6008a0000000",
+              "5624": "c02e6008a0000000",
+              "258": "c02ea008a0000000",
+              "733": "c02ee008a0000000",
+              "777": "c02f0008a0000000",
+              "74631": "c02f4008a0000000",
+              "1546": "c02fa008a0000000",
+              "1691": "c030100460000000",
+              "2526": "c030300460000000",
+              "6600": "c030600460000000",
+              "1201": "c030b00460000000",
+              "18167": "c030c00460000000",
+              "43034": "c030d00460000000",
+              "2166": "c030e00460000000",
+              "623": "c031000460000000",
+              "29592": "c031200460000000"
+            },
+            {
+              "279": "bfa13f5de0000000",
+              "8964": "c00b44fd80000000",
+              "42373": "c025113f60000000",
+              "1719": "c027113f60000000",
+              "1004": "c029913f60000000",
+              "16078": "c02cd13f60000000",
+              "9114": "c02ed13f60000000",
+              "15595": "c030189fa0000000",
+              "101786": "c030389fa0000000",
+              "26648": "c030589fa0000000",
+              "424": "c030b89fa0000000",
+              "561": "c031089fa0000000",
+              "678": "c031189fa0000000",
+              "1754": "c031789fa0000000",
+              "42900": "c031889fa0000000",
+              "3594": "c031889fa0000000",
+              "25": "c031a89fa0000000",
+              "4156": "c031a89fa0000000",
+              "10288": "c031b89fa0000000",
+              "411": "c031d89fa0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108,
+            4009,
+            369,
+            35742,
+            539,
+            33470,
+            303,
+            279
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            },
+            {
+              "4009": "bf0a9fd3c0000000",
+              "8412": "c0268006a0000000",
+              "29252": "c026c006a0000000",
+              "30596": "c0278006a0000000",
+              "3000": "c028a006a0000000",
+              "57572": "c028c006a0000000",
+              "7917": "c02aa006a0000000",
+              "22602": "c02bc006a0000000",
+              "37728": "c02c0006a0000000",
+              "42655": "c02c0006a0000000",
+              "6139": "c02cc006a0000000",
+              "723": "c02de006a0000000",
+              "5603": "c02e4006a0000000",
+              "11855": "c02e4006a0000000",
+              "28606": "c02ea006a0000000",
+              "13512": "c02ee006a0000000",
+              "102331": "c02f0006a0000000",
+              "11278": "c02f2006a0000000",
+              "13430": "c02f2006a0000000",
+              "4670": "c02f6006a0000000"
+            },
+            {
+              "369": "bff1bf3cc0000000",
+              "15783": "bff3bf3cc0000000",
+              "27891": "bffbbf3cc0000000",
+              "1100": "c006df9e60000000",
+              "12611": "c00cdf9e60000000",
+              "18176": "c00cdf9e60000000",
+              "69377": "c00ddf9e60000000",
+              "18961": "c00edf9e60000000",
+              "35742": "c0106fcf40000000",
+              "23716": "c010efcf40000000",
+              "80291": "c015efcf40000000",
+              "5435": "c0176fcf40000000",
+              "494": "c0186fcf40000000",
+              "43244": "c01cafcf40000000",
+              "43000": "c01e6fcf40000000",
+              "11946": "c01eafcf40000000",
+              "33060": "c01eafcf40000000",
+              "32785": "c01eafcf40000000",
+              "21671": "c01eafcf40000000",
+              "20587": "c02057e7a0000000"
+            },
+            {
+              "35742": "bfcb55fa40000000",
+              "1801": "bffb6abf40000000",
+              "22687": "c0125aafe0000000",
+              "39647": "c01edaafe0000000",
+              "14336": "c01f5aafe0000000",
+              "74087": "c01fdaafe0000000",
+              "69377": "c0222d57e0000000",
+              "687": "c022ad57e0000000",
+              "10548": "c0232d57e0000000",
+              "9781": "c023cd57e0000000",
+              "43000": "c023ed57e0000000",
+              "27117": "c0242d57e0000000",
+              "14537": "c024ad57e0000000",
+              "11354": "c0254d57e0000000",
+              "14555": "c025cd57e0000000",
+              "29865": "c025cd57e0000000",
+              "45374": "c0266d57e0000000",
+              "12854": "c0268d57e0000000",
+              "76043": "c0268d57e0000000",
+              "135450": "c0272d57e0000000"
+            },
+            {
+              "539": "bfb9d687e0000000",
+              "303": "c002ceb440000000",
+              "777": "c01f675a20000000",
+              "1083": "c023f3ad00000000",
+              "6600": "c02453ad00000000",
+              "3808": "c02553ad00000000",
+              "974": "c02593ad00000000",
+              "1691": "c025d3ad00000000",
+              "430": "c025f3ad00000000",
+              "13280": "c027b3ad00000000",
+              "383": "c027d3ad00000000",
+              "2599": "c02833ad00000000",
+              "2526": "c02833ad00000000",
+              "18539": "c02893ad00000000",
+              "4473": "c02893ad00000000",
+              "8964": "c02893ad00000000",
+              "2545": "c028f3ad00000000",
+              "67401": "c028f3ad00000000",
+              "20648": "c028f3ad00000000",
+              "948": "c02913ad00000000"
+            },
+            {
+              "33470": "bfb223aae0000000",
+              "43034": "c007911d60000000",
+              "3594": "c014488ea0000000",
+              "13280": "c015c88ea0000000",
+              "44857": "c017488ea0000000",
+              "6605": "c01b488ea0000000",
+              "18167": "c01c488ea0000000",
+              "279": "c021e44760000000",
+              "2526": "c023644760000000",
+              "8964": "c023a44760000000",
+              "102015": "c024244760000000",
+              "45776": "c026a44760000000",
+              "42900": "c026e44760000000",
+              "78312": "c027a44760000000",
+              "16078": "c028244760000000",
+              "98035": "c029644760000000",
+              "31137": "c029c44760000000",
+              "22817": "c029e44760000000",
+              "8882": "c02a244760000000",
+              "67401": "c02a644760000000"
+            },
+            {
+              "303": "bf115fda40000000",
+              "321": "c0238008a0000000",
+              "314": "c0284008a0000000",
+              "13280": "c02e4008a0000000",
+              "95772": "c02e6008a0000000",
+              "5624": "c02e6008a0000000",
+              "258": "c02ea008a0000000",
+              "733": "c02ee008a0000000",
+              "777": "c02f0008a0000000",
+              "74631": "c02f4008a0000000",
+              "1546": "c02fa008a0000000",
+              "1691": "c030100460000000",
+              "2526": "c030300460000000",
+              "6600": "c030600460000000",
+              "1201": "c030b00460000000",
+              "18167": "c030c00460000000",
+              "43034": "c030d00460000000",
+              "2166": "c030e00460000000",
+              "623": "c031000460000000",
+              "29592": "c031200460000000"
+            },
+            {
+              "279": "bfa13f5de0000000",
+              "8964": "c00b44fd80000000",
+              "42373": "c025113f60000000",
+              "1719": "c027113f60000000",
+              "1004": "c029913f60000000",
+              "16078": "c02cd13f60000000",
+              "9114": "c02ed13f60000000",
+              "15595": "c030189fa0000000",
+              "101786": "c030389fa0000000",
+              "26648": "c030589fa0000000",
+              "424": "c030b89fa0000000",
+              "561": "c031089fa0000000",
+              "678": "c031189fa0000000",
+              "1754": "c031789fa0000000",
+              "42900": "c031889fa0000000",
+              "3594": "c031889fa0000000",
+              "25": "c031a89fa0000000",
+              "4156": "c031a89fa0000000",
+              "10288": "c031b89fa0000000",
+              "411": "c031d89fa0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "mixed8",
+      "names": [
+        "arithmetic",
+        "science_en"
+      ],
+      "limit": 8,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 8,
+        "iteration_tokens": 91.0
+      },
+      "trace": {
+        "schedule_calls": 8,
+        "scheduled_steps": 16,
+        "multi_token_steps": 2,
+        "gdn_calls": 240,
+        "gdn_candidate": 240,
+        "gdn_prefill": 30,
+        "ple_calls": 8,
+        "ple_candidate": 8,
+        "indexer_calls": 80,
+        "indexer_candidate": 80,
+        "qsa_calls": 80,
+        "qsa_fixed2": 80,
+        "gdn_decode": 210
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.35666529400077707,
+      "outputs": [
+        {
+          "ids": [
+            18,
+            24,
+            16,
+            248069,
+            18,
+            24,
+            16,
+            271
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            },
+            {
+              "24": "bee63ff840000000",
+              "248046": "c028200160000000",
+              "332": "c02b400160000000",
+              "23": "c02b800160000000",
+              "248069": "c02cc00160000000",
+              "16": "c02da00160000000",
+              "22": "c02e000160000000",
+              "19": "c02e400160000000",
+              "15": "c02ec00160000000",
+              "21": "c02f000160000000",
+              "18": "c02f200160000000",
+              "271": "c0304000c0000000",
+              "61": "c0304000c0000000",
+              "50382": "c030b000c0000000",
+              "198": "c030c000c0000000",
+              "20": "c030e000c0000000",
+              "3": "c0315000c0000000",
+              "220": "c0317000c0000000",
+              "11862": "c0318000c0000000",
+              "17": "c0318000c0000000"
+            },
+            {
+              "16": "bee5fff880000000",
+              "248046": "c028000160000000",
+              "22": "c02b000160000000",
+              "15": "c02c000160000000",
+              "24": "c02d200160000000",
+              "18": "c02d400160000000",
+              "17": "c02da00160000000",
+              "20": "c02e800160000000",
+              "29969": "c02fc00160000000",
+              "248069": "c02fc00160000000",
+              "23": "c0302000a0000000",
+              "21": "c0306000a0000000",
+              "19": "c0307000a0000000",
+              "57487": "c030a000a0000000",
+              "13": "c0324800a0000000",
+              "220": "c0329000a0000000",
+              "198": "c0334800a0000000",
+              "19496": "c0334800a0000000",
+              "75": "c0338000a0000000",
+              "271": "c0338800a0000000"
+            },
+            {
+              "248069": "c02a6000a0000000",
+              "248046": "bed4fffc80000000",
+              "271": "c02b0000a0000000",
+              "248058": "c02ba000a0000000",
+              "13": "c02e4000a0000000",
+              "18": "c030b00060000000",
+              "16": "c030f00060000000",
+              "198": "c031000060000000",
+              "332": "c031000060000000",
+              "11": "c031d00060000000",
+              "9251": "c031d00060000000",
+              "24": "c032100060000000",
+              "17": "c032a00060000000",
+              "2228": "c032d00060000000",
+              "22": "c032e00060000000",
+              "60": "c032f00060000000",
+              "25": "c032f00060000000",
+              "303": "c033300060000000",
+              "0": "c033500060000000",
+              "50615": "c033800060000000"
+            },
+            {
+              "18": "bfb5cf5ce0000000",
+              "332": "c005ae7ae0000000",
+              "16": "c013d73d80000000",
+              "760": "c014d73d80000000",
+              "40": "c01bd73d80000000",
+              "90700": "c01c573d80000000",
+              "22": "c0232b9ec0000000",
+              "2064": "c0234b9ec0000000",
+              "623": "c0238b9ec0000000",
+              "4639": "c0242b9ec0000000",
+              "337": "c0244b9ec0000000",
+              "1919": "c0246b9ec0000000",
+              "8160": "c0246b9ec0000000",
+              "9764": "c0248b9ec0000000",
+              "56749": "c024cb9ec0000000",
+              "77264": "c0252b9ec0000000",
+              "38493": "c0254b9ec0000000",
+              "10": "c0258b9ec0000000",
+              "969": "c025ab9ec0000000",
+              "1": "c0262b9ec0000000"
+            },
+            {
+              "24": "bed87ffb40000000",
+              "22": "c02a6000c0000000",
+              "16": "c02b8000c0000000",
+              "248046": "c02c0000c0000000",
+              "23": "c02de000c0000000",
+              "18": "c02e4000c0000000",
+              "19": "c02e8000c0000000",
+              "15": "c02ea000c0000000",
+              "21": "c02f2000c0000000",
+              "332": "c02f8000c0000000",
+              "20": "c030100060000000",
+              "17": "c030600060000000",
+              "61": "c030700060000000",
+              "136": "c030900060000000",
+              "198": "c031200060000000",
+              "248069": "c031500060000000",
+              "220": "c031600060000000",
+              "11": "c031700060000000",
+              "271": "c031800060000000",
+              "3": "c031d80060000000"
+            },
+            {
+              "16": "beb7fffee0000000",
+              "248046": "c02c400020000000",
+              "17": "c02dc00020000000",
+              "22": "c02fc00020000000",
+              "20": "c02fe00020000000",
+              "15": "c030f00020000000",
+              "248069": "c031500020000000",
+              "24": "c031a00020000000",
+              "18": "c031f00020000000",
+              "21": "c032100020000000",
+              "29969": "c032700020000000",
+              "19": "c032a00020000000",
+              "23": "c033200020000000",
+              "40": "c033c80020000000",
+              "57487": "c034780020000000",
+              "220": "c034980020000000",
+              "271": "c034a00020000000",
+              "13": "c034b00020000000",
+              "75": "c034b80020000000",
+              "198": "c034d80020000000"
+            },
+            {
+              "271": "c020403680000000",
+              "248046": "bf3b3c8d00000000",
+              "13": "c024803680000000",
+              "18": "c025e03680000000",
+              "248069": "c026c03680000000",
+              "369": "c027e03680000000",
+              "11": "c028603680000000",
+              "16": "c028a03680000000",
+              "283": "c029003680000000",
+              "198": "c029803680000000",
+              "332": "c029e03680000000",
+              "248058": "c02a203680000000",
+              "1892": "c02a203680000000",
+              "50615": "c02ac03680000000",
+              "2972": "c02b203680000000",
+              "22": "c02ba03680000000",
+              "0": "c02c003680000000",
+              "23985": "c02c203680000000",
+              "17": "c02c403680000000",
+              "56014": "c02ca03680000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            29108,
+            4009,
+            369,
+            35742,
+            539,
+            33470,
+            303,
+            279
+          ],
+          "top_bits": [
+            {
+              "29108": "bfabccac80000000",
+              "4350": "c00a6f32c0000000",
+              "760": "c012379960000000",
+              "12115": "c01ab79960000000",
+              "37728": "c01c379960000000",
+              "44414": "c01cb79960000000",
+              "2053": "c01cb79960000000",
+              "24875": "c01d379960000000",
+              "7806": "c01eb79960000000",
+              "56741": "c0209bcca0000000",
+              "10025": "c0215bcca0000000",
+              "38211": "c023dbcca0000000",
+              "44": "c023dbcca0000000",
+              "13512": "c0241bcca0000000",
+              "18707": "c0255bcca0000000",
+              "332": "c0255bcca0000000",
+              "68534": "c0261bcca0000000",
+              "1597": "c0261bcca0000000",
+              "550": "c026bbcca0000000",
+              "94086": "c026dbcca0000000"
+            },
+            {
+              "4009": "bf0a9fd3c0000000",
+              "8412": "c0268006a0000000",
+              "29252": "c026c006a0000000",
+              "30596": "c0278006a0000000",
+              "3000": "c028a006a0000000",
+              "57572": "c028c006a0000000",
+              "7917": "c02aa006a0000000",
+              "22602": "c02bc006a0000000",
+              "37728": "c02c0006a0000000",
+              "42655": "c02c0006a0000000",
+              "6139": "c02cc006a0000000",
+              "723": "c02de006a0000000",
+              "5603": "c02e4006a0000000",
+              "11855": "c02e4006a0000000",
+              "28606": "c02ea006a0000000",
+              "13512": "c02ee006a0000000",
+              "102331": "c02f0006a0000000",
+              "11278": "c02f2006a0000000",
+              "13430": "c02f2006a0000000",
+              "4670": "c02f6006a0000000"
+            },
+            {
+              "369": "bff1bf3cc0000000",
+              "15783": "bff3bf3cc0000000",
+              "27891": "bffbbf3cc0000000",
+              "1100": "c006df9e60000000",
+              "12611": "c00cdf9e60000000",
+              "18176": "c00cdf9e60000000",
+              "69377": "c00ddf9e60000000",
+              "18961": "c00edf9e60000000",
+              "35742": "c0106fcf40000000",
+              "23716": "c010efcf40000000",
+              "80291": "c015efcf40000000",
+              "5435": "c0176fcf40000000",
+              "494": "c0186fcf40000000",
+              "43244": "c01cafcf40000000",
+              "43000": "c01e6fcf40000000",
+              "11946": "c01eafcf40000000",
+              "33060": "c01eafcf40000000",
+              "32785": "c01eafcf40000000",
+              "21671": "c01eafcf40000000",
+              "20587": "c02057e7a0000000"
+            },
+            {
+              "35742": "bfcb55fa40000000",
+              "1801": "bffb6abf40000000",
+              "22687": "c0125aafe0000000",
+              "39647": "c01edaafe0000000",
+              "14336": "c01f5aafe0000000",
+              "74087": "c01fdaafe0000000",
+              "69377": "c0222d57e0000000",
+              "687": "c022ad57e0000000",
+              "10548": "c0232d57e0000000",
+              "9781": "c023cd57e0000000",
+              "43000": "c023ed57e0000000",
+              "27117": "c0242d57e0000000",
+              "14537": "c024ad57e0000000",
+              "11354": "c0254d57e0000000",
+              "14555": "c025cd57e0000000",
+              "29865": "c025cd57e0000000",
+              "45374": "c0266d57e0000000",
+              "12854": "c0268d57e0000000",
+              "76043": "c0268d57e0000000",
+              "135450": "c0272d57e0000000"
+            },
+            {
+              "539": "bfb9d687e0000000",
+              "303": "c002ceb440000000",
+              "777": "c01f675a20000000",
+              "1083": "c023f3ad00000000",
+              "6600": "c02453ad00000000",
+              "3808": "c02553ad00000000",
+              "974": "c02593ad00000000",
+              "1691": "c025d3ad00000000",
+              "430": "c025f3ad00000000",
+              "13280": "c027b3ad00000000",
+              "383": "c027d3ad00000000",
+              "2599": "c02833ad00000000",
+              "2526": "c02833ad00000000",
+              "18539": "c02893ad00000000",
+              "4473": "c02893ad00000000",
+              "8964": "c02893ad00000000",
+              "2545": "c028f3ad00000000",
+              "67401": "c028f3ad00000000",
+              "20648": "c028f3ad00000000",
+              "948": "c02913ad00000000"
+            },
+            {
+              "33470": "bfb223aae0000000",
+              "43034": "c007911d60000000",
+              "3594": "c014488ea0000000",
+              "13280": "c015c88ea0000000",
+              "44857": "c017488ea0000000",
+              "6605": "c01b488ea0000000",
+              "18167": "c01c488ea0000000",
+              "279": "c021e44760000000",
+              "2526": "c023644760000000",
+              "8964": "c023a44760000000",
+              "102015": "c024244760000000",
+              "45776": "c026a44760000000",
+              "42900": "c026e44760000000",
+              "78312": "c027a44760000000",
+              "16078": "c028244760000000",
+              "98035": "c029644760000000",
+              "31137": "c029c44760000000",
+              "22817": "c029e44760000000",
+              "8882": "c02a244760000000",
+              "67401": "c02a644760000000"
+            },
+            {
+              "303": "bf115fda40000000",
+              "321": "c0238008a0000000",
+              "314": "c0284008a0000000",
+              "13280": "c02e4008a0000000",
+              "95772": "c02e6008a0000000",
+              "5624": "c02e6008a0000000",
+              "258": "c02ea008a0000000",
+              "733": "c02ee008a0000000",
+              "777": "c02f0008a0000000",
+              "74631": "c02f4008a0000000",
+              "1546": "c02fa008a0000000",
+              "1691": "c030100460000000",
+              "2526": "c030300460000000",
+              "6600": "c030600460000000",
+              "1201": "c030b00460000000",
+              "18167": "c030c00460000000",
+              "43034": "c030d00460000000",
+              "2166": "c030e00460000000",
+              "623": "c031000460000000",
+              "29592": "c031200460000000"
+            },
+            {
+              "279": "bfa13f5de0000000",
+              "8964": "c00b44fd80000000",
+              "42373": "c025113f60000000",
+              "1719": "c027113f60000000",
+              "1004": "c029913f60000000",
+              "16078": "c02cd13f60000000",
+              "9114": "c02ed13f60000000",
+              "15595": "c030189fa0000000",
+              "101786": "c030389fa0000000",
+              "26648": "c030589fa0000000",
+              "424": "c030b89fa0000000",
+              "561": "c031089fa0000000",
+              "678": "c031189fa0000000",
+              "1754": "c031789fa0000000",
+              "42900": "c031889fa0000000",
+              "3594": "c031889fa0000000",
+              "25": "c031a89fa0000000",
+              "4156": "c031a89fa0000000",
+              "10288": "c031b89fa0000000",
+              "411": "c031d89fa0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "science_en",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/boundary_65",
+      "names": [
+        "boundary_65"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 66.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.05669374900026014,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf7446a1a0000000",
+              "332": "c0170511a0000000",
+              "16": "c01a8511a0000000",
+              "760": "c0208288e0000000",
+              "63": "c024c288e0000000",
+              "22": "c025c288e0000000",
+              "3": "c025e288e0000000",
+              "90700": "c027c288e0000000",
+              "71093": "c027c288e0000000",
+              "56749": "c0282288e0000000",
+              "18770": "c0284288e0000000",
+              "40": "c0288288e0000000",
+              "1": "c028c288e0000000",
+              "9764": "c0290288e0000000",
+              "15": "c029a288e0000000",
+              "88443": "c02a2288e0000000",
+              "59": "c02a6288e0000000",
+              "623": "c02ac288e0000000",
+              "8160": "c02ac288e0000000",
+              "17": "c02b0288e0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_65",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "boundary_pair/boundary_65",
+      "names": [
+        "boundary_65",
+        "boundary_65"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 132.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 2,
+        "multi_token_steps": 2,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.058943539000210876,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf7446a1a0000000",
+              "332": "c0170511a0000000",
+              "16": "c01a8511a0000000",
+              "760": "c0208288e0000000",
+              "63": "c024c288e0000000",
+              "22": "c025c288e0000000",
+              "3": "c025e288e0000000",
+              "90700": "c027c288e0000000",
+              "71093": "c027c288e0000000",
+              "56749": "c0282288e0000000",
+              "18770": "c0284288e0000000",
+              "40": "c0288288e0000000",
+              "1": "c028c288e0000000",
+              "9764": "c0290288e0000000",
+              "15": "c029a288e0000000",
+              "88443": "c02a2288e0000000",
+              "59": "c02a6288e0000000",
+              "623": "c02ac288e0000000",
+              "8160": "c02ac288e0000000",
+              "17": "c02b0288e0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf7446a1a0000000",
+              "332": "c0170511a0000000",
+              "16": "c01a8511a0000000",
+              "760": "c0208288e0000000",
+              "63": "c024c288e0000000",
+              "22": "c025c288e0000000",
+              "3": "c025e288e0000000",
+              "90700": "c027c288e0000000",
+              "71093": "c027c288e0000000",
+              "56749": "c0282288e0000000",
+              "18770": "c0284288e0000000",
+              "40": "c0288288e0000000",
+              "1": "c028c288e0000000",
+              "9764": "c0290288e0000000",
+              "15": "c029a288e0000000",
+              "88443": "c02a2288e0000000",
+              "59": "c02a6288e0000000",
+              "623": "c02ac288e0000000",
+              "8160": "c02ac288e0000000",
+              "17": "c02b0288e0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_65",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "boundary_65",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/boundary_129",
+      "names": [
+        "boundary_129"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 130.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.062431749000097625,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf66e11040000000",
+              "16": "c01882dc20000000",
+              "332": "c021816e20000000",
+              "760": "c021816e20000000",
+              "40": "c025816e20000000",
+              "1334": "c025a16e20000000",
+              "8678": "c026216e20000000",
+              "9764": "c026816e20000000",
+              "1206": "c026a16e20000000",
+              "2244": "c026a16e20000000",
+              "2009": "c026e16e20000000",
+              "15": "c027a16e20000000",
+              "19": "c027c16e20000000",
+              "2523": "c027e16e20000000",
+              "2911": "c028016e20000000",
+              "74455": "c028616e20000000",
+              "17": "c028616e20000000",
+              "4935": "c028c16e20000000",
+              "623": "c029616e20000000",
+              "77264": "c029816e20000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_129",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "boundary_pair/boundary_129",
+      "names": [
+        "boundary_129",
+        "boundary_129"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 260.0
+      },
+      "trace": {
+        "schedule_calls": 2,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 60,
+        "gdn_candidate": 60,
+        "gdn_prefill": 60,
+        "ple_calls": 2,
+        "ple_candidate": 2,
+        "indexer_calls": 20,
+        "indexer_candidate": 20,
+        "qsa_calls": 20,
+        "qsa_fixed2": 20
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.11170234800010803,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf66e11040000000",
+              "16": "c01882dc20000000",
+              "332": "c021816e20000000",
+              "760": "c021816e20000000",
+              "40": "c025816e20000000",
+              "1334": "c025a16e20000000",
+              "8678": "c026216e20000000",
+              "9764": "c026816e20000000",
+              "1206": "c026a16e20000000",
+              "2244": "c026a16e20000000",
+              "2009": "c026e16e20000000",
+              "15": "c027a16e20000000",
+              "19": "c027c16e20000000",
+              "2523": "c027e16e20000000",
+              "2911": "c028016e20000000",
+              "74455": "c028616e20000000",
+              "17": "c028616e20000000",
+              "4935": "c028c16e20000000",
+              "623": "c029616e20000000",
+              "77264": "c029816e20000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf66e11040000000",
+              "16": "c01882dc20000000",
+              "332": "c021816e20000000",
+              "760": "c021816e20000000",
+              "40": "c025816e20000000",
+              "1334": "c025a16e20000000",
+              "8678": "c026216e20000000",
+              "9764": "c026816e20000000",
+              "1206": "c026a16e20000000",
+              "2244": "c026a16e20000000",
+              "2009": "c026e16e20000000",
+              "15": "c027a16e20000000",
+              "19": "c027c16e20000000",
+              "2523": "c027e16e20000000",
+              "2911": "c028016e20000000",
+              "74455": "c028616e20000000",
+              "17": "c028616e20000000",
+              "4935": "c028c16e20000000",
+              "623": "c029616e20000000",
+              "77264": "c029816e20000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_129",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "boundary_129",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/boundary_193",
+      "names": [
+        "boundary_193"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 194.0
+      },
+      "trace": {
+        "schedule_calls": 1,
+        "scheduled_steps": 1,
+        "multi_token_steps": 1,
+        "gdn_calls": 30,
+        "gdn_candidate": 30,
+        "gdn_prefill": 30,
+        "ple_calls": 1,
+        "ple_candidate": 1,
+        "indexer_calls": 10,
+        "indexer_candidate": 10,
+        "qsa_calls": 10,
+        "qsa_fixed2": 10
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.06491299900062586,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf9d1471a0000000",
+              "8678": "c0101d1480000000",
+              "16": "c0139d1480000000",
+              "74455": "c01d9d1480000000",
+              "2244": "c01f9d1480000000",
+              "760": "c01f9d1480000000",
+              "1334": "c0200e8a40000000",
+              "9764": "c0230e8a40000000",
+              "3946": "c023ce8a40000000",
+              "332": "c0244e8a40000000",
+              "1785": "c0244e8a40000000",
+              "40": "c024ae8a40000000",
+              "2911": "c0252e8a40000000",
+              "9175": "c0258e8a40000000",
+              "8944": "c025ce8a40000000",
+              "79420": "c025ce8a40000000",
+              "44469": "c025ce8a40000000",
+              "11483": "c025ee8a40000000",
+              "96746": "c025ee8a40000000",
+              "77264": "c0260e8a40000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_193",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "boundary_pair/boundary_193",
+      "names": [
+        "boundary_193",
+        "boundary_193"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 388.0
+      },
+      "trace": {
+        "schedule_calls": 2,
+        "scheduled_steps": 4,
+        "multi_token_steps": 4,
+        "gdn_calls": 60,
+        "gdn_candidate": 60,
+        "gdn_prefill": 60,
+        "ple_calls": 2,
+        "ple_candidate": 2,
+        "indexer_calls": 20,
+        "indexer_candidate": 20,
+        "qsa_calls": 20,
+        "qsa_fixed2": 20
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.1166464879997875,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf9d1471a0000000",
+              "8678": "c0101d1480000000",
+              "16": "c0139d1480000000",
+              "74455": "c01d9d1480000000",
+              "2244": "c01f9d1480000000",
+              "760": "c01f9d1480000000",
+              "1334": "c0200e8a40000000",
+              "9764": "c0230e8a40000000",
+              "3946": "c023ce8a40000000",
+              "332": "c0244e8a40000000",
+              "1785": "c0244e8a40000000",
+              "40": "c024ae8a40000000",
+              "2911": "c0252e8a40000000",
+              "9175": "c0258e8a40000000",
+              "8944": "c025ce8a40000000",
+              "79420": "c025ce8a40000000",
+              "44469": "c025ce8a40000000",
+              "11483": "c025ee8a40000000",
+              "96746": "c025ee8a40000000",
+              "77264": "c0260e8a40000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf9d1471a0000000",
+              "8678": "c0101d1480000000",
+              "16": "c0139d1480000000",
+              "74455": "c01d9d1480000000",
+              "2244": "c01f9d1480000000",
+              "760": "c01f9d1480000000",
+              "1334": "c0200e8a40000000",
+              "9764": "c0230e8a40000000",
+              "3946": "c023ce8a40000000",
+              "332": "c0244e8a40000000",
+              "1785": "c0244e8a40000000",
+              "40": "c024ae8a40000000",
+              "2911": "c0252e8a40000000",
+              "9175": "c0258e8a40000000",
+              "8944": "c025ce8a40000000",
+              "79420": "c025ce8a40000000",
+              "44469": "c025ce8a40000000",
+              "11483": "c025ee8a40000000",
+              "96746": "c025ee8a40000000",
+              "77264": "c0260e8a40000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_193",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "boundary_193",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "serial/boundary_257",
+      "names": [
+        "boundary_257"
+      ],
+      "limit": 1,
+      "reference": true,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 258.0
+      },
+      "trace": {
+        "schedule_calls": 2,
+        "scheduled_steps": 2,
+        "multi_token_steps": 2,
+        "gdn_calls": 60,
+        "gdn_candidate": 60,
+        "gdn_prefill": 60,
+        "ple_calls": 2,
+        "ple_candidate": 2,
+        "indexer_calls": 20,
+        "indexer_candidate": 20,
+        "qsa_calls": 20,
+        "qsa_fixed2": 20
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.11625982799978374,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bfd6d8bb00000000",
+              "8678": "bff7b62ec0000000",
+              "16": "c008db1760000000",
+              "74455": "c0132d8bc0000000",
+              "1785": "c013ad8bc0000000",
+              "2244": "c016ad8bc0000000",
+              "248069": "c01cad8bc0000000",
+              "15": "c01ced8bc0000000",
+              "44469": "c01e2d8bc0000000",
+              "17313": "c01fad8bc0000000",
+              "390": "c01fed8bc0000000",
+              "760": "c020d6c5e0000000",
+              "3946": "c02196c5e0000000",
+              "19": "c021d6c5e0000000",
+              "71093": "c021d6c5e0000000",
+              "2827": "c021d6c5e0000000",
+              "3445": "c021d6c5e0000000",
+              "22": "c02216c5e0000000",
+              "17": "c02216c5e0000000",
+              "5872": "c02236c5e0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_257",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "boundary_pair/boundary_257",
+      "names": [
+        "boundary_257",
+        "boundary_257"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 1,
+        "iteration_tokens": 516.0
+      },
+      "trace": {
+        "schedule_calls": 3,
+        "scheduled_steps": 6,
+        "multi_token_steps": 6,
+        "gdn_calls": 90,
+        "gdn_candidate": 90,
+        "gdn_prefill": 90,
+        "ple_calls": 3,
+        "ple_candidate": 3,
+        "indexer_calls": 30,
+        "indexer_candidate": 30,
+        "qsa_calls": 30,
+        "qsa_fixed2": 30
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.17072164700039139,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bfd6d8bb00000000",
+              "8678": "bff7b62ec0000000",
+              "16": "c008db1760000000",
+              "74455": "c0132d8bc0000000",
+              "1785": "c013ad8bc0000000",
+              "2244": "c016ad8bc0000000",
+              "248069": "c01cad8bc0000000",
+              "15": "c01ced8bc0000000",
+              "44469": "c01e2d8bc0000000",
+              "17313": "c01fad8bc0000000",
+              "390": "c01fed8bc0000000",
+              "760": "c020d6c5e0000000",
+              "3946": "c02196c5e0000000",
+              "19": "c021d6c5e0000000",
+              "71093": "c021d6c5e0000000",
+              "2827": "c021d6c5e0000000",
+              "3445": "c021d6c5e0000000",
+              "22": "c02216c5e0000000",
+              "17": "c02216c5e0000000",
+              "5872": "c02236c5e0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bfd6d8bb00000000",
+              "8678": "bff7b62ec0000000",
+              "16": "c008db1760000000",
+              "74455": "c0132d8bc0000000",
+              "1785": "c013ad8bc0000000",
+              "2244": "c016ad8bc0000000",
+              "248069": "c01cad8bc0000000",
+              "15": "c01ced8bc0000000",
+              "44469": "c01e2d8bc0000000",
+              "17313": "c01fad8bc0000000",
+              "390": "c01fed8bc0000000",
+              "760": "c020d6c5e0000000",
+              "3946": "c02196c5e0000000",
+              "19": "c021d6c5e0000000",
+              "71093": "c021d6c5e0000000",
+              "2827": "c021d6c5e0000000",
+              "3445": "c021d6c5e0000000",
+              "22": "c02216c5e0000000",
+              "17": "c02216c5e0000000",
+              "5872": "c02236c5e0000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_257",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "boundary_257",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    },
+    {
+      "label": "boundary_mixed",
+      "names": [
+        "boundary_257",
+        "boundary_129",
+        "arithmetic",
+        "geography"
+      ],
+      "limit": 1,
+      "reference": false,
+      "one_iteration_expected": false,
+      "metrics": {
+        "vllm:prefix_cache_hits": 0,
+        "iterations": 3,
+        "iteration_tokens": 460.0
+      },
+      "trace": {
+        "schedule_calls": 3,
+        "scheduled_steps": 7,
+        "multi_token_steps": 7,
+        "gdn_calls": 90,
+        "gdn_candidate": 90,
+        "gdn_prefill": 90,
+        "ple_calls": 3,
+        "ple_candidate": 3,
+        "indexer_calls": 30,
+        "indexer_candidate": 30,
+        "qsa_calls": 30,
+        "qsa_fixed2": 30
+      },
+      "route_ok": true,
+      "no_cache_or_spec": true,
+      "one_iteration_ok": true,
+      "seconds": 0.18057866700019076,
+      "outputs": [
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bfd6d8bb00000000",
+              "8678": "bff7b62ec0000000",
+              "16": "c008db1760000000",
+              "74455": "c0132d8bc0000000",
+              "1785": "c013ad8bc0000000",
+              "2244": "c016ad8bc0000000",
+              "248069": "c01cad8bc0000000",
+              "15": "c01ced8bc0000000",
+              "44469": "c01e2d8bc0000000",
+              "17313": "c01fad8bc0000000",
+              "390": "c01fed8bc0000000",
+              "760": "c020d6c5e0000000",
+              "3946": "c02196c5e0000000",
+              "19": "c021d6c5e0000000",
+              "71093": "c021d6c5e0000000",
+              "2827": "c021d6c5e0000000",
+              "3445": "c021d6c5e0000000",
+              "22": "c02216c5e0000000",
+              "17": "c02216c5e0000000",
+              "5872": "c02236c5e0000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf66e11040000000",
+              "16": "c01882dc20000000",
+              "332": "c021816e20000000",
+              "760": "c021816e20000000",
+              "40": "c025816e20000000",
+              "1334": "c025a16e20000000",
+              "8678": "c026216e20000000",
+              "9764": "c026816e20000000",
+              "1206": "c026a16e20000000",
+              "2244": "c026a16e20000000",
+              "2009": "c026e16e20000000",
+              "15": "c027a16e20000000",
+              "19": "c027c16e20000000",
+              "2523": "c027e16e20000000",
+              "2911": "c028016e20000000",
+              "74455": "c028616e20000000",
+              "17": "c028616e20000000",
+              "4935": "c028c16e20000000",
+              "623": "c029616e20000000",
+              "77264": "c029816e20000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            18
+          ],
+          "top_bits": [
+            {
+              "18": "bf84b980a0000000",
+              "332": "c0128a5cc0000000",
+              "16": "c020452e60000000",
+              "760": "c024452e60000000",
+              "40": "c028e52e60000000",
+              "22": "c02a652e60000000",
+              "56749": "c02a852e60000000",
+              "623": "c02aa52e60000000",
+              "337": "c02aa52e60000000",
+              "19041": "c02ac52e60000000",
+              "1919": "c02ba52e60000000",
+              "77264": "c02ca52e60000000",
+              "20": "c02cc52e60000000",
+              "258": "c02ce52e60000000",
+              "4639": "c02d652e60000000",
+              "15": "c02d652e60000000",
+              "90700": "c02da52e60000000",
+              "3": "c02da52e60000000",
+              "59": "c02dc52e60000000",
+              "10": "c02e052e60000000"
+            }
+          ],
+          "finish": "length"
+        },
+        {
+          "ids": [
+            760
+          ],
+          "top_bits": [
+            {
+              "760": "bf6fd0aa00000000",
+              "51076": "c01903fa20000000",
+              "40": "c01b03fa20000000",
+              "51": "c023c1fd00000000",
+              "4639": "c023e1fd00000000",
+              "47122": "c02421fd00000000",
+              "1919": "c02421fd00000000",
+              "2053": "c02441fd00000000",
+              "9175": "c02481fd00000000",
+              "3733": "c024a1fd00000000",
+              "12189": "c02521fd00000000",
+              "2064": "c02521fd00000000",
+              "623": "c02541fd00000000",
+              "11569": "c025c1fd00000000",
+              "2523": "c02601fd00000000",
+              "9764": "c02661fd00000000",
+              "9419": "c02661fd00000000",
+              "32": "c02681fd00000000",
+              "3710": "c026a1fd00000000",
+              "2665": "c026c1fd00000000"
+            }
+          ],
+          "finish": "length"
+        }
+      ],
+      "checks": [
+        {
+          "name": "boundary_257",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "boundary_129",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "arithmetic",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        },
+        {
+          "name": "geography",
+          "ids_exact": true,
+          "logprobs_exact": true,
+          "finish_exact": true
+        }
+      ]
+    }
+  ],
+  "pass_gate": true,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "params": {
+    "model": "/content/Qwen4-35B-A3B",
+    "tokenizer": "/content/Qwen4-35B-A3B/tokenizer-compat",
+    "tokenizer_mode": "hf",
+    "trust_remote_code": false,
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "language_model_only": true,
+    "gpu_memory_utilization": 0.94,
+    "max_model_len": 1024,
+    "max_num_seqs": 4,
+    "max_num_batched_tokens": 256,
+    "enable_chunked_prefill": true,
+    "long_prefill_token_threshold": 128,
+    "async_scheduling": false,
+    "enable_prefix_caching": false,
+    "kv_cache_dtype": "bfloat16",
+    "mamba_cache_dtype": "bfloat16",
+    "mamba_ssm_cache_dtype": "float32",
+    "attention_config": {
+      "indexer_kv_dtype": "fp8"
+    },
+    "enforce_eager": true,
+    "kernel_config": {
+      "enable_flashinfer_autotune": false
+    },
+    "additional_config": {
+      "qwen4_sm120_bi": true,
+      "gdn_prefill_backend": "triton"
+    },
+    "generation_config": "vllm",
+    "disable_log_stats": false
+  },
+  "actual_config": {
+    "architecture": "Qwen4MoeForConditionalGeneration",
+    "text_config": "Qwen4ExpTextConfig",
+    "moe_backend": "auto",
+    "gdn_prefill_backend": "triton",
+    "graph": "NONE",
+    "max_num_batched_tokens": 256,
+    "async_scheduling": false,
+    "prefix_caching": false,
+    "speculative_config": null,
+    "mamba_cache_dtype": "bfloat16",
+    "mamba_ssm_cache_dtype": "float32"
+  },
+  "load_seconds": 337.4646876729994,
+  "prompt_lengths": {
+    "arithmetic": 40,
+    "science_en": 35,
+    "translation": 32,
+    "geography": 30,
+    "boundary_65": 65,
+    "boundary_129": 129,
+    "boundary_193": 193,
+    "boundary_257": 257
+  },
+  "prompt_sha256": {
+    "arithmetic": "9a86a2788fc0290e48c3c8b1650c1c630431c6fe38167067de0e4de51b74b733",
+    "science_en": "f87d1ebeeaa3581aca6a029a6cd3390eeecaec701bc47b7eda19b02d03a614e4",
+    "translation": "085375de53dac3235efa05c84e545f8f3392f2e956b992466fce04772c5b2ecd",
+    "geography": "0fde28cb869265cb7abb724da6d1e331489b415522f73df1f92b0b61538f6d41",
+    "boundary_65": "10463b770c96ad19c6793cc3bd15726897a89f996f0b8310b924bba826052ac9",
+    "boundary_129": "72af5e69a7601701f760e1ee111632d0ab10639d6b37c7c3990eba7429bd4331",
+    "boundary_193": "dc9ccefc829df597ca4b188ab78f1dc7d78521e298591fb44ab8644dd5532cf7",
+    "boundary_257": "37c53b7d1ac82661495e626230bae6896c52ba7da5864c21a78bf83e1d87a060"
+  },
+  "installed_source_unchanged": true,
+  "summary": {
+    "calls": 25,
+    "comparisons": 50,
+    "token_exact": 50,
+    "logprobs_exact": 50,
+    "route_exact": 25,
+    "mixed_gdn_calls": 0,
+    "indexer_calls": 670,
+    "ple_calls": 67
+  }
+}

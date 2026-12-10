@@ -1,0 +1,148 @@
+{
+  "control_frozen": {
+    "single_token": {
+      "1": {
+        "n": 183,
+        "top1": 183,
+        "exact_top20": 183,
+        "mean_overlap": 20,
+        "mean_common_logprob_mae": 0.0
+      },
+      "2": {
+        "n": 366,
+        "top1": 348,
+        "exact_top20": 0,
+        "mean_overlap": 18.23224043715847,
+        "mean_common_logprob_mae": 0.4776452175949186
+      },
+      "3": {
+        "n": 120,
+        "top1": 120,
+        "exact_top20": 0,
+        "mean_overlap": 17,
+        "mean_common_logprob_mae": 1.0294345843304264
+      },
+      "4": {
+        "n": 240,
+        "top1": 220,
+        "exact_top20": 0,
+        "mean_overlap": 16.25,
+        "mean_common_logprob_mae": 1.0378449046812552
+      }
+    },
+    "long_generation_vs_serial": {
+      "n": 112,
+      "exact_token_ids": 64,
+      "exact_output": 16
+    },
+    "repeated_conditions": {
+      "n": 140,
+      "exact_output": 140
+    }
+  },
+  "control_mixed": {
+    "n": 32,
+    "token_exact": 9,
+    "output_exact": 0,
+    "first_token_exact": 32,
+    "mean_common_prefix": 10.46875,
+    "same_history_logprob_steps": 358,
+    "exact_top20_steps": 0,
+    "mean_top20_overlap": 17.583798882681563,
+    "mean_common_logprob_mae": 0.5886648929868648
+  },
+  "cross_mode": {
+    "frozen_first_token": {
+      "n": 909,
+      "token_exact": 868,
+      "output_exact": 0,
+      "first_token_exact": 868,
+      "mean_common_prefix": 0.9548954895489549,
+      "same_history_logprob_steps": 909,
+      "exact_top20_steps": 0,
+      "mean_top20_overlap": 17.3014301430143,
+      "mean_common_logprob_mae": 0.6313302797912873
+    },
+    "frozen_generation": {
+      "n": 112,
+      "token_exact": 58,
+      "output_exact": 0,
+      "first_token_exact": 112,
+      "mean_common_prefix": 21.053571428571427,
+      "same_history_logprob_steps": 2412,
+      "exact_top20_steps": 0,
+      "mean_top20_overlap": 18.185737976782754,
+      "mean_common_logprob_mae": 0.505426208435165
+    },
+    "mixed": {
+      "n": 38,
+      "token_exact": 13,
+      "output_exact": 0,
+      "first_token_exact": 38,
+      "mean_common_prefix": 10.710526315789474,
+      "same_history_logprob_steps": 432,
+      "exact_top20_steps": 0,
+      "mean_top20_overlap": 17.583333333333332,
+      "mean_common_logprob_mae": 0.5980685314511563
+    },
+    "singleton_frozen_first_token": {
+      "n": 183,
+      "token_exact": 174,
+      "output_exact": 0,
+      "first_token_exact": 174,
+      "mean_common_prefix": 0.9508196721311475,
+      "same_history_logprob_steps": 183,
+      "exact_top20_steps": 0,
+      "mean_top20_overlap": 17.825136612021858,
+      "mean_common_logprob_mae": 0.49666288325248703
+    },
+    "singleton_frozen_generation": {
+      "n": 16,
+      "token_exact": 8,
+      "output_exact": 0,
+      "first_token_exact": 16,
+      "mean_common_prefix": 18.5,
+      "same_history_logprob_steps": 304,
+      "exact_top20_steps": 0,
+      "mean_top20_overlap": 18.138157894736842,
+      "mean_common_logprob_mae": 0.560674296800734
+    },
+    "singleton_mixed": {
+      "n": 6,
+      "token_exact": 1,
+      "output_exact": 0,
+      "first_token_exact": 6,
+      "mean_common_prefix": 8.333333333333334,
+      "same_history_logprob_steps": 55,
+      "exact_top20_steps": 0,
+      "mean_top20_overlap": 17.29090909090909,
+      "mean_common_logprob_mae": 0.6029389131151489
+    }
+  },
+  "control_scheduler_phases": {
+    "prefill": 538,
+    "decode": 1822,
+    "mixed": 51
+  },
+  "accounting_failures": [],
+  "exploratory_matched_call_latency_ratio_v3_over_off": {
+    "frozen_first_token": {
+      "n": 466,
+      "median": 1.167044359685911,
+      "min": 1.0830842545938164,
+      "max": 1.3734151595333173
+    },
+    "frozen_generation": {
+      "n": 30,
+      "median": 1.2382993445727009,
+      "min": 1.2157610090745206,
+      "max": 1.2671854467433974
+    },
+    "mixed": {
+      "n": 17,
+      "median": 1.2481259254473105,
+      "min": 0.5910296138099442,
+      "max": 1.2903071694390849
+    }
+  }
+}

@@ -1,0 +1,232 @@
+--- a/vllm/models/qwen4_exp/common/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/common/qsa_indexer.py
+@@ -60,14 +60,21 @@
+ from vllm.v1.qwen4_bi import require_config as require_qwen4_bi_config
+ 
+ 
++def long_indexer_enabled(config):
++    extra=getattr(config, "additional_config", None)
++    return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_long_context") is True
++
++
+ def require_indexer_config(config):
+     if not require_qwen4_bi_config(config, envs.VLLM_BATCH_INVARIANT):
++        if long_indexer_enabled(config):
++            raise ValueError("Long-context Qwen4 BI requires the main experimental opt-in")
+         return False
+     model=config.model_config
+     sched=config.scheduler_config
+     text=model.hf_text_config
+     if (
+-        not 1 <= model.max_model_len <= 1024
++        not 1 <= model.max_model_len <= (16384 if long_indexer_enabled(config) else 1024)
+         or not 1 <= sched.max_num_batched_tokens <= 1024
+         or not 1 <= sched.max_num_seqs <= 4
+         or not model.uses_mrope
+@@ -78,7 +85,7 @@
+         or config.kernel_config.sparse_indexer_topk_backend != "auto"
+         or getattr(config.attention_config,"hisparse_config",None) is not None
+     ):
+-        raise ValueError("Experimental Qwen4 BI indexer requires tested short-context configuration")
++        raise ValueError("Experimental Qwen4 BI indexer requires the tested bounded configuration")
+     return True
+ 
+ 
+@@ -882,6 +889,7 @@
+         if device.type != "cuda" or torch.cuda.get_device_capability(device) != (12, 0):
+             raise ValueError("Experimental Qwen4 BI indexer requires SM120")
+         super().__init__(kv_cache_spec, layer_names, vllm_config, device)
++        self._long_context=long_indexer_enabled(vllm_config)
+         if self.is_circular_buffer:
+             valid = self.storage_block_size == 4 and kv_cache_spec.dtype == torch.bfloat16 and kv_cache_spec.head_size == 140
+         else:
+@@ -892,8 +900,9 @@
+ 
+     def build(self, common_prefix_len, common_attn_metadata, fast_build=False):
+         md=super().build(common_prefix_len,common_attn_metadata,fast_build)
+-        if (md.max_seq_len > 1024 or md.num_actual_tokens > 1024
+-                or md.decode_query_len > 1):
++        if (md.max_seq_len > (16384 if self._long_context else 1024)
++                or md.num_actual_tokens > 1024 or md.decode_query_len > 1
++                or (self._long_context and not 1 <= md.block_table.shape[1] <= (1 if self.is_circular_buffer else 18))):
+             raise RuntimeError("Unsupported Qwen4 BI indexer metadata")
+         return md
+ 
+--- a/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
+@@ -22,6 +22,7 @@
+     QSARawKeyCache,
+     canonical_qsa_rope_positions,
+     require_indexer_config,
++    long_indexer_enabled,
+ )
+ from .ops.qsa_prepare import qsa_prepare
+ 
+@@ -109,6 +110,7 @@
+     ) -> None:
+         super().__init__()
+         self._qwen4_sm120_bi = require_indexer_config(vllm_config)
++        self._qwen4_sm120_bi_long = self._qwen4_sm120_bi and long_indexer_enabled(vllm_config)
+         if vllm_config.cache_config is None:
+             raise ValueError("QSA requires a paged KV cache")
+         if vllm_config.model_config.dtype != torch.bfloat16:
+@@ -283,7 +285,11 @@
+         if self._qwen4_sm120_bi and (
+             not attn.use_fused_qsa_prepare or self.skip_topk
+             or self.topk_backend != "auto"
+-            or raw_metadata.max_seq_len > 1024 or compressed_metadata.max_seq_len > 1024
++            or raw_metadata.max_seq_len > (16384 if self._qwen4_sm120_bi_long else 1024)
++            or compressed_metadata.max_seq_len > (16384 if self._qwen4_sm120_bi_long else 1024)
++            or (self._qwen4_sm120_bi_long and (
++                raw_metadata.block_table.shape[1] != 1
++                or not 1 <= compressed_metadata.block_table.shape[1] <= 18))
+             or raw_metadata.num_actual_tokens > 1024
+             or raw_metadata.storage_block_size != 4
+             or compressed_metadata.storage_block_size != 272
+@@ -443,6 +449,7 @@
+                 decode_query_len,
+                 block_indices[decode_slice],
+                 self.topk_backend,
++                bi_canonical=self._qwen4_sm120_bi_long,
+             )
+ 
+         # Prefill requests follow the leading decode rows in the reordered batch.
+@@ -461,6 +468,7 @@
+                 block_indices[prefill_slice],
+                 compressed_metadata.max_seq_len,
+                 self.topk_backend,
++                bi_canonical=self._qwen4_sm120_bi_long,
+             )
+         return out, main_outputs
+ 
+--- a/vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py
+@@ -578,7 +578,18 @@
+     topk_workspace: torch.Tensor,
+     topk_backend: str,
+     prefill: bool,
++    *,
++    bi_canonical: bool = False,
+ ) -> None:
++    if bi_canonical:
++        if (not envs.VLLM_BATCH_INVARIANT or current_platform.get_device_capability() != (12, 0)
++                or token_topk != 2048 or compress_ratio != 4 or topk_backend != "auto"
++                or logits.shape[0] > 1024):
++            raise ValueError("Unsupported experimental Qwen4 canonical selection")
++        from vllm.v1.qwen4_bi_qsa_topk import canonical_qsa_topk
++
++        canonical_qsa_topk(logits, visible_blocks, block_indices, 512)
++        return
+     # gvr_2 where it can run, else the cooperative/persistent chain.
+     block_topk = token_topk // compress_ratio
+     if use_gvr2_topk(topk_backend, block_topk, logits.shape[1]):
+@@ -620,6 +631,8 @@
+     decode_query_len: int,
+     block_indices: torch.Tensor,
+     topk_backend: str = "auto",
++    *,
++    bi_canonical: bool = False,
+ ) -> None:
+     """Score and select compressed blocks for a request-major decode batch.
+ 
+@@ -640,8 +653,17 @@
+         topk_backend: One of QSA_TOPK_BACKENDS.
+ 
+     """
++    if bi_canonical and (
++        q.dtype != torch.float8_e4m3fn or k_cache.dtype != q.dtype
++        or q.shape[1:] != (4,128) or k_cache.shape[1:] != (272,1,128)
++        or q.shape[0] > 1024 or not 1 <= page_table.shape[1] <= 18
++        or token_topk != 2048 or compress_ratio != 4 or topk_backend != "auto"
++    ):
++        raise ValueError("Unsupported experimental Qwen4 canonical selection tensors")
+     assert token_topk % compress_ratio == 0
+     assert block_indices.shape == (q.shape[0], token_topk // compress_ratio)
++    if bi_canonical and decode_query_len != 1:
++        raise ValueError("Canonical Qwen4 BI supports non-spec decode only")
+     assert decode_query_len > 0 and q.shape[0] % decode_query_len == 0
+     assert q.dtype == k_cache.dtype, "Q and the compressed K cache must match"
+     num_requests = q.shape[0] // decode_query_len
+@@ -687,6 +709,7 @@
+         torch.empty((_TOPK_WORKSPACE_BYTES,), dtype=torch.uint8, device=q.device),
+         topk_backend,
+         prefill=False,
++        bi_canonical=bi_canonical,
+     )
+ 
+ 
+@@ -702,6 +725,8 @@
+     block_indices: torch.Tensor,
+     max_seq_len: int,
+     topk_backend: str = "auto",
++    *,
++    bi_canonical: bool = False,
+ ) -> None:
+     """Score and select compressed prefill blocks in bounded chunks.
+ 
+@@ -721,6 +746,13 @@
+         topk_backend: One of QSA_TOPK_BACKENDS.
+ 
+     """
++    if bi_canonical and (
++        q.dtype != torch.float8_e4m3fn or k_cache.dtype != q.dtype
++        or q.shape[1:] != (4,128) or k_cache.shape[1:] != (272,1,128)
++        or q.shape[0] > 1024 or not 1 <= page_table.shape[1] <= 18
++        or token_topk != 2048 or compress_ratio != 4 or topk_backend != "auto"
++    ):
++        raise ValueError("Unsupported experimental Qwen4 canonical selection tensors")
+     assert token_topk % compress_ratio == 0
+     assert block_indices.shape == (q.shape[0], token_topk // compress_ratio)
+     assert q.dtype == k_cache.dtype, "Q and the compressed K cache must match"
+@@ -765,6 +797,7 @@
+             topk_workspace,
+             topk_backend,
+             prefill=True,
++            bi_canonical=bi_canonical,
+         )
+ 
+ 
+--- /dev/null
++++ b/vllm/v1/qwen4_bi_qsa_topk.py
+@@ -0,0 +1,41 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Reference deterministic Qwen4 indexer selection for bounded FP8 score rows.
++
++Select the largest scores, breaking ties by the lowest logical compressed
++block ID. Return selected IDs in ascending logical order, with -1 padding.
++This intentionally uses stable sorting, not the production performance path.
++"""
++import torch
++
++
++def canonical_qsa_topk(logits, visible_blocks, block_indices, block_topk=512):
++    if (
++        logits.ndim != 2 or logits.dtype != torch.float32
++        or visible_blocks.shape != (logits.shape[0],)
++        or visible_blocks.dtype != torch.int32
++        or block_indices.shape != (logits.shape[0], block_topk)
++        or block_indices.dtype != torch.int32
++        or logits.device != visible_blocks.device
++        or logits.device != block_indices.device
++        or block_topk != 512
++        or not 0 < logits.shape[1] <= 18 * 272
++    ):
++        raise ValueError("Unsupported experimental Qwen4 canonical top-k geometry")
++    rows, width = logits.shape
++    ids = torch.arange(width, device=logits.device, dtype=torch.int64)
++    valid = ids[None, :] < visible_blocks[:, None]
++    if width <= block_topk:
++        selected = ids[None, :].expand(rows, -1)
++    else:
++        # Invalid columns are never scored by the paged kernels. Mask them
++        # explicitly before sorting; the valid score domain is finite FP32.
++        masked = torch.where(valid, logits, -torch.inf)
++        selected = torch.argsort(masked, dim=-1, descending=True,
++                                 stable=True)[:, :block_topk]
++    # An under-budget row keeps all visible groups even when a companion
++    # requires a larger physical score width. Sentinel IDs sort to the end.
++    selected = torch.where(selected < visible_blocks[:, None], selected, width)
++    selected = torch.sort(selected, dim=-1).values
++    selected = torch.where(selected < width, selected, -1)
++    block_indices.fill_(-1)
++    block_indices[:, :selected.shape[1]].copy_(selected)

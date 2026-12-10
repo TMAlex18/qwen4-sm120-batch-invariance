@@ -1,0 +1,13 @@
+Qwen4 SM120 Batch Invariance
+Independent research project. Not affiliated with or endorsed by Qwen, NVIDIA, vLLM, or Inferact.
+
+This project incorporates selected source files from vLLM, revision 020d3b0e4,
+Copyright contributors to the vLLM project, under Apache License 2.0.
+Upstream: https://github.com/vllm-project/vllm/tree/020d3b0e4
+The original LICENSE and SPDX notices are retained in vendor-reference/.
+Local modifications are represented by patches, overlay builders and prototypes;
+the pinned vendor snapshot is preserved unchanged.
+
+Qwen/Qwen4-35B-A3B is an external dependency at revision
+849378c8db0d4537b7c6731738147378729d8920. Its weights and runtime binaries
+are not distributed in this repository. Obtain them under their own terms.

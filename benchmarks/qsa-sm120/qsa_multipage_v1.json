@@ -1,0 +1,752 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "source_sha256": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+  "candidate_sha256": "14dabc0b04a4a99c3b0fb57b0ecfa275e28246869fd7b626b7bb533f06229d6b",
+  "dtype": "bfloat16",
+  "page": 1088,
+  "lengths": [
+    63,
+    1089,
+    2051,
+    4097
+  ],
+  "rows": [
+    32,
+    45,
+    35,
+    40
+  ],
+  "topk_blocks": 512,
+  "compression_ratio": 4,
+  "reference_rel_l2_limit": 0.015,
+  "modes": {
+    "prefill_config": {
+      "single_on_configs": [
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ]
+      ],
+      "baseline_preserved": {
+        "exact": 30,
+        "n": 30
+      },
+      "off": {
+        "exact": 5,
+        "n": 23
+      },
+      "on": {
+        "exact": 23,
+        "n": 23
+      },
+      "reference": [
+        {
+          "sequence": 0,
+          "position": 31,
+          "off": {
+            "rel_l2": 0.0028577845077961683,
+            "max_abs": 0.0007951259613037109
+          },
+          "on": {
+            "rel_l2": 0.0028577845077961683,
+            "max_abs": 0.0007951259613037109
+          }
+        },
+        {
+          "sequence": 0,
+          "position": 47,
+          "off": {
+            "rel_l2": 0.0028632418252527714,
+            "max_abs": 0.0005430132150650024
+          },
+          "on": {
+            "rel_l2": 0.0028632418252527714,
+            "max_abs": 0.0005430132150650024
+          }
+        },
+        {
+          "sequence": 0,
+          "position": 62,
+          "off": {
+            "rel_l2": 0.0029139183461666107,
+            "max_abs": 0.0006139948964118958
+          },
+          "on": {
+            "rel_l2": 0.0029139183461666107,
+            "max_abs": 0.0006139948964118958
+          }
+        },
+        {
+          "sequence": 1,
+          "position": 1044,
+          "off": {
+            "rel_l2": 0.0027949062641710043,
+            "max_abs": 0.00013491511344909668
+          },
+          "on": {
+            "rel_l2": 0.0028320092242211103,
+            "max_abs": 0.00017955899238586426
+          }
+        },
+        {
+          "sequence": 1,
+          "position": 1066,
+          "off": {
+            "rel_l2": 0.0028778882697224617,
+            "max_abs": 0.0001361798495054245
+          },
+          "on": {
+            "rel_l2": 0.002969956025481224,
+            "max_abs": 0.0001361798495054245
+          }
+        },
+        {
+          "sequence": 1,
+          "position": 1088,
+          "off": {
+            "rel_l2": 0.0028579297941178083,
+            "max_abs": 0.00017762184143066406
+          },
+          "on": {
+            "rel_l2": 0.002825594274327159,
+            "max_abs": 0.00017762184143066406
+          }
+        },
+        {
+          "sequence": 2,
+          "position": 2016,
+          "off": {
+            "rel_l2": 0.002900538267567754,
+            "max_abs": 0.0001221913844347
+          },
+          "on": {
+            "rel_l2": 0.002882308792322874,
+            "max_abs": 0.00012194924056529999
+          }
+        },
+        {
+          "sequence": 2,
+          "position": 2033,
+          "off": {
+            "rel_l2": 0.002907972550019622,
+            "max_abs": 0.00010313652455806732
+          },
+          "on": {
+            "rel_l2": 0.002844105241820216,
+            "max_abs": 9.065866470336914e-05
+          }
+        },
+        {
+          "sequence": 2,
+          "position": 2050,
+          "off": {
+            "rel_l2": 0.0028729948680847883,
+            "max_abs": 0.000127522274851799
+          },
+          "on": {
+            "rel_l2": 0.0028735699597746134,
+            "max_abs": 0.00011661835014820099
+          }
+        },
+        {
+          "sequence": 3,
+          "position": 4057,
+          "off": {
+            "rel_l2": 0.0028153189923614264,
+            "max_abs": 9.669363498687744e-05
+          },
+          "on": {
+            "rel_l2": 0.0028344029560685158,
+            "max_abs": 9.701214730739594e-05
+          }
+        },
+        {
+          "sequence": 3,
+          "position": 4077,
+          "off": {
+            "rel_l2": 0.002816431922838092,
+            "max_abs": 0.000121263787150383
+          },
+          "on": {
+            "rel_l2": 0.0028359496500343084,
+            "max_abs": 0.0001261439174413681
+          }
+        },
+        {
+          "sequence": 3,
+          "position": 4096,
+          "off": {
+            "rel_l2": 0.00279775308445096,
+            "max_abs": 9.420141577720642e-05
+          },
+          "on": {
+            "rel_l2": 0.002781459130346775,
+            "max_abs": 9.956955909729004e-05
+          }
+        }
+      ],
+      "reference_max_rel_l2": {
+        "off": 0.0029139183461666107,
+        "on": 0.002969956025481224
+      },
+      "checks": [
+        {
+          "condition": "mixed",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "reverse",
+          "order": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "off_config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "relocation",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "other_kv_changed",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true
+          ],
+          "on_exact_bits": [
+            true
+          ]
+        },
+        {
+          "condition": "duplicate_long",
+          "order": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "off_config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "pair",
+          "order": [
+            1,
+            2
+          ],
+          "off_config": [
+            32,
+            1,
+            65,
+            8
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            false,
+            false
+          ],
+          "on_exact_bits": [
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "mixed_repeat",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    "decode_config": {
+      "single_on_configs": [
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ]
+      ],
+      "baseline_preserved": {
+        "exact": 30,
+        "n": 30
+      },
+      "off": {
+        "exact": 23,
+        "n": 23
+      },
+      "on": {
+        "exact": 23,
+        "n": 23
+      },
+      "reference": [
+        {
+          "sequence": 0,
+          "position": 62,
+          "off": {
+            "rel_l2": 0.0029139183461666107,
+            "max_abs": 0.0006139948964118958
+          },
+          "on": {
+            "rel_l2": 0.0029139183461666107,
+            "max_abs": 0.0006139948964118958
+          }
+        },
+        {
+          "sequence": 1,
+          "position": 1088,
+          "off": {
+            "rel_l2": 0.002825594274327159,
+            "max_abs": 0.00017762184143066406
+          },
+          "on": {
+            "rel_l2": 0.002825594274327159,
+            "max_abs": 0.00017762184143066406
+          }
+        },
+        {
+          "sequence": 2,
+          "position": 2050,
+          "off": {
+            "rel_l2": 0.0028735699597746134,
+            "max_abs": 0.00011661835014820099
+          },
+          "on": {
+            "rel_l2": 0.0028735699597746134,
+            "max_abs": 0.00011661835014820099
+          }
+        },
+        {
+          "sequence": 3,
+          "position": 4096,
+          "off": {
+            "rel_l2": 0.002781459130346775,
+            "max_abs": 9.956955909729004e-05
+          },
+          "on": {
+            "rel_l2": 0.002781459130346775,
+            "max_abs": 9.956955909729004e-05
+          }
+        }
+      ],
+      "reference_max_rel_l2": {
+        "off": 0.0029139183461666107,
+        "on": 0.0029139183461666107
+      },
+      "checks": [
+        {
+          "condition": "mixed",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "reverse",
+          "order": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "relocation",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "other_kv_changed",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true
+          ],
+          "on_exact_bits": [
+            true
+          ]
+        },
+        {
+          "condition": "duplicate_long",
+          "order": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "pair",
+          "order": [
+            1,
+            2
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true
+          ]
+        },
+        {
+          "condition": "mixed_repeat",
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "off_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "on_config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "off_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "on_exact_bits": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  },
+  "installed_source_unchanged": true,
+  "pass": true
+}

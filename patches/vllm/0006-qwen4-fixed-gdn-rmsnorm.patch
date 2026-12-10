@@ -1,0 +1,78 @@
+--- a/vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py
++++ b/vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py
+@@ -1055,6 +1055,16 @@
+         # norm that reads z strided from the packed qkvz projection and
+         # returns the out_proj input: `out`, or a pre-quantized activation.
+         self._fused_gdn_gated_rms_norm = fused_gdn_gated_rms_norm
++        if self._qwen4_sm120_bi and (
++            fused_gdn_gated_rms_norm is not None
++            or self.speculative_config is not None
++            or self.gqa_interleaved_layout
++            or self.norm.group_size is not None
++            or not self.norm.norm_before_gate
++            or self.norm.activation != "sigmoid"
++            or self.norm.eps != 1e-6
++        ):
++            raise ValueError("Unsupported experimental Qwen4 BI gated norm route")
+         self.gdn_decode_kernel = envs.VLLM_GDN_DECODE_KERNEL.strip().lower()
+         if self.gdn_decode_kernel == "cuda" and current_platform.is_cuda_alike():
+             reason = self._fused_gdn_decode_unsupported_reason(vllm_config)
+@@ -1524,7 +1534,17 @@
+         The RMSNormGated + quant sequence is eligible for fusion
+         by the compilation pass when fuse_norm_quant is enabled.
+         """
+-        core_attn_out = self.norm(core_attn_out, z)
++        if self._qwen4_sm120_bi:
++            from vllm.v1.qwen4_bi_gdn_norm import fixed_gdn_rmsnorm
++
++            core_attn_out = fixed_gdn_rmsnorm(
++                core_attn_out, z, self.norm.weight, self.norm.eps,
++                group_size=self.norm.group_size,
++                norm_before_gate=self.norm.norm_before_gate,
++                activation=self.norm.activation,
++            )
++        else:
++            core_attn_out = self.norm(core_attn_out, z)
+         output, _ = self.out_proj(core_attn_out.flatten(-2))
+         return output
+ 
+--- /dev/null
++++ b/vllm/v1/qwen4_bi_gdn_norm.py
+@@ -0,0 +1,37 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Explicit fixed-row FLA gated RMSNorm for the Qwen4 SM120 BI experiment."""
++import torch
++
++from vllm.third_party.flash_linear_attention.ops.layernorm_guard import (
++    layer_norm_fwd_kernel,
++)
++
++
++def fixed_gdn_rmsnorm(x, z, weight, eps, *, group_size, norm_before_gate, activation):
++    """Preserve the installed singleton FLA arithmetic with a fixed one-row tile."""
++    if (
++        x.ndim != 3 or x.shape[1:] != (32, 128) or z.shape != x.shape
++        or x.dtype != torch.bfloat16 or z.dtype != x.dtype
++        or weight.shape != (128,) or weight.dtype != x.dtype
++        or not x.is_cuda or z.device != x.device or weight.device != x.device
++        or group_size is not None or not norm_before_gate
++        or activation != "sigmoid" or eps != 1e-6
++    ):
++        raise ValueError("Unsupported experimental Qwen4 BI gated RMSNorm inputs")
++    shape = x.shape
++    if x.numel() == 0:
++        return torch.empty_like(x)
++    x = x.reshape(-1, 128).contiguous()
++    z = z.reshape(-1, 128).contiguous()
++    weight = weight.contiguous()
++    out = torch.empty_like(x)
++    rstd = torch.empty((x.shape[0],), dtype=torch.float32, device=x.device)
++    layer_norm_fwd_kernel[(x.shape[0], 1)](
++        x, out, weight, None, z, None, rstd,
++        x.stride(0), out.stride(0), z.stride(0), 128,
++        x.shape[0], 128, eps,
++        BLOCK_N=128, ROWS_PER_BLOCK=1, HAS_BIAS=False, HAS_Z=True,
++        NORM_BEFORE_GATE=True, IS_RMS_NORM=True, ACTIVATION="sigmoid",
++        num_warps=1,
++    )
++    return out.reshape(shape)

@@ -1,0 +1,611 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "capability": [
+    12,
+    0
+  ],
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "source_sha256": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+  "candidate_sha256": "14dabc0b04a4a99c3b0fb57b0ecfa275e28246869fd7b626b7bb533f06229d6b",
+  "fixture_sha256": "43cb0a123c4524e3a150e1a7c2949b2ee40f38c2078ab40b00c374b7b4213694",
+  "probe_sha256": "b0d690d971a10861339e6b79e8e8870d7150fd72e5b394efb3ea93ac07cfe330",
+  "scope": "synthetic BF16 selected K/V kernel only, not full-model CUDA Graph",
+  "config": [
+    64,
+    2,
+    2
+  ],
+  "rows": [
+    {
+      "mode": "prefill",
+      "capture_group": "single",
+      "condition": "single",
+      "order": [
+        0
+      ],
+      "query_rows": 32,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "single",
+      "condition": "relocation",
+      "order": [
+        0
+      ],
+      "query_rows": 32,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "single",
+      "condition": "target_changed",
+      "order": [
+        0
+      ],
+      "query_rows": 32,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [],
+      "changed_target_observed": true,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "single",
+      "condition": "restored",
+      "order": [
+        0
+      ],
+      "query_rows": 32,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "pair",
+      "condition": "pair",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 77,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "pair",
+      "condition": "reverse",
+      "order": [
+        1,
+        0
+      ],
+      "query_rows": 77,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "pair",
+      "condition": "relocation",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 77,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "pair",
+      "condition": "companions_changed",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 77,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "pair",
+      "condition": "restored",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 77,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "mixed",
+      "condition": "mixed",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 152,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "mixed",
+      "condition": "reverse",
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "query_rows": 152,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "mixed",
+      "condition": "relocation",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 152,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "mixed",
+      "condition": "companions_changed",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 152,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "mixed",
+      "condition": "target_changed",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 152,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": true,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "prefill",
+      "capture_group": "mixed",
+      "condition": "restored",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 152,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "single",
+      "condition": "single",
+      "order": [
+        0
+      ],
+      "query_rows": 1,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "single",
+      "condition": "relocation",
+      "order": [
+        0
+      ],
+      "query_rows": 1,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "single",
+      "condition": "target_changed",
+      "order": [
+        0
+      ],
+      "query_rows": 1,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [],
+      "changed_target_observed": true,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "single",
+      "condition": "restored",
+      "order": [
+        0
+      ],
+      "query_rows": 1,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "pair",
+      "condition": "pair",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 2,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "pair",
+      "condition": "reverse",
+      "order": [
+        1,
+        0
+      ],
+      "query_rows": 2,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "pair",
+      "condition": "relocation",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 2,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "pair",
+      "condition": "companions_changed",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 2,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "pair",
+      "condition": "restored",
+      "order": [
+        0,
+        1
+      ],
+      "query_rows": 2,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "mixed",
+      "condition": "mixed",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 4,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "mixed",
+      "condition": "reverse",
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "query_rows": 4,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "mixed",
+      "condition": "relocation",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 4,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "mixed",
+      "condition": "companions_changed",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 4,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "mixed",
+      "condition": "target_changed",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 4,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": true,
+      "static_pointers_unchanged": true
+    },
+    {
+      "mode": "decode",
+      "capture_group": "mixed",
+      "condition": "restored",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "query_rows": 4,
+      "graph_eager_exact": true,
+      "replay_exact": true,
+      "finite": true,
+      "single_reference_checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "changed_target_observed": null,
+      "static_pointers_unchanged": true
+    }
+  ],
+  "pass": true,
+  "installed_source_unchanged": true
+}

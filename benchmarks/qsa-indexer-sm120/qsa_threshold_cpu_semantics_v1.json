@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "scope": "CPU semantic checks only; no CUDA, actual scorer or timing evidence",
+  "seed": 202612103,
+  "widths": [
+    1,
+    271,
+    272,
+    511,
+    512,
+    513,
+    544,
+    816,
+    1088,
+    1360,
+    2048,
+    2176,
+    4096,
+    4352,
+    4896
+  ],
+  "patterns": {
+    "unique": 74,
+    "quantized": 74,
+    "equal": 74,
+    "signed_zero": 74,
+    "extremes": 74,
+    "near_tie": 74,
+    "random": 74
+  },
+  "rows": 518,
+  "competitive_rows": 133,
+  "invalid_tail_poison_rows": 413,
+  "competitive_tie_rows": 95,
+  "padded_width_checks": 476,
+  "exhaustive_small_checks": 6015,
+  "malformed_rejections": 671,
+  "exact": true
+}

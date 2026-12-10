@@ -1,0 +1,137 @@
+--- a/vllm/v1/qwen4_bi.py
++++ b/vllm/v1/qwen4_bi.py
+@@ -21,10 +21,15 @@
+     return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_threshold") is True
+ 
+ 
++def moe_gate_enabled(config):
++    extra = getattr(config, "additional_config", None)
++    return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_moe_gate") is True
++
++
+ def require_config(config, global_bi):
+     """Fail closed for modes outside the first integration experiment."""
+     if not enabled(config):
+-        if hc_down_enabled(config) or threshold_enabled(config):
++        if hc_down_enabled(config) or threshold_enabled(config) or moe_gate_enabled(config):
+             raise ValueError("HC down/threshold requires the main Qwen4 BI opt-in")
+         return False
+     model, cache, sched, parallel = (
+@@ -64,6 +69,18 @@
+     for ok, reason in checks:
+         if not ok:
+             raise ValueError("Experimental Qwen4 SM120 BI: " + reason)
++    if moe_gate_enabled(config) and not (
++        threshold_enabled(config)
++        and not getattr(parallel, "enable_expert_parallel", False)
++        and not getattr(parallel, "enable_eplb", False)
++        and not getattr(parallel, "use_ubatching", False)
++        and getattr(text, "num_experts", None) == 256
++        and getattr(text, "num_experts_per_tok", None) == 8
++        and getattr(text, "moe_intermediate_size", None) == 512
++        and getattr(text, "shared_expert_intermediate_size", None) == 512
++        and getattr(text, "hidden_act", None) == "silu"
++    ):
++        raise ValueError("Unsupported experimental Qwen4 MoE gate configuration")
+     if threshold_enabled(config) and not hc_down_enabled(config):
+         raise ValueError("Experimental threshold requires bounded HC down 258")
+     if hc_down_enabled(config):
+--- a/vllm/models/qwen4_exp/nvidia/model.py
++++ b/vllm/models/qwen4_exp/nvidia/model.py
+@@ -206,6 +206,43 @@
+             self.experts.moe_config.skip_final_all_reduce = False
+         config = vllm_config.model_config.hf_text_config
+         self.n_shared_experts = int(config.shared_expert_intermediate_size > 0)
++        from vllm.v1.qwen4_bi import moe_gate_enabled, require_config
++
++        if moe_gate_enabled(vllm_config):
++            from vllm.model_executor.layers.fused_moe.router.gate_linear import GateLinear
++            from vllm.model_executor.layers.linear import (
++                ReplicatedLinear,
++                UnquantizedLinearMethod,
++            )
++            from vllm.platforms import current_platform
++
++            if not (
++                require_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
++                and current_platform.get_device_capability() == (12, 0)
++                and self.defer_shared_add
++                and self.tp_size == self.ep_size == 1
++                and not self.is_sequence_parallel and not self.enable_eplb
++                and not self.is_fused_shared_expert_enabled
++                and self.shared_expert is not None
++                and self.shared_expert.expert_gate is self.shared_expert_gate
++                and type(self.gate) is GateLinear
++                and type(self.shared_expert_gate) is ReplicatedLinear
++                and self.gate is not self.shared_expert_gate
++                and self.gate.out_dtype in (None, torch.bfloat16)
++            ):
++                raise ValueError("Unsupported experimental Qwen4 MoE gate model")
++            for gate, n in ((self.gate, 256), (self.shared_expert_gate, 1)):
++                if not (
++                    type(gate.quant_method) is UnquantizedLinearMethod
++                    and gate.quant_config is None
++                    and gate.bias is None and gate.tp_size == 1
++                    and gate.weight.shape == (n, 2048)
++                    and gate.weight.dtype == torch.bfloat16
++                    and gate.weight.is_contiguous()
++                    and not hasattr(gate, "_qwen4_sm120_bi_moe_gate_n")
++                ):
++                    raise ValueError("Unsupported experimental Qwen4 MoE gate layer")
++                gate._qwen4_sm120_bi_moe_gate_n = n
+ 
+     def _run_shared_expert_outside_moe(self, vllm_config: VllmConfig) -> bool:
+         # TP1 only: at larger TP the MoE runner all-reduces the routed and
+--- a/vllm/model_executor/layers/linear.py
++++ b/vllm/model_executor/layers/linear.py
+@@ -166,6 +166,40 @@
+         raise NotImplementedError
+ 
+ 
++def _qwen4_bi_moe_gate_projection(x, layer, n, bias):
++    """Fixed-K narrow gate for explicitly marked Qwen4 MoE instances only."""
++    from vllm.model_executor.determinism import batch_invariant as bi
++
++    w = layer.weight
++    if (
++        not envs.VLLM_BATCH_INVARIANT
++        or n not in (1, 256)
++        or type(layer.quant_method) is not UnquantizedLinearMethod
++        or layer.quant_config is not None or bias is not None
++        or layer.bias is not None or layer.tp_size != 1
++        or getattr(layer, "_qwen4_sm120_bi_moe_gate_n", None) != n
++        or x.ndim != 2 or x.shape[1] != 2048 or not 1 <= x.shape[0] <= 258
++        or w.shape != (n, 2048) or x.dtype != torch.bfloat16
++        or w.dtype != x.dtype or not x.is_cuda or w.device != x.device
++        or not x.is_contiguous() or not w.is_contiguous()
++    ):
++        raise ValueError("Unsupported experimental Qwen4 MoE gate tensors")
++    m, k = x.shape
++    b = w.t()
++    y = torch.empty((m, n), device=x.device, dtype=x.dtype)
++    sms = bi.num_compute_units(x.device.index)
++    grid = (min(sms, bi.triton.cdiv(m, 16) * bi.triton.cdiv(n, 32)),)
++    bi.matmul_kernel_persistent[grid](
++        x, b, y, None, m, n, k,
++        x.stride(0), x.stride(1), b.stride(0), b.stride(1),
++        y.stride(0), y.stride(1), 1,
++        NUM_SMS=sms, A_LARGE=False, B_LARGE=False, C_LARGE=False,
++        HAS_BIAS=False, BLOCK_SIZE_M=16, BLOCK_SIZE_N=32,
++        BLOCK_SIZE_K=64, GROUP_SIZE_M=8, num_warps=4, num_stages=3,
++    )
++    return y
++
++
+ class UnquantizedLinearMethod(LinearMethodBase):
+     """Linear method without quantization."""
+ 
+@@ -229,6 +263,9 @@
+         x: torch.Tensor,
+         bias: torch.Tensor | None = None,
+     ) -> torch.Tensor:
++        gate_n = getattr(layer, "_qwen4_sm120_bi_moe_gate_n", None)
++        if gate_n is not None:
++            return _qwen4_bi_moe_gate_projection(x, layer, gate_n, bias)
+         if envs.VLLM_BATCH_INVARIANT and (
+             current_platform.is_cuda_alike() or current_platform.is_xpu()
+         ):

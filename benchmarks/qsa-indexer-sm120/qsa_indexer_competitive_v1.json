@@ -1,0 +1,5208 @@
+{
+  "scope": "synthetic FP8 paged indexer logits/competitive top-k; non-spec Eager; no fused prepare",
+  "probe_sha256": "f23b96a05f92fb6e8be60181f69a04b4f0f5cf4053267b22a8c74dd88a2098e8",
+  "source_sha256": "797514a28795df414cf9d7266c6156d6e36485a149445abf1462ac0f115a69d6",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "capability": [
+    12,
+    0
+  ],
+  "seed": 20261211,
+  "geometry": {
+    "page": 272,
+    "compression": 4,
+    "heads": 4,
+    "dim": 128,
+    "topk": 512
+  },
+  "query_rows": [
+    5,
+    17,
+    33,
+    65
+  ],
+  "original_workspace_mb": 512,
+  "fixtures": [
+    {
+      "name": "page_boundary",
+      "lengths": [
+        1087,
+        1088,
+        1089,
+        2052
+      ],
+      "ties": false,
+      "rows": [
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 33,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 64,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 33,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 64,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 64,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 33,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 33,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 64,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            576
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            576
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            576
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 33,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            576
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 64,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 33,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 64,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            272
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        }
+      ],
+      "reference": [
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 270,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 2,
+          "visible_groups": 271,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 4,
+          "visible_groups": 271,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 268,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 8,
+          "visible_groups": 270,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 272,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 264,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 268,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 272,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 497,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 505,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 64,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "decode",
+          "query_index": 4,
+          "visible_groups": 271,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "decode",
+          "query_index": 16,
+          "visible_groups": 272,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "decode",
+          "query_index": 32,
+          "visible_groups": 272,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "decode",
+          "query_index": 64,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        }
+      ],
+      "cross_mode": [
+        {
+          "condition": "singleton",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "batch",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        }
+      ],
+      "observation_controls": [
+        false,
+        false
+      ],
+      "selection_gate": false,
+      "score_gate": true,
+      "reference_gate": true,
+      "observation_gate": false,
+      "strict_gate": false
+    },
+    {
+      "name": "budget_boundary",
+      "lengths": [
+        2047,
+        2048,
+        2052,
+        4097
+      ],
+      "ties": false,
+      "rows": [
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 32,
+          "set_exact_rows": 32,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 32,
+          "set_exact_rows": 32,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 32,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 32,
+          "set_exact_rows": 32,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 32,
+          "set_exact_rows": 32,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 17,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 32,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            512
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            512
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            512
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            512
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 5,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1632
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1632
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1632
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1632
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            1088
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        }
+      ],
+      "reference": [
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 510,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 2,
+          "visible_groups": 511,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 4,
+          "visible_groups": 511,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 508,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 8,
+          "visible_groups": 510,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 512,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 505,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 509,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 1008,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 1016,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 64,
+          "visible_groups": 1024,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "decode",
+          "query_index": 4,
+          "visible_groups": 511,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "decode",
+          "query_index": 16,
+          "visible_groups": 512,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "decode",
+          "query_index": 32,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "decode",
+          "query_index": 64,
+          "visible_groups": 1024,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        }
+      ],
+      "cross_mode": [
+        {
+          "condition": "singleton",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "batch",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "singleton",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        }
+      ],
+      "observation_controls": [
+        false,
+        false
+      ],
+      "selection_gate": false,
+      "score_gate": true,
+      "reference_gate": true,
+      "observation_gate": false,
+      "strict_gate": false
+    },
+    {
+      "name": "competitive",
+      "lengths": [
+        2052,
+        4097,
+        8193,
+        16384
+      ],
+      "ties": false,
+      "rows": [
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 65,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "prefill",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        }
+      ],
+      "reference": [
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 512,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 2,
+          "visible_groups": 512,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 4,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 1020,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 8,
+          "visible_groups": 1022,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 1024,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 2040,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 2044,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 2048,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 4080,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 4088,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 64,
+          "visible_groups": 4096,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "decode",
+          "query_index": 4,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "decode",
+          "query_index": 16,
+          "visible_groups": 1024,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "decode",
+          "query_index": 32,
+          "visible_groups": 2048,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "decode",
+          "query_index": 64,
+          "visible_groups": 4096,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        }
+      ],
+      "cross_mode": [
+        {
+          "condition": "singleton",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 1,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "batch",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "singleton",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        }
+      ],
+      "observation_controls": [
+        false,
+        false
+      ],
+      "selection_gate": false,
+      "score_gate": true,
+      "reference_gate": true,
+      "observation_gate": false,
+      "strict_gate": false
+    },
+    {
+      "name": "ties",
+      "lengths": [
+        2052,
+        4097,
+        8193,
+        16384
+      ],
+      "ties": true,
+      "rows": [
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 12
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 14,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 21
+        },
+        {
+          "mode": "prefill",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 25,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 45
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 9,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 12
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 13,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 21
+        },
+        {
+          "mode": "prefill",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 28,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 45
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 27,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 45
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 14,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 21
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 8,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 12
+        },
+        {
+          "mode": "prefill",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 8,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 12
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 16,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 21
+        },
+        {
+          "mode": "prefill",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 27,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 45
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 6,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 12
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 16,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 21
+        },
+        {
+          "mode": "prefill",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 33,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 45
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 17,
+          "score_exact_rows": 17,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 9,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 12
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 33,
+          "score_exact_rows": 33,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 17,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 21
+        },
+        {
+          "mode": "prefill",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 2,
+          "logits_widths": [
+            4096,
+            4096
+          ],
+          "rows": 65,
+          "score_exact_rows": 65,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 30,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 45
+        },
+        {
+          "mode": "prefill",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4096
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 5,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "prefill",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 5,
+          "score_exact_rows": 5,
+          "ordered_exact_rows": 4,
+          "set_exact_rows": 4,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "batch",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "repeat",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 3,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 2,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 1,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "reverse",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "relocated",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "padded_width",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4896
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 1,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 2,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "small_workspace",
+          "request": 3,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "mode": "decode",
+          "condition": "changed_companions",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            4352
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 0,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 1,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 2,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "mode": "decode",
+          "condition": "duplicate_target",
+          "request": 0,
+          "occurrence": 3,
+          "score_chunks": 1,
+          "logits_widths": [
+            544
+          ],
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        }
+      ],
+      "reference": [
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 512,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 2,
+          "visible_groups": 512,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "prefill",
+          "query_index": 4,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 1020,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 8,
+          "visible_groups": 1022,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 1024,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 2040,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 16,
+          "visible_groups": 2044,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 2048,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 0,
+          "visible_groups": 4080,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 32,
+          "visible_groups": 4088,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "prefill",
+          "query_index": 64,
+          "visible_groups": 4096,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 0,
+          "mode": "decode",
+          "query_index": 4,
+          "visible_groups": 513,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 1,
+          "mode": "decode",
+          "query_index": 16,
+          "visible_groups": 1024,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 2,
+          "mode": "decode",
+          "query_index": 32,
+          "visible_groups": 2048,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        {
+          "request": 3,
+          "mode": "decode",
+          "query_index": 64,
+          "visible_groups": 4096,
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        }
+      ],
+      "cross_mode": [
+        {
+          "condition": "singleton",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "batch",
+          "request": 0,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 0,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 1
+        },
+        {
+          "condition": "singleton",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 1,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 2,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "singleton",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        },
+        {
+          "condition": "batch",
+          "request": 3,
+          "rows": 1,
+          "score_exact_rows": 1,
+          "ordered_exact_rows": 0,
+          "set_exact_rows": 1,
+          "max_score_abs": 0.0,
+          "valid": true,
+          "optimal": true,
+          "boundary_tie_rows": 0
+        }
+      ],
+      "observation_controls": [
+        false,
+        false
+      ],
+      "selection_gate": false,
+      "score_gate": true,
+      "reference_gate": true,
+      "observation_gate": false,
+      "strict_gate": false
+    }
+  ],
+  "pass_gate": false
+}

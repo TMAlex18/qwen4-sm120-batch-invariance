@@ -1,0 +1,2991 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "seed": 20261206,
+  "source_sha256": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4",
+  "candidate_sha256": "14dabc0b04a4a99c3b0fb57b0ecfa275e28246869fd7b626b7bb533f06229d6b",
+  "prior_probe_sha256": "5234a9f92f30cf2cf6f633183bc134c16ad626be0ff6448feaba3f75b3cd9f09",
+  "setup_sha256": "0128d3827d4be4d4df4d695f4a81de5322c386fdc6c1ba7e78c4745f67655c10",
+  "scope": "synthetic BF16 selected K/V; no serving configuration changed",
+  "timing": "five randomized paired blocks, ten calls per label per block, warmup excluded",
+  "reference_rel_l2_limit": 0.015,
+  "configs": {
+    "fixed33": [
+      64,
+      8,
+      33
+    ],
+    "fixed8": [
+      64,
+      8,
+      8
+    ],
+    "fixed4": [
+      64,
+      2,
+      4
+    ],
+    "fixed2": [
+      64,
+      2,
+      2
+    ]
+  },
+  "rows": [
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        44.53119933605194,
+        42.62399971485138,
+        42.85440146923065,
+        43.26080083847046,
+        43.45279932022095
+      ],
+      "baseline_samples_us": [
+        47.35360145568848,
+        44.23680007457733,
+        44.43199932575226,
+        43.99360120296478,
+        44.71679925918579
+      ],
+      "paired_ratio": 0.9644941060393101,
+      "peak_increment_bytes": 2204160,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        43.92319917678833,
+        42.68159866333008,
+        42.61760115623474,
+        43.74080002307892,
+        44.310399889945984
+      ],
+      "baseline_samples_us": [
+        47.35360145568848,
+        44.23680007457733,
+        44.43199932575226,
+        43.99360120296478,
+        44.71679925918579
+      ],
+      "paired_ratio": 0.964843718157159,
+      "peak_increment_bytes": 559104,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        45.83039879798889,
+        44.2111998796463,
+        42.054399847984314,
+        42.1887993812561,
+        42.979198694229126
+      ],
+      "baseline_samples_us": [
+        47.35360145568848,
+        44.23680007457733,
+        44.43199932575226,
+        43.99360120296478,
+        44.71679925918579
+      ],
+      "paired_ratio": 0.9611421078041554,
+      "peak_increment_bytes": 295936,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        42.582398653030396,
+        43.55520009994507,
+        43.47839951515198,
+        42.313599586486816,
+        42.425599694252014
+      ],
+      "baseline_samples_us": [
+        47.35360145568848,
+        44.23680007457733,
+        44.43199932575226,
+        43.99360120296478,
+        44.71679925918579
+      ],
+      "paired_ratio": 0.9618125915919621,
+      "peak_increment_bytes": 164352,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        45.020800828933716,
+        44.87360119819641,
+        43.92319917678833,
+        45.37599980831146,
+        44.37440037727356
+      ],
+      "baseline_samples_us": [
+        44.68800127506256,
+        44.40959990024567,
+        44.61759924888611,
+        44.915199279785156,
+        44.90559995174408
+      ],
+      "paired_ratio": 1.0074471792063986,
+      "peak_increment_bytes": 17631232,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        42.80320107936859,
+        43.673598766326904,
+        42.873600125312805,
+        42.956799268722534,
+        42.35840141773224
+      ],
+      "baseline_samples_us": [
+        44.68800127506256,
+        44.40959990024567,
+        44.61759924888611,
+        44.915199279785156,
+        44.90559995174408
+      ],
+      "paired_ratio": 0.9578231260759976,
+      "peak_increment_bytes": 4472832,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        46.751999855041504,
+        42.93760061264038,
+        43.273600935935974,
+        42.607998847961426,
+        42.816001176834106
+      ],
+      "baseline_samples_us": [
+        44.68800127506256,
+        44.40959990024567,
+        44.61759924888611,
+        44.915199279785156,
+        44.90559995174408
+      ],
+      "paired_ratio": 0.9668540295136245,
+      "peak_increment_bytes": 2367488,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        43.750399351119995,
+        43.92960071563721,
+        43.484801054000854,
+        42.313599586486816,
+        43.21599900722504
+      ],
+      "baseline_samples_us": [
+        44.68800127506256,
+        44.40959990024567,
+        44.61759924888611,
+        44.915199279785156,
+        44.90559995174408
+      ],
+      "paired_ratio": 0.9746109559018119,
+      "peak_increment_bytes": 1314816,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        229.0463924407959,
+        228.87680530548096,
+        228.5599946975708,
+        228.81920337677002,
+        228.0384063720703
+      ],
+      "baseline_samples_us": [
+        47.443199157714844,
+        48.24320077896118,
+        47.654399275779724,
+        47.119998931884766,
+        47.52959907054901
+      ],
+      "paired_ratio": 4.797818850388133,
+      "peak_increment_bytes": 141049856,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        70.44159770011902,
+        69.56480145454407,
+        69.47839856147766,
+        69.80800032615662,
+        69.1968023777008
+      ],
+      "baseline_samples_us": [
+        47.443199157714844,
+        48.24320077896118,
+        47.654399275779724,
+        47.119998931884766,
+        47.52959907054901
+      ],
+      "paired_ratio": 1.4579639994914373,
+      "peak_increment_bytes": 35782656,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        47.10080027580261,
+        46.937599778175354,
+        45.35039961338043,
+        46.27839922904968,
+        45.238399505615234
+      ],
+      "baseline_samples_us": [
+        47.443199157714844,
+        48.24320077896118,
+        47.654399275779724,
+        47.119998931884766,
+        47.52959907054901
+      ],
+      "paired_ratio": 0.9729370982914716,
+      "peak_increment_bytes": 18939904,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        45.2672004699707,
+        45.09440064430237,
+        44.47999894618988,
+        45.12639939785004,
+        44.198399782180786
+      ],
+      "baseline_samples_us": [
+        47.443199157714844,
+        48.24320077896118,
+        47.654399275779724,
+        47.119998931884766,
+        47.52959907054901
+      ],
+      "paired_ratio": 0.9347306960604488,
+      "peak_increment_bytes": 10518528,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        111.33439540863037,
+        111.2671971321106,
+        111.40799522399902,
+        111.19999885559082,
+        111.07519865036011
+      ],
+      "baseline_samples_us": [
+        47.014400362968445,
+        45.62239944934845,
+        45.89119851589203,
+        46.086400747299194,
+        45.926401019096375
+      ],
+      "paired_ratio": 2.4185478545156327,
+      "peak_increment_bytes": 70524928,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        48.204800486564636,
+        46.26240134239197,
+        45.88159918785095,
+        45.82400023937225,
+        46.35519981384277
+      ],
+      "baseline_samples_us": [
+        47.014400362968445,
+        45.62239944934845,
+        45.89119851589203,
+        46.086400747299194,
+        45.926401019096375
+      ],
+      "paired_ratio": 1.0093366513646063,
+      "peak_increment_bytes": 17891328,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        43.5232013463974,
+        44.72320079803467,
+        43.79200041294098,
+        43.961599469184875,
+        43.38560104370117
+      ],
+      "baseline_samples_us": [
+        47.014400362968445,
+        45.62239944934845,
+        45.89119851589203,
+        46.086400747299194,
+        45.926401019096375
+      ],
+      "paired_ratio": 0.9538952653351035,
+      "peak_increment_bytes": 9994240,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        44.064000248909,
+        43.33760142326355,
+        43.71199905872345,
+        43.251198530197144,
+        44.05440092086792
+      ],
+      "baseline_samples_us": [
+        47.014400362968445,
+        45.62239944934845,
+        45.89119851589203,
+        46.086400747299194,
+        45.926401019096375
+      ],
+      "paired_ratio": 0.9499193805310139,
+      "peak_increment_bytes": 5259264,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        44.470399618148804,
+        42.70080029964447,
+        42.48639941215515,
+        43.484801054000854,
+        43.2096004486084
+      ],
+      "baseline_samples_us": [
+        45.4912006855011,
+        44.50559914112091,
+        45.19039988517761,
+        44.71040070056915,
+        44.40959990024567
+      ],
+      "paired_ratio": 0.9725880415437052,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        44.515201449394226,
+        43.507200479507446,
+        42.873600125312805,
+        43.110400438308716,
+        43.96800100803375
+      ],
+      "baseline_samples_us": [
+        45.4912006855011,
+        44.50559914112091,
+        45.19039988517761,
+        44.71040070056915,
+        44.40959990024567
+      ],
+      "paired_ratio": 0.9775668976290447,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        42.844799160957336,
+        42.67520010471344,
+        43.5808002948761,
+        42.51520037651062,
+        42.91200041770935
+      ],
+      "baseline_samples_us": [
+        45.4912006855011,
+        44.50559914112091,
+        45.19039988517761,
+        44.71040070056915,
+        44.40959990024567
+      ],
+      "paired_ratio": 0.9588726121717059,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        42.7264004945755,
+        43.90079975128174,
+        43.42080056667328,
+        43.375998735427856,
+        43.71840059757233
+      ],
+      "baseline_samples_us": [
+        45.4912006855011,
+        44.50559914112091,
+        45.19039988517761,
+        44.71040070056915,
+        44.40959990024567
+      ],
+      "paired_ratio": 0.9701545514190771,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        43.2096004486084,
+        44.08000111579895,
+        43.564799427986145,
+        42.99519956111908,
+        43.44959855079651
+      ],
+      "baseline_samples_us": [
+        46.32000029087067,
+        44.118401408195496,
+        44.85119879245758,
+        44.835200905799866,
+        44.147199392318726
+      ],
+      "paired_ratio": 0.971318506548196,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        44.044798612594604,
+        43.44640076160431,
+        42.94399917125702,
+        42.77760088443756,
+        43.73440146446228
+      ],
+      "baseline_samples_us": [
+        46.32000029087067,
+        44.118401408195496,
+        44.85119879245758,
+        44.835200905799866,
+        44.147199392318726
+      ],
+      "paired_ratio": 0.9574771762506092,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        43.113601207733154,
+        43.0976003408432,
+        42.94719994068146,
+        42.77440011501312,
+        42.86400079727173
+      ],
+      "baseline_samples_us": [
+        46.32000029087067,
+        44.118401408195496,
+        44.85119879245758,
+        44.835200905799866,
+        44.147199392318726
+      ],
+      "paired_ratio": 0.957548540439541,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 127,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027115249540656805,
+      "latency_samples_us": [
+        43.39520037174225,
+        42.739200592041016,
+        42.75839924812317,
+        43.44959855079651,
+        42.291200160980225
+      ],
+      "baseline_samples_us": [
+        46.32000029087067,
+        44.118401408195496,
+        44.85119879245758,
+        44.835200905799866,
+        44.147199392318726
+      ],
+      "paired_ratio": 0.9579588454786233,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        45.68319916725159,
+        45.64160108566284,
+        46.30720019340515,
+        45.046401023864746,
+        46.031999588012695
+      ],
+      "baseline_samples_us": [
+        46.12799882888794,
+        46.15359902381897,
+        45.06880044937134,
+        45.78559994697571,
+        46.70400023460388
+      ],
+      "paired_ratio": 0.9889066519407967,
+      "peak_increment_bytes": 17631232,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        45.187199115753174,
+        44.681599736213684,
+        43.86880099773407,
+        44.50240135192871,
+        44.10240054130554
+      ],
+      "baseline_samples_us": [
+        46.12799882888794,
+        46.15359902381897,
+        45.06880044937134,
+        45.78559994697571,
+        46.70400023460388
+      ],
+      "paired_ratio": 0.9719737516482678,
+      "peak_increment_bytes": 4472832,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        45.51680088043213,
+        44.39679980278015,
+        44.08639967441559,
+        45.20319998264313,
+        44.37440037727356
+      ],
+      "baseline_samples_us": [
+        46.12799882888794,
+        46.15359902381897,
+        45.06880044937134,
+        45.78559994697571,
+        46.70400023460388
+      ],
+      "paired_ratio": 0.9782021983021416,
+      "peak_increment_bytes": 2367488,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        47.55519926548004,
+        44.76799964904785,
+        44.252800941467285,
+        43.910399079322815,
+        44.18239891529083
+      ],
+      "baseline_samples_us": [
+        46.12799882888794,
+        46.15359902381897,
+        45.06880044937134,
+        45.78559994697571,
+        46.70400023460388
+      ],
+      "paired_ratio": 0.9699785194637576,
+      "peak_increment_bytes": 1314816,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        146.70079946517944,
+        146.27200365066528,
+        146.13120555877686,
+        146.00319862365723,
+        145.95839977264404
+      ],
+      "baseline_samples_us": [
+        81.14240169525146,
+        80.84480166435242,
+        80.85119724273682,
+        80.66880106925964,
+        80.94720244407654
+      ],
+      "paired_ratio": 1.8079425355949814,
+      "peak_increment_bytes": 70524928,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        91.17439985275269,
+        91.45600199699402,
+        91.38240218162537,
+        91.06879830360413,
+        90.91200232505798
+      ],
+      "baseline_samples_us": [
+        81.14240169525146,
+        80.84480166435242,
+        80.85119724273682,
+        80.66880106925964,
+        80.94720244407654
+      ],
+      "paired_ratio": 1.1289221743287765,
+      "peak_increment_bytes": 17891328,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        89.00480270385742,
+        88.72320055961609,
+        88.82880210876465,
+        88.48959803581238,
+        88.63679766654968
+      ],
+      "baseline_samples_us": [
+        81.14240169525146,
+        80.84480166435242,
+        80.85119724273682,
+        80.66880106925964,
+        80.94720244407654
+      ],
+      "paired_ratio": 1.0969494632731438,
+      "peak_increment_bytes": 9469952,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        85.7312023639679,
+        85.12960076332092,
+        85.05280017852783,
+        85.20960211753845,
+        85.14559864997864
+      ],
+      "baseline_samples_us": [
+        81.14240169525146,
+        80.84480166435242,
+        80.85119724273682,
+        80.66880106925964,
+        80.94720244407654
+      ],
+      "paired_ratio": 1.0530003044197935,
+      "peak_increment_bytes": 5259264,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        44.041600823402405,
+        43.86560022830963,
+        43.75999867916107,
+        44.33920085430145,
+        43.23520064353943
+      ],
+      "baseline_samples_us": [
+        47.811201214790344,
+        46.403199434280396,
+        45.93600034713745,
+        45.21600008010864,
+        45.80479860305786
+      ],
+      "paired_ratio": 0.9453141327126657,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        42.982399463653564,
+        44.070398807525635,
+        44.255998730659485,
+        43.23199987411499,
+        43.47839951515198
+      ],
+      "baseline_samples_us": [
+        47.811201214790344,
+        46.403199434280396,
+        45.93600034713745,
+        45.21600008010864,
+        45.80479860305786
+      ],
+      "paired_ratio": 0.9497275908731543,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        44.08000111579895,
+        43.36000084877014,
+        43.31839978694916,
+        43.884798884391785,
+        44.08319890499115
+      ],
+      "baseline_samples_us": [
+        47.811201214790344,
+        46.403199434280396,
+        45.93600034713745,
+        45.21600008010864,
+        45.80479860305786
+      ],
+      "paired_ratio": 0.9430163588382284,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        44.76799964904785,
+        43.7824010848999,
+        44.05120015144348,
+        44.85119879245758,
+        44.36480104923248
+      ],
+      "baseline_samples_us": [
+        47.811201214790344,
+        46.403199434280396,
+        45.93600034713745,
+        45.21600008010864,
+        45.80479860305786
+      ],
+      "paired_ratio": 0.9589689963982373,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        43.28320026397705,
+        43.42080056667328,
+        42.73279905319214,
+        42.611199617385864,
+        42.68159866333008
+      ],
+      "baseline_samples_us": [
+        45.27679979801178,
+        45.132800936698914,
+        44.649600982666016,
+        45.28000056743622,
+        44.76479887962341
+      ],
+      "paired_ratio": 0.9559686297854851,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        42.950400710105896,
+        43.55840086936951,
+        43.45279932022095,
+        43.670400977134705,
+        43.71840059757233
+      ],
+      "baseline_samples_us": [
+        45.27679979801178,
+        45.132800936698914,
+        44.649600982666016,
+        45.28000056743622,
+        44.76479887962341
+      ],
+      "paired_ratio": 0.9651162783019476,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        43.62559914588928,
+        43.30880045890808,
+        43.15199851989746,
+        43.43680143356323,
+        43.116798996925354
+      ],
+      "baseline_samples_us": [
+        45.27679979801178,
+        45.132800936698914,
+        44.649600982666016,
+        45.28000056743622,
+        44.76479887962341
+      ],
+      "paired_ratio": 0.9631853616246623,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        46.38400077819824,
+        43.38879883289337,
+        44.40959990024567,
+        43.74400079250336,
+        44.124799966812134
+      ],
+      "baseline_samples_us": [
+        45.27679979801178,
+        45.132800936698914,
+        44.649600982666016,
+        45.28000056743622,
+        44.76479887962341
+      ],
+      "paired_ratio": 0.9857030763271764,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        722.0928192138672,
+        721.7535972595215,
+        722.6367950439453,
+        722.2559928894043,
+        721.4047908782959
+      ],
+      "baseline_samples_us": [
+        251.1392116546631,
+        250.61120986938477,
+        250.5120038986206,
+        250.23040771484375,
+        250.80640316009521
+      ],
+      "paired_ratio": 2.8799733165794534,
+      "peak_increment_bytes": 282853376,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        319.43678855895996,
+        319.9199914932251,
+        321.74079418182373,
+        322.3615884780884,
+        320.8159923553467
+      ],
+      "baseline_samples_us": [
+        251.1392116546631,
+        250.61120986938477,
+        250.5120038986206,
+        250.23040771484375,
+        250.80640316009521
+      ],
+      "paired_ratio": 1.2791379658300144,
+      "peak_increment_bytes": 71565312,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        312.87360191345215,
+        313.1392002105713,
+        313.88161182403564,
+        313.06560039520264,
+        313.2960081100464
+      ],
+      "baseline_samples_us": [
+        251.1392116546631,
+        250.61120986938477,
+        250.5120038986206,
+        250.23040771484375,
+        250.80640316009521
+      ],
+      "paired_ratio": 1.2495019691009643,
+      "peak_increment_bytes": 37879808,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        294.34239864349365,
+        294.6752071380615,
+        295.033597946167,
+        294.81279850006104,
+        295.3088045120239
+      ],
+      "baseline_samples_us": [
+        251.1392116546631,
+        250.61120986938477,
+        250.5120038986206,
+        250.23040771484375,
+        250.80640316009521
+      ],
+      "paired_ratio": 1.177437261534036,
+      "peak_increment_bytes": 21037056,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        43.55520009994507,
+        43.71199905872345,
+        42.93439984321594,
+        43.95520091056824,
+        44.041600823402405
+      ],
+      "baseline_samples_us": [
+        46.694400906562805,
+        44.45759952068329,
+        45.235198736190796,
+        44.56320106983185,
+        45.19999921321869
+      ],
+      "paired_ratio": 0.9743717165933597,
+      "peak_increment_bytes": 2204160,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        43.09439957141876,
+        44.172799587249756,
+        43.353599309921265,
+        42.86719858646393,
+        43.13279986381531
+      ],
+      "baseline_samples_us": [
+        46.694400906562805,
+        44.45759952068329,
+        45.235198736190796,
+        44.56320106983185,
+        45.19999921321869
+      ],
+      "paired_ratio": 0.9584040862240284,
+      "peak_increment_bytes": 559104,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        43.34079921245575,
+        42.62399971485138,
+        42.75839924812317,
+        42.716801166534424,
+        42.796799540519714
+      ],
+      "baseline_samples_us": [
+        46.694400906562805,
+        44.45759952068329,
+        45.235198736190796,
+        44.56320106983185,
+        45.19999921321869
+      ],
+      "paired_ratio": 0.9468318647227728,
+      "peak_increment_bytes": 295936,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1088,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        44.39040124416351,
+        44.0064013004303,
+        42.80000030994415,
+        43.830400705337524,
+        44.55359876155853
+      ],
+      "baseline_samples_us": [
+        46.694400906562805,
+        44.45759952068329,
+        45.235198736190796,
+        44.56320106983185,
+        45.19999921321869
+      ],
+      "paired_ratio": 0.9835559307477485,
+      "peak_increment_bytes": 164352,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028290871996432543,
+      "latency_samples_us": [
+        309.85279083251953,
+        309.1775894165039,
+        309.4367980957031,
+        309.4815969467163,
+        309.4592094421387
+      ],
+      "baseline_samples_us": [
+        165.56799411773682,
+        165.17759561538696,
+        165.1263952255249,
+        164.7328019142151,
+        164.3712043762207
+      ],
+      "paired_ratio": 1.8739390372634441,
+      "peak_increment_bytes": 141049856,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002884344896301627,
+      "latency_samples_us": [
+        170.27519941329956,
+        170.1375961303711,
+        170.2623963356018,
+        170.09600400924683,
+        171.3088035583496
+      ],
+      "baseline_samples_us": [
+        165.56799411773682,
+        165.17759561538696,
+        165.1263952255249,
+        164.7328019142151,
+        164.3712043762207
+      ],
+      "paired_ratio": 1.0311034532247998,
+      "peak_increment_bytes": 35782656,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002848848234862089,
+      "latency_samples_us": [
+        165.31840562820435,
+        164.57279920578003,
+        164.77760076522827,
+        164.32000398635864,
+        164.38080072402954
+      ],
+      "baseline_samples_us": [
+        165.56799411773682,
+        165.17759561538696,
+        165.1263952255249,
+        164.7328019142151,
+        164.3712043762207
+      ],
+      "paired_ratio": 0.9978877122593256,
+      "peak_increment_bytes": 18939904,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1088,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002853431971743703,
+      "latency_samples_us": [
+        162.25279569625854,
+        161.32800579071045,
+        161.93920373916626,
+        162.1343970298767,
+        161.82719469070435
+      ],
+      "baseline_samples_us": [
+        165.56799411773682,
+        165.17759561538696,
+        165.1263952255249,
+        164.7328019142151,
+        164.3712043762207
+      ],
+      "paired_ratio": 0.980698473542006,
+      "peak_increment_bytes": 10518528,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        42.742401361465454,
+        43.24159920215607,
+        43.58400106430054,
+        43.36319863796234,
+        42.50560104846954
+      ],
+      "baseline_samples_us": [
+        44.13119852542877,
+        44.99199986457825,
+        44.896000623703,
+        45.14879882335663,
+        44.838398694992065
+      ],
+      "paired_ratio": 0.961095290991938,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        42.96000003814697,
+        43.02400052547455,
+        43.062400817871094,
+        42.399999499320984,
+        42.982399463653564
+      ],
+      "baseline_samples_us": [
+        44.13119852542877,
+        44.99199986457825,
+        44.896000623703,
+        45.14879882335663,
+        44.838398694992065
+      ],
+      "paired_ratio": 0.9586069243024552,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        46.04479968547821,
+        45.232000946998596,
+        42.57600009441376,
+        43.15840005874634,
+        42.659199237823486
+      ],
+      "baseline_samples_us": [
+        44.13119852542877,
+        44.99199986457825,
+        44.896000623703,
+        45.14879882335663,
+        44.838398694992065
+      ],
+      "paired_ratio": 0.9559146906123092,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        44.304001331329346,
+        43.57759952545166,
+        43.43680143356323,
+        43.7279999256134,
+        43.63200068473816
+      ],
+      "baseline_samples_us": [
+        44.13119852542877,
+        44.99199986457825,
+        44.896000623703,
+        45.14879882335663,
+        44.838398694992065
+      ],
+      "paired_ratio": 0.9685632925101395,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        46.13119959831238,
+        45.504000782966614,
+        46.511998772621155,
+        45.6959992647171,
+        45.344001054763794
+      ],
+      "baseline_samples_us": [
+        47.04959988594055,
+        46.09279930591583,
+        45.94559967517853,
+        45.73439955711365,
+        46.614399552345276
+      ],
+      "paired_ratio": 0.9872258024720654,
+      "peak_increment_bytes": 17631232,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        44.655999541282654,
+        45.35360038280487,
+        44.121599197387695,
+        43.68959963321686,
+        44.6368008852005
+      ],
+      "baseline_samples_us": [
+        47.04959988594055,
+        46.09279930591583,
+        45.94559967517853,
+        45.73439955711365,
+        46.614399552345276
+      ],
+      "paired_ratio": 0.9575753697111544,
+      "peak_increment_bytes": 4472832,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        47.79840111732483,
+        44.29439902305603,
+        44.42560076713562,
+        44.812801480293274,
+        44.6943998336792
+      ],
+      "baseline_samples_us": [
+        47.04959988594055,
+        46.09279930591583,
+        45.94559967517853,
+        45.73439955711365,
+        46.614399552345276
+      ],
+      "paired_ratio": 0.9669174214987106,
+      "peak_increment_bytes": 2367488,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        45.29600143432617,
+        45.161598920822144,
+        44.64640021324158,
+        44.87360119819641,
+        44.812801480293274
+      ],
+      "baseline_samples_us": [
+        47.04959988594055,
+        46.09279930591583,
+        45.94559967517853,
+        45.73439955711365,
+        46.614399552345276
+      ],
+      "paired_ratio": 0.9717230927200451,
+      "peak_increment_bytes": 1314816,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        767.2224044799805,
+        768.2144165039062,
+        768.6592102050781,
+        768.6495780944824,
+        768.7168121337891
+      ],
+      "baseline_samples_us": [
+        252.26240158081055,
+        252.27200984954834,
+        252.07040309906006,
+        251.49118900299072,
+        252.57279872894287
+      ],
+      "paired_ratio": 3.045182923630961,
+      "peak_increment_bytes": 282099712,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        335.62560081481934,
+        334.2207908630371,
+        332.87041187286377,
+        332.4863910675049,
+        333.0687999725342
+      ],
+      "baseline_samples_us": [
+        252.26240158081055,
+        252.27200984954834,
+        252.07040309906006,
+        251.49118900299072,
+        252.57279872894287
+      ],
+      "paired_ratio": 1.3220598001290256,
+      "peak_increment_bytes": 71565312,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        313.9039993286133,
+        314.3872022628784,
+        314.87040519714355,
+        313.70561122894287,
+        314.95039463043213
+      ],
+      "baseline_samples_us": [
+        252.26240158081055,
+        252.27200984954834,
+        252.07040309906006,
+        251.49118900299072,
+        252.57279872894287
+      ],
+      "paired_ratio": 1.2469687797553841,
+      "peak_increment_bytes": 37879808,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        296.07040882110596,
+        295.9359884262085,
+        296.0927963256836,
+        296.00000381469727,
+        296.2656021118164
+      ],
+      "baseline_samples_us": [
+        252.26240158081055,
+        252.27200984954834,
+        252.07040309906006,
+        251.49118900299072,
+        252.57279872894287
+      ],
+      "paired_ratio": 1.1736604700731108,
+      "peak_increment_bytes": 21037056,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        329.8464059829712,
+        328.30400466918945,
+        328.8127899169922,
+        328.8543939590454,
+        328.4032106399536
+      ],
+      "baseline_samples_us": [
+        165.08480310440063,
+        165.16159772872925,
+        164.9440050125122,
+        164.64320421218872,
+        165.11679887771606
+      ],
+      "paired_ratio": 1.9934813022883089,
+      "peak_increment_bytes": 141049856,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        176.56960487365723,
+        177.401602268219,
+        176.40639543533325,
+        176.5663981437683,
+        177.41119861602783
+      ],
+      "baseline_samples_us": [
+        165.08480310440063,
+        165.16159772872925,
+        164.9440050125122,
+        164.64320421218872,
+        165.11679887771606
+      ],
+      "paired_ratio": 1.0724183788127277,
+      "peak_increment_bytes": 35782656,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        165.02399444580078,
+        164.84800577163696,
+        164.7104024887085,
+        164.55999612808228,
+        165.02399444580078
+      ],
+      "baseline_samples_us": [
+        165.08480310440063,
+        165.16159772872925,
+        164.9440050125122,
+        164.64320421218872,
+        165.11679887771606
+      ],
+      "paired_ratio": 0.999437946759227,
+      "peak_increment_bytes": 18939904,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        163.46880197525024,
+        161.9647979736328,
+        162.90240287780762,
+        162.05120086669922,
+        162.6304030418396
+      ],
+      "baseline_samples_us": [
+        165.08480310440063,
+        165.16159772872925,
+        164.9440050125122,
+        164.64320421218872,
+        165.11679887771606
+      ],
+      "paired_ratio": 0.9849415937519606,
+      "peak_increment_bytes": 10518528,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        158.3359956741333,
+        158.39040279388428,
+        158.07360410690308,
+        158.17279815673828,
+        158.08639526367188
+      ],
+      "baseline_samples_us": [
+        81.26720190048218,
+        81.66080117225647,
+        81.45599961280823,
+        81.58400058746338,
+        81.45599961280823
+      ],
+      "paired_ratio": 1.9406011203384388,
+      "peak_increment_bytes": 70524928,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        93.69279742240906,
+        93.31520199775696,
+        93.02399754524231,
+        93.14240217208862,
+        92.876797914505
+      ],
+      "baseline_samples_us": [
+        81.26720190048218,
+        81.66080117225647,
+        81.45599961280823,
+        81.58400058746338,
+        81.45599961280823
+      ],
+      "paired_ratio": 1.1420152964474224,
+      "peak_increment_bytes": 17891328,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        89.49440121650696,
+        89.42400217056274,
+        89.1327977180481,
+        88.97280097007751,
+        89.03040289878845
+      ],
+      "baseline_samples_us": [
+        81.26720190048218,
+        81.66080117225647,
+        81.45599961280823,
+        81.58400058746338,
+        81.45599961280823
+      ],
+      "paired_ratio": 1.0942447228163752,
+      "peak_increment_bytes": 9469952,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        85.81439852714539,
+        85.85600256919861,
+        85.98080277442932,
+        85.64800024032593,
+        85.68639755249023
+      ],
+      "baseline_samples_us": [
+        81.26720190048218,
+        81.66080117225647,
+        81.45599961280823,
+        81.58400058746338,
+        81.45599961280823
+      ],
+      "paired_ratio": 1.051934761832041,
+      "peak_increment_bytes": 5259264,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        45.19680142402649,
+        43.46559941768646,
+        43.05599927902222,
+        43.276798725128174,
+        43.42400133609772
+      ],
+      "baseline_samples_us": [
+        47.068798542022705,
+        45.25440037250519,
+        45.129600167274475,
+        45.1231986284256,
+        45.740801095962524
+      ],
+      "paired_ratio": 0.9590809171463683,
+      "peak_increment_bytes": 2204160,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        43.459200859069824,
+        44.41600143909454,
+        43.08159947395325,
+        43.38560104370117,
+        43.38879883289337
+      ],
+      "baseline_samples_us": [
+        47.068798542022705,
+        45.25440037250519,
+        45.129600167274475,
+        45.1231986284256,
+        45.740801095962524
+      ],
+      "paired_ratio": 0.9546195692908813,
+      "peak_increment_bytes": 559104,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        43.1551992893219,
+        42.98880100250244,
+        43.39199960231781,
+        42.902401089668274,
+        43.97119879722595
+      ],
+      "baseline_samples_us": [
+        47.068798542022705,
+        45.25440037250519,
+        45.129600167274475,
+        45.1231986284256,
+        45.740801095962524
+      ],
+      "paired_ratio": 0.950783685415459,
+      "peak_increment_bytes": 295936,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1089,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        44.40639913082123,
+        43.86239945888519,
+        44.64319944381714,
+        43.856000900268555,
+        43.92000138759613
+      ],
+      "baseline_samples_us": [
+        47.068798542022705,
+        45.25440037250519,
+        45.129600167274475,
+        45.1231986284256,
+        45.740801095962524
+      ],
+      "paired_ratio": 0.9692405400985995,
+      "peak_increment_bytes": 164352,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027723920065909624,
+      "latency_samples_us": [
+        44.35519874095917,
+        42.96639859676361,
+        43.7824010848999,
+        43.590399622917175,
+        43.0400013923645
+      ],
+      "baseline_samples_us": [
+        44.69119906425476,
+        44.784000515937805,
+        44.56000030040741,
+        44.860801100730896,
+        44.68800127506256
+      ],
+      "paired_ratio": 0.9716812574309329,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028113522566854954,
+      "latency_samples_us": [
+        42.85759925842285,
+        43.884798884391785,
+        43.62559914588928,
+        43.987199664115906,
+        43.033599853515625
+      ],
+      "baseline_samples_us": [
+        44.69119906425476,
+        44.784000515937805,
+        44.56000030040741,
+        44.860801100730896,
+        44.68800127506256
+      ],
+      "paired_ratio": 0.9790304948783947,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.002742036245763302,
+      "latency_samples_us": [
+        43.59999895095825,
+        44.40320134162903,
+        43.40159893035889,
+        43.190398812294006,
+        44.02239918708801
+      ],
+      "baseline_samples_us": [
+        44.69119906425476,
+        44.784000515937805,
+        44.56000030040741,
+        44.860801100730896,
+        44.68800127506256
+      ],
+      "paired_ratio": 0.975583557028138,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 1089,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028527886606752872,
+      "latency_samples_us": [
+        45.09440064430237,
+        43.81119906902313,
+        43.90400052070618,
+        43.827199935913086,
+        44.787201285362244
+      ],
+      "baseline_samples_us": [
+        44.69119906425476,
+        44.784000515937805,
+        44.56000030040741,
+        44.860801100730896,
+        44.68800127506256
+      ],
+      "paired_ratio": 0.9852782815242657,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        451.17759704589844,
+        451.55200958251953,
+        452.6815891265869,
+        451.3823986053467,
+        451.8176078796387
+      ],
+      "baseline_samples_us": [
+        294.3552017211914,
+        294.8319911956787,
+        295.21920680999756,
+        295.0144052505493,
+        296.0992097854614
+      ],
+      "paired_ratio": 1.5315570327062182,
+      "peak_increment_bytes": 141049856,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        282.9279899597168,
+        286.25919818878174,
+        283.5263967514038,
+        285.8112096786499,
+        283.8207960128784
+      ],
+      "baseline_samples_us": [
+        294.3552017211914,
+        294.8319911956787,
+        295.21920680999756,
+        295.0144052505493,
+        296.0992097854614
+      ],
+      "paired_ratio": 0.9611788353164613,
+      "peak_increment_bytes": 35782656,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        294.7103977203369,
+        295.798397064209,
+        294.9728012084961,
+        295.70560455322266,
+        294.56961154937744
+      ],
+      "baseline_samples_us": [
+        294.3552017211914,
+        294.8319911956787,
+        295.21920680999756,
+        295.0144052505493,
+        296.0992097854614
+      ],
+      "paired_ratio": 1.0012066917692248,
+      "peak_increment_bytes": 18939904,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 256,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        299.8111963272095,
+        301.2831926345825,
+        300.8768081665039,
+        301.0080099105835,
+        301.9007921218872
+      ],
+      "baseline_samples_us": [
+        294.3552017211914,
+        294.8319911956787,
+        295.21920680999756,
+        295.0144052505493,
+        296.0992097854614
+      ],
+      "paired_ratio": 1.0195933732502336,
+      "peak_increment_bytes": 10518528,
+      "baseline_peak_increment_bytes": 18939904
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        46.31679952144623,
+        44.40959990024567,
+        43.299201130867004,
+        43.39520037174225,
+        44.11199986934662
+      ],
+      "baseline_samples_us": [
+        48.03520143032074,
+        45.77600061893463,
+        45.48799991607666,
+        45.686399936676025,
+        46.17919921875
+      ],
+      "paired_ratio": 0.9552352707631179,
+      "peak_increment_bytes": 2204160,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        43.82399916648865,
+        43.52000057697296,
+        42.742401361465454,
+        42.90879964828491,
+        43.79520118236542
+      ],
+      "baseline_samples_us": [
+        48.03520143032074,
+        45.77600061893463,
+        45.48799991607666,
+        45.686399936676025,
+        46.17919921875
+      ],
+      "paired_ratio": 0.9396412557229002,
+      "peak_increment_bytes": 559104,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        46.07999920845032,
+        45.47199904918671,
+        44.310399889945984,
+        43.65760087966919,
+        44.97599899768829
+      ],
+      "baseline_samples_us": [
+        48.03520143032074,
+        45.77600061893463,
+        45.48799991607666,
+        45.686399936676025,
+        46.17919921875
+      ],
+      "paired_ratio": 0.9739449743300621,
+      "peak_increment_bytes": 295936,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 4,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        45.70240080356598,
+        45.94239890575409,
+        45.28000056743622,
+        45.84319889545441,
+        46.23039960861206
+      ],
+      "baseline_samples_us": [
+        48.03520143032074,
+        45.77600061893463,
+        45.48799991607666,
+        45.686399936676025,
+        46.17919921875
+      ],
+      "paired_ratio": 1.001108732735263,
+      "peak_increment_bytes": 164352,
+      "baseline_peak_increment_bytes": 2204160
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        207.62560367584229,
+        205.52000999450684,
+        205.93280792236328,
+        205.8432102203369,
+        206.41279220581055
+      ],
+      "baseline_samples_us": [
+        134.97600555419922,
+        134.7551941871643,
+        134.17279720306396,
+        134.52160358428955,
+        134.47999954223633
+      ],
+      "paired_ratio": 1.5348327844033396,
+      "peak_increment_bytes": 70524928,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        148.21120500564575,
+        148.83840084075928,
+        148.60800504684448,
+        148.87679815292358,
+        149.4879961013794
+      ],
+      "baseline_samples_us": [
+        134.97600555419922,
+        134.7551941871643,
+        134.17279720306396,
+        134.52160358428955,
+        134.47999954223633
+      ],
+      "paired_ratio": 1.106712930757172,
+      "peak_increment_bytes": 17891328,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        160.11840105056763,
+        159.14560556411743,
+        158.56640338897705,
+        159.33760404586792,
+        159.61600542068481
+      ],
+      "baseline_samples_us": [
+        134.97600555419922,
+        134.7551941871643,
+        134.17279720306396,
+        134.52160358428955,
+        134.47999954223633
+      ],
+      "paired_ratio": 1.1844759488466028,
+      "peak_increment_bytes": 9469952,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 128,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        155.90399503707886,
+        155.82400560379028,
+        155.55520057678223,
+        156.54720067977905,
+        155.54879903793335
+      ],
+      "baseline_samples_us": [
+        134.97600555419922,
+        134.7551941871643,
+        134.17279720306396,
+        134.52160358428955,
+        134.47999954223633
+      ],
+      "paired_ratio": 1.156668646396596,
+      "peak_increment_bytes": 5259264,
+      "baseline_peak_increment_bytes": 17891328
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        956.6656112670898,
+        955.247974395752,
+        956.7968368530273,
+        956.5792083740234,
+        956.4543724060059
+      ],
+      "baseline_samples_us": [
+        473.39839935302734,
+        471.88801765441895,
+        472.6816177368164,
+        473.5616207122803,
+        471.8592166900635
+      ],
+      "paired_ratio": 2.0241888005591124,
+      "peak_increment_bytes": 283115520,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        574.1119861602783,
+        573.1071949005127,
+        574.2879867553711,
+        573.3759880065918,
+        573.4943866729736
+      ],
+      "baseline_samples_us": [
+        473.39839935302734,
+        471.88801765441895,
+        472.6816177368164,
+        473.5616207122803,
+        471.8592166900635
+      ],
+      "paired_ratio": 1.2144982992982465,
+      "peak_increment_bytes": 71565312,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        580.0735950469971,
+        579.695987701416,
+        579.0016174316406,
+        578.8832187652588,
+        579.091215133667
+      ],
+      "baseline_samples_us": [
+        473.39839935302734,
+        471.88801765441895,
+        472.6816177368164,
+        473.5616207122803,
+        471.8592166900635
+      ],
+      "paired_ratio": 1.2253391558563738,
+      "peak_increment_bytes": 37879808,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 512,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        561.2639904022217,
+        561.3088130950928,
+        562.0096206665039,
+        560.3360176086426,
+        560.8543872833252
+      ],
+      "baseline_samples_us": [
+        473.39839935302734,
+        471.88801765441895,
+        472.6816177368164,
+        473.5616207122803,
+        471.8592166900635
+      ],
+      "paired_ratio": 1.188605345504393,
+      "peak_increment_bytes": 21037056,
+      "baseline_peak_increment_bytes": 37879808
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        55.58080077171326,
+        55.4144024848938,
+        55.11999726295471,
+        55.39199709892273,
+        55.347198247909546
+      ],
+      "baseline_samples_us": [
+        49.139198660850525,
+        48.59519898891449,
+        48.56640100479126,
+        48.30720126628876,
+        49.57759976387024
+      ],
+      "paired_ratio": 1.1349409493513203,
+      "peak_increment_bytes": 17631232,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        46.25920057296753,
+        46.614399552345276,
+        45.62239944934845,
+        47.63840138912201,
+        46.59520089626312
+      ],
+      "baseline_samples_us": [
+        49.139198660850525,
+        48.59519898891449,
+        48.56640100479126,
+        48.30720126628876,
+        49.57759976387024
+      ],
+      "paired_ratio": 0.9413910245512915,
+      "peak_increment_bytes": 4472832,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        54.37440276145935,
+        54.09280061721802,
+        54.53760027885437,
+        54.124802350997925,
+        53.98399829864502
+      ],
+      "baseline_samples_us": [
+        49.139198660850525,
+        48.59519898891449,
+        48.56640100479126,
+        48.30720126628876,
+        49.57759976387024
+      ],
+      "paired_ratio": 1.113130550809302,
+      "peak_increment_bytes": 2367488,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 32,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        55.37919998168945,
+        54.262399673461914,
+        54.127997159957886,
+        54.310399293899536,
+        54.630398750305176
+      ],
+      "baseline_samples_us": [
+        49.139198660850525,
+        48.59519898891449,
+        48.56640100479126,
+        48.30720126628876,
+        49.57759976387024
+      ],
+      "paired_ratio": 1.1166205880922562,
+      "peak_increment_bytes": 1314816,
+      "baseline_peak_increment_bytes": 4472832
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        46.246400475502014,
+        43.459200859069824,
+        43.0400013923645,
+        43.91680061817169,
+        44.55040097236633
+      ],
+      "baseline_samples_us": [
+        47.15200066566467,
+        45.41440010070801,
+        45.58719992637634,
+        46.26559913158417,
+        44.97919976711273
+      ],
+      "paired_ratio": 0.9569475928933893,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        43.97119879722595,
+        43.84320080280304,
+        43.139201402664185,
+        42.92159974575043,
+        43.87840032577515
+      ],
+      "baseline_samples_us": [
+        47.15200066566467,
+        45.41440010070801,
+        45.58719992637634,
+        46.26559913158417,
+        44.97919976711273
+      ],
+      "paired_ratio": 0.9463007482875524,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        44.6399986743927,
+        44.79359984397888,
+        43.74400079250336,
+        43.881601095199585,
+        44.32640075683594
+      ],
+      "baseline_samples_us": [
+        47.15200066566467,
+        45.41440010070801,
+        45.58719992637634,
+        46.26559913158417,
+        44.97919976711273
+      ],
+      "paired_ratio": 0.9595676168562718,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "decode",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        45.91679871082306,
+        46.52799963951111,
+        46.01919949054718,
+        45.366400480270386,
+        45.603200793266296
+      ],
+      "baseline_samples_us": [
+        47.15200066566467,
+        45.41440010070801,
+        45.58719992637634,
+        46.26559913158417,
+        44.97919976711273
+      ],
+      "paired_ratio": 1.0094763346919424,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed33",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027057139668613672,
+      "latency_samples_us": [
+        43.98399889469147,
+        42.80639886856079,
+        43.248000741004944,
+        43.30880045890808,
+        43.20639967918396
+      ],
+      "baseline_samples_us": [
+        46.50239944458008,
+        45.89119851589203,
+        46.3456004858017,
+        45.48799991607666,
+        45.078399777412415
+      ],
+      "paired_ratio": 0.9458436429094385,
+      "peak_increment_bytes": 551424,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed8",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027769298758357763,
+      "latency_samples_us": [
+        43.142399191856384,
+        43.06879937648773,
+        42.84160137176514,
+        43.53280067443848,
+        43.49760115146637
+      ],
+      "baseline_samples_us": [
+        46.50239944458008,
+        45.89119851589203,
+        46.3456004858017,
+        45.48799991607666,
+        45.078399777412415
+      ],
+      "paired_ratio": 0.9384980294548876,
+      "peak_increment_bytes": 139776,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed4",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0027674944140017033,
+      "latency_samples_us": [
+        45.0111985206604,
+        44.24319863319397,
+        44.00320053100586,
+        43.34399998188019,
+        44.39040124416351
+      ],
+      "baseline_samples_us": [
+        46.50239944458008,
+        45.89119851589203,
+        46.3456004858017,
+        45.48799991607666,
+        45.078399777412415
+      ],
+      "paired_ratio": 0.9640889770589156,
+      "peak_increment_bytes": 74240,
+      "baseline_peak_increment_bytes": 551424
+    },
+    {
+      "context": 8193,
+      "mode": "prefill",
+      "query_rows": 1,
+      "config": "fixed2",
+      "exact_target": true,
+      "exact_repeat": true,
+      "finite": true,
+      "reference_rel_l2": 0.0028279179241508245,
+      "latency_samples_us": [
+        45.05920112133026,
+        44.98240053653717,
+        45.235198736190796,
+        45.41440010070801,
+        45.29919922351837
+      ],
+      "baseline_samples_us": [
+        46.50239944458008,
+        45.89119851589203,
+        46.3456004858017,
+        45.48799991607666,
+        45.078399777412415
+      ],
+      "paired_ratio": 0.980196682397821,
+      "peak_increment_bytes": 41472,
+      "baseline_peak_increment_bytes": 551424
+    }
+  ],
+  "installed_source_unchanged": true,
+  "summary": {
+    "fixed33": {
+      "n": 27,
+      "exact": 27,
+      "max_reference_rel_l2": 0.0028290871996432543,
+      "max_peak_mib": 270.0,
+      "prefill_median_ratio": 1.5348327844033396,
+      "prefill_max_ratio": 4.797818850388133,
+      "decode_median_ratio": 0.9600881040691531
+    },
+    "fixed8": {
+      "n": 27,
+      "exact": 27,
+      "max_reference_rel_l2": 0.002884344896301627,
+      "max_peak_mib": 68.25,
+      "prefill_median_ratio": 1.0093366513646063,
+      "prefill_max_ratio": 1.4579639994914373,
+      "decode_median_ratio": 0.9579406312373189
+    },
+    "fixed4": {
+      "n": 27,
+      "exact": 27,
+      "max_reference_rel_l2": 0.002848848234862089,
+      "max_peak_mib": 36.125,
+      "prefill_median_ratio": 0.9978877122593256,
+      "prefill_max_ratio": 1.2495019691009643,
+      "decode_median_ratio": 0.9585580786479064
+    },
+    "fixed2": {
+      "n": 27,
+      "exact": 27,
+      "max_reference_rel_l2": 0.002853431971743703,
+      "max_peak_mib": 20.0625,
+      "prefill_median_ratio": 0.9849415937519606,
+      "prefill_max_ratio": 1.188605345504393,
+      "decode_median_ratio": 0.9763982354231739
+    }
+  },
+  "pass": true
+}

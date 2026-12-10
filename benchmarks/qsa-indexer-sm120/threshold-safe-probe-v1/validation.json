@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "normal_rows": 518,
+  "normal_exact": 518,
+  "normal_fallbacks": 0,
+  "forced_rows": 518,
+  "forced_exact": 518,
+  "forced_fallbacks": 133,
+  "graph_rows": 90,
+  "graph_exact": 90,
+  "graph_fallbacks": 66,
+  "invalid_cases_exact": true,
+  "strict_negative_children_pass": 2,
+  "failures": [],
+  "gate_pass": true,
+  "limitations": [
+    "synthetic score fixtures; not actual fused prepare or serving integration",
+    "rare fallback uses integer rank search; no timing claim for strict wrapper",
+    "invalid valid scores/geometry abort CUDA context; not a recoverable production request error"
+  ]
+}

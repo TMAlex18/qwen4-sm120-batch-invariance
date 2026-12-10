@@ -1,0 +1,2388 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "capability": [
+    12,
+    0
+  ],
+  "torch": "2.14.0+cu132",
+  "seed": 20261207,
+  "scope": "synthetic GDN core, BF16 input/conv state, FP32 recurrent state, no MTP or checkpoints",
+  "shape": {
+    "key_heads": 16,
+    "value_heads": 32,
+    "key_dim": 128,
+    "value_dim": 128,
+    "width": 4
+  },
+  "lengths": [
+    1,
+    1,
+    65,
+    129
+  ],
+  "source_sha256": {
+    "gdn_prefill_conv.py": "bfc466c0ae59d78f721cad75d4ed4c6954e8572d32f43e6ecde02c2466bf43fc",
+    "chunk.py": "f605e9b14c31813031c6d82fa97ce31e251f373ac9aa56c73556900309e986aa",
+    "causal_conv1d.py": "f94ea0c6a966dbbca3964a4e4c6ae381afbc8e00aee7b6084eb3c55fa2a29063",
+    "fused_recurrent.py": "0e9da0158383f5c15526e42e752e9b1f2d1c7e3a0d06cfd73bfa070936d1a9e2",
+    "fused_gdn_prefill_post_conv.py": "0dec3bfe89978bcc3974bbb184fc14beec460deb1289efb073265e2904479cef",
+    "fused_sigmoid_gating.py": "430abe3e578b7c849f89b73835737ba6faf8d7ae6dacffaaaa306b6fc12883a5"
+  },
+  "probe_sha256": "69ac07b2d8edbcededb68e0f1d8c6baf109211ffa85850bd89e3ec15fb12455a",
+  "rows": [
+    {
+      "group": "decode",
+      "condition": "batch",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "batch",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "repeat",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "repeat",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "reordered",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "reordered",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "relocated",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "relocated",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "strided_SD",
+      "request": 0,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "strided_SD",
+      "request": 1,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "decode",
+      "condition": "companions_changed",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "batch",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "batch",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "repeat",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "repeat",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "reordered",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "reordered",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "relocated",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "relocated",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "strided_SD",
+      "request": 2,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "strided_SD",
+      "request": 3,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "prefill",
+      "condition": "companions_changed",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 1,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 2,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 3,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "strided_SD",
+      "request": 0,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "strided_SD",
+      "request": 1,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "strided_SD",
+      "request": 2,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "strided_SD",
+      "request": 3,
+      "route": "split",
+      "layout": "SD",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "mixed",
+      "condition": "companions_changed",
+      "request": 0,
+      "route": "split",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "shared_conv",
+      "request": 0,
+      "route": "shared_conv",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "shared_conv",
+      "request": 1,
+      "route": "shared_conv",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "shared_conv",
+      "request": 2,
+      "route": "shared_conv",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "shared_conv",
+      "request": 3,
+      "route": "shared_conv",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "k": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "q": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "v": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "packed_decode",
+      "request": 0,
+      "route": "packed_decode",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "recurrent_state": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 3.845852702966113e-08
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "packed_decode",
+      "request": 1,
+      "route": "packed_decode",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "conv": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "output": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 5.032583416664238e-08
+        },
+        "recurrent_state": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 4.4475374494368225e-08
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "fused_prefill",
+      "request": 2,
+      "route": "fused_prefill",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 3.140294069226002e-08
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 6.158241916409679e-08
+        },
+        "k": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.003277264768257737
+        },
+        "output": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.006378608755767345
+        },
+        "q": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.003283838042989373
+        },
+        "recurrent_state": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.004441464319825172
+        },
+        "v": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.002732087392359972
+        }
+      }
+    },
+    {
+      "group": "route_control",
+      "condition": "fused_prefill",
+      "request": 3,
+      "route": "fused_prefill",
+      "layout": "DS",
+      "slots_untouched": true,
+      "checks": {
+        "beta": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 3.230957545952151e-08
+        },
+        "conv_state": {
+          "exact": true,
+          "finite": true,
+          "rel_l2": 0.0
+        },
+        "g": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 6.124380291794296e-08
+        },
+        "k": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.0032794077415019274
+        },
+        "output": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.0063035571947693825
+        },
+        "q": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.003275359980762005
+        },
+        "recurrent_state": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.004481916781514883
+        },
+        "v": {
+          "exact": false,
+          "finite": true,
+          "rel_l2": 0.0027337365318089724
+        }
+      }
+    }
+  ],
+  "conv_reference": [
+    {
+      "request": 0,
+      "mode": "decode",
+      "conv": {
+        "exact": false,
+        "finite": true,
+        "rel_l2": 0.002715651411563158
+      },
+      "state": {
+        "exact": true,
+        "finite": true,
+        "rel_l2": 0.0
+      }
+    },
+    {
+      "request": 1,
+      "mode": "decode",
+      "conv": {
+        "exact": false,
+        "finite": true,
+        "rel_l2": 0.0029175428207963705
+      },
+      "state": {
+        "exact": true,
+        "finite": true,
+        "rel_l2": 0.0
+      }
+    },
+    {
+      "request": 2,
+      "mode": "prefill",
+      "conv": {
+        "exact": false,
+        "finite": true,
+        "rel_l2": 0.002733297646045685
+      },
+      "state": {
+        "exact": true,
+        "finite": true,
+        "rel_l2": 0.0
+      }
+    },
+    {
+      "request": 3,
+      "mode": "prefill",
+      "conv": {
+        "exact": false,
+        "finite": true,
+        "rel_l2": 0.002727838233113289
+      },
+      "state": {
+        "exact": true,
+        "finite": true,
+        "rel_l2": 0.0
+      }
+    }
+  ],
+  "groups": {
+    "decode": {
+      "rows": 11,
+      "exact": 11,
+      "per_field": {
+        "conv": {
+          "n": 11,
+          "exact": 11
+        },
+        "conv_state": {
+          "n": 11,
+          "exact": 11
+        },
+        "output": {
+          "n": 11,
+          "exact": 11
+        },
+        "recurrent_state": {
+          "n": 11,
+          "exact": 11
+        }
+      }
+    },
+    "mixed": {
+      "rows": 21,
+      "exact": 21,
+      "per_field": {
+        "beta": {
+          "n": 10,
+          "exact": 10
+        },
+        "conv": {
+          "n": 21,
+          "exact": 21
+        },
+        "conv_state": {
+          "n": 21,
+          "exact": 21
+        },
+        "g": {
+          "n": 10,
+          "exact": 10
+        },
+        "k": {
+          "n": 10,
+          "exact": 10
+        },
+        "output": {
+          "n": 21,
+          "exact": 21
+        },
+        "q": {
+          "n": 10,
+          "exact": 10
+        },
+        "recurrent_state": {
+          "n": 21,
+          "exact": 21
+        },
+        "v": {
+          "n": 10,
+          "exact": 10
+        }
+      }
+    },
+    "prefill": {
+      "rows": 11,
+      "exact": 11,
+      "per_field": {
+        "beta": {
+          "n": 11,
+          "exact": 11
+        },
+        "conv": {
+          "n": 11,
+          "exact": 11
+        },
+        "conv_state": {
+          "n": 11,
+          "exact": 11
+        },
+        "g": {
+          "n": 11,
+          "exact": 11
+        },
+        "k": {
+          "n": 11,
+          "exact": 11
+        },
+        "output": {
+          "n": 11,
+          "exact": 11
+        },
+        "q": {
+          "n": 11,
+          "exact": 11
+        },
+        "recurrent_state": {
+          "n": 11,
+          "exact": 11
+        },
+        "v": {
+          "n": 11,
+          "exact": 11
+        }
+      }
+    },
+    "route_control": {
+      "rows": 8,
+      "exact": 4,
+      "per_field": {
+        "beta": {
+          "n": 4,
+          "exact": 2
+        },
+        "conv": {
+          "n": 6,
+          "exact": 6
+        },
+        "conv_state": {
+          "n": 8,
+          "exact": 8
+        },
+        "g": {
+          "n": 4,
+          "exact": 2
+        },
+        "k": {
+          "n": 4,
+          "exact": 2
+        },
+        "output": {
+          "n": 8,
+          "exact": 5
+        },
+        "q": {
+          "n": 4,
+          "exact": 2
+        },
+        "recurrent_state": {
+          "n": 8,
+          "exact": 4
+        },
+        "v": {
+          "n": 4,
+          "exact": 2
+        }
+      }
+    }
+  },
+  "fused_supported": true
+}

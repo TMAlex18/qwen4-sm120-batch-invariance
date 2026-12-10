@@ -1,0 +1,234 @@
+--- a/vllm/v1/qwen4_bi.py
++++ b/vllm/v1/qwen4_bi.py
+@@ -16,11 +16,16 @@
+     return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_hc_down") is True
+ 
+ 
++def threshold_enabled(config):
++    extra = getattr(config, "additional_config", None)
++    return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_threshold") is True
++
++
+ def require_config(config, global_bi):
+     """Fail closed for modes outside the first integration experiment."""
+     if not enabled(config):
+-        if hc_down_enabled(config):
+-            raise ValueError("HC down tile requires the main Qwen4 BI opt-in")
++        if hc_down_enabled(config) or threshold_enabled(config):
++            raise ValueError("HC down/threshold requires the main Qwen4 BI opt-in")
+         return False
+     model, cache, sched, parallel = (
+         config.model_config, config.cache_config, config.scheduler_config, config.parallel_config
+@@ -59,6 +64,8 @@
+     for ok, reason in checks:
+         if not ok:
+             raise ValueError("Experimental Qwen4 SM120 BI: " + reason)
++    if threshold_enabled(config) and not hc_down_enabled(config):
++        raise ValueError("Experimental threshold requires bounded HC down 258")
+     if hc_down_enabled(config):
+         if not (
+             config.additional_config.get("qwen4_sm120_bi_long_context") is True
+--- a/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
+@@ -111,6 +111,14 @@
+         super().__init__()
+         self._qwen4_sm120_bi = require_indexer_config(vllm_config)
+         self._qwen4_sm120_bi_long = self._qwen4_sm120_bi and long_indexer_enabled(vllm_config)
++        from vllm.v1.qwen4_bi import threshold_enabled, require_config
++
++        self._qwen4_sm120_bi_threshold = threshold_enabled(vllm_config)
++        if self._qwen4_sm120_bi_threshold and not (
++            require_config(vllm_config, envs.VLLM_BATCH_INVARIANT)
++            and self._qwen4_sm120_bi_long
++        ):
++            raise ValueError("Unsupported Qwen4 threshold indexer configuration")
+         if vllm_config.cache_config is None:
+             raise ValueError("QSA requires a paged KV cache")
+         if vllm_config.model_config.dtype != torch.bfloat16:
+@@ -450,6 +458,7 @@
+                 block_indices[decode_slice],
+                 self.topk_backend,
+                 bi_canonical=self._qwen4_sm120_bi_long,
++                bi_threshold=self._qwen4_sm120_bi_threshold,
+             )
+ 
+         # Prefill requests follow the leading decode rows in the reordered batch.
+@@ -469,6 +478,7 @@
+                 compressed_metadata.max_seq_len,
+                 self.topk_backend,
+                 bi_canonical=self._qwen4_sm120_bi_long,
++                bi_threshold=self._qwen4_sm120_bi_threshold,
+             )
+         return out, main_outputs
+ 
+--- a/vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py
+@@ -580,12 +580,22 @@
+     prefill: bool,
+     *,
+     bi_canonical: bool = False,
++    bi_threshold: bool = False,
+ ) -> None:
++    if bi_threshold and not bi_canonical:
++        raise ValueError("Threshold requires canonical Qwen4 BI")
+     if bi_canonical:
+         if (not envs.VLLM_BATCH_INVARIANT or current_platform.get_device_capability() != (12, 0)
+                 or token_topk != 2048 or compress_ratio != 4 or topk_backend != "auto"
+                 or logits.shape[0] > 1024):
+             raise ValueError("Unsupported experimental Qwen4 canonical selection")
++        if bi_threshold:
++            if logits.shape[0] > 258:
++                raise ValueError("Unsupported Qwen4 threshold row count")
++            from vllm.v1.qwen4_bi_qsa_threshold_safe import strict_select
++
++            strict_select(logits, visible_blocks, block_indices)
++            return
+         from vllm.v1.qwen4_bi_qsa_topk import canonical_qsa_topk
+ 
+         canonical_qsa_topk(logits, visible_blocks, block_indices, 512)
+@@ -633,6 +643,7 @@
+     topk_backend: str = "auto",
+     *,
+     bi_canonical: bool = False,
++    bi_threshold: bool = False,
+ ) -> None:
+     """Score and select compressed blocks for a request-major decode batch.
+ 
+@@ -653,6 +664,8 @@
+         topk_backend: One of QSA_TOPK_BACKENDS.
+ 
+     """
++    if bi_threshold and (not bi_canonical or q.shape[0] > 258):
++        raise ValueError("Unsupported Qwen4 threshold geometry")
+     if bi_canonical and (
+         q.dtype != torch.float8_e4m3fn or k_cache.dtype != q.dtype
+         or q.shape[1:] != (4,128) or k_cache.shape[1:] != (272,1,128)
+@@ -710,6 +723,7 @@
+         topk_backend,
+         prefill=False,
+         bi_canonical=bi_canonical,
++        bi_threshold=bi_threshold,
+     )
+ 
+ 
+@@ -727,6 +741,7 @@
+     topk_backend: str = "auto",
+     *,
+     bi_canonical: bool = False,
++    bi_threshold: bool = False,
+ ) -> None:
+     """Score and select compressed prefill blocks in bounded chunks.
+ 
+@@ -746,6 +761,8 @@
+         topk_backend: One of QSA_TOPK_BACKENDS.
+ 
+     """
++    if bi_threshold and (not bi_canonical or q.shape[0] > 258):
++        raise ValueError("Unsupported Qwen4 threshold geometry")
+     if bi_canonical and (
+         q.dtype != torch.float8_e4m3fn or k_cache.dtype != q.dtype
+         or q.shape[1:] != (4,128) or k_cache.shape[1:] != (272,1,128)
+@@ -798,6 +815,7 @@
+             topk_backend,
+             prefill=True,
+             bi_canonical=bi_canonical,
++            bi_threshold=bi_threshold,
+         )
+ 
+ 
+--- /dev/null
++++ b/vllm/v1/qwen4_bi_qsa_threshold_safe.py
+@@ -0,0 +1,93 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Isolated graph-safe threshold candidate; not an accepted serving overlay.
++
++Status 1: certified fast path; 2: exact finite-score cutoff recovery;
++0: unsupported geometry/value domain. Strict caller enqueues a CUDA assertion.
++"""
++import torch
++from vllm.triton_utils import tl, triton
++
++@triton.jit
++def _order_key(bits):
++    # Signed zeros tie. All valid finite IEEE binary32 values map monotonically
++    # to unsigned integer keys, including subnormals (no float FTZ arithmetic).
++    bits=tl.where((bits&0x7fffffff)==0,0,bits).to(tl.uint32)
++    return tl.where((bits&0x80000000)!=0,~bits,bits^0x80000000).to(tl.uint32)
++
++@triton.jit
++def _select(logits,visible,cutoffs,output,status,s0,s1,o0,o1,
++            WIDTH:tl.constexpr,BLOCK:tl.constexpr,K:tl.constexpr):
++    row=tl.program_id(0);v=tl.load(visible+row)
++    ids=tl.arange(0,BLOCK);valid=(ids<WIDTH)&(ids<v)
++    x=tl.load(logits+row*s0+ids*s1,valid,other=0.)
++    raw=x.to(tl.uint32,bitcast=True)
++    finite=tl.sum((valid&((raw&0x7f800000)==0x7f800000)).to(tl.int32),0)==0
++    out_ids=tl.arange(0,K)
++    if (v>=0)&(v<=WIDTH)&finite:
++        if v<=K:
++            tl.store(output+row*o0+out_ids*o1,tl.where(out_ids<v,out_ids,-1))
++            tl.store(status+row,1)
++        else:
++            key=_order_key(raw)
++            cut_raw=tl.load(cutoffs+row).to(tl.uint32,bitcast=True)
++            threshold=_order_key(cut_raw)
++            above=tl.sum((valid&(key>threshold)).to(tl.int32),0)
++            equal=tl.sum((valid&(key==threshold)).to(tl.int32),0)
++            fast=((cut_raw&0x7f800000)!=0x7f800000)&(above<K)&(above+equal>=K)
++            result=tl.full((),1,tl.int32)
++            if not fast:
++                # Highest integer order key whose upper-tail cardinality is
++                # at least K. A monotone 32-bit search, only on rejected cutoffs.
++                threshold=tl.full((),0,tl.uint32)
++                for i in range(32):
++                    trial=threshold|(tl.full((),1,tl.uint32)<<(31-i))
++                    n=tl.sum((valid&(key>=trial)).to(tl.int32),0)
++                    threshold=tl.where(n>=K,trial,threshold).to(tl.uint32)
++                result=tl.full((),2,tl.int32)
++            greater=valid&(key>threshold);tied=valid&(key==threshold)
++            n_gt=tl.sum(greater.to(tl.int32),0)
++            n_eq=tl.sum(tied.to(tl.int32),0)
++            rank_tie=tl.cumsum(tied.to(tl.int32),0)
++            keep=greater|(tied&(rank_tie<=K-n_gt))
++            rank=tl.cumsum(keep.to(tl.int32),0)-1
++            if (n_gt<K)&(n_gt+n_eq>=K)&(tl.sum(keep.to(tl.int32),0)==K):
++                tl.store(output+row*o0+rank*o1,ids,keep)
++                tl.store(status+row,result)
++            else:
++                tl.store(output+row*o0+out_ids*o1,-1)
++                tl.store(status+row,0)
++    else:
++        tl.store(output+row*o0+out_ids*o1,-1)
++        tl.store(status+row,0)
++
++def _geometry(logits,visible,output):
++    if (logits.ndim!=2 or logits.dtype!=torch.float32 or not logits.is_cuda
++        or not 1<=logits.shape[0]<=258 or not 1<=logits.shape[1]<=4896
++        or visible.shape!=(logits.shape[0],) or visible.dtype!=torch.int32
++        or output.shape!=(logits.shape[0],512) or output.dtype!=torch.int32
++        or visible.device!=logits.device or output.device!=logits.device
++        or not logits.is_contiguous() or not visible.is_contiguous() or not output.is_contiguous()):
++        raise ValueError("unsupported threshold recovery geometry")
++    return logits.shape
++
++def select_with_status(logits,visible,output,cutoff=None):
++    rows,width=_geometry(logits,visible,output)
++    if cutoff is None:
++        if width>512:
++            ids=torch.arange(width,device=logits.device,dtype=torch.int32)
++            masked=torch.where(ids[None,:]<visible[:,None],logits,-torch.inf)
++            cutoff=torch.topk(masked,512,dim=-1,largest=True,sorted=False).values.amin(-1).contiguous()
++        else:cutoff=torch.empty((rows,),dtype=torch.float32,device=logits.device)
++    if (cutoff.shape!=(rows,) or cutoff.dtype!=torch.float32 or cutoff.device!=logits.device or not cutoff.is_contiguous()):
++        raise ValueError("unsupported cutoff geometry")
++    status=torch.empty((rows,),dtype=torch.int32,device=logits.device)
++    _select[(rows,)](logits,visible,cutoff,output,status,*logits.stride(),*output.stride(),
++                    WIDTH=width,BLOCK=triton.next_power_of_2(width),K=512,num_warps=8)
++    return status
++
++def strict_select(logits,visible,output,cutoff=None):
++    status=select_with_status(logits,visible,output,cutoff)
++    # No host read or synchronize. Stream-ordered assertion before consumers;
++    # malformed inputs poison the CUDA context, so negative tests use a child.
++    torch._assert_async((status!=0).all(),"Qwen4 threshold invalid score or geometry")
++    return status

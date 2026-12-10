@@ -1,0 +1,30 @@
+{
+  "bi_eager.json": {
+    "bytes": 27429414,
+    "sha256": "72afcb95861df4f9181ff2192700e0b0702d855df20cc7909c0b1c2b12ceccc6",
+    "archive": "bi_eager.json.gz",
+    "compressed_bytes": 3233207
+  },
+  "bi_graph.json": {
+    "bytes": 18024295,
+    "sha256": "b9822bafbb39914e1cfc81af4414c0a1d6ec7efd6ffc73be33448881aa2b3662",
+    "archive": "bi_graph.json.gz",
+    "compressed_bytes": 2063738
+  },
+  "off_eager.json": {
+    "bytes": 24621475,
+    "sha256": "64973cc29ff8ca616ce51aef63016fa45157bb77969fee50e40866f6370b6ab4",
+    "archive": "off_eager.json.gz",
+    "compressed_bytes": 2961101
+  },
+  "journal.json": {
+    "bytes": 1867,
+    "sha256": "b9978972f8976a615084bc2fb75d1e21aba84271b9d233cbdf056d802784101d",
+    "archive": "journal.json"
+  },
+  "validation.json": {
+    "bytes": 2836278,
+    "sha256": "1da25a037caddcd5540d1867c378dc7e8554571d7ab685a31200141c3669eabc",
+    "archive": "validation.json"
+  }
+}

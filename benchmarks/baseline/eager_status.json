@@ -1,0 +1,21 @@
+{
+  "mode": "eager",
+  "calls": 514,
+  "one_token_calls": 466,
+  "one_iteration_verified": 466,
+  "total_outputs": 1021,
+  "graph_config": {
+    "mode": "NONE",
+    "prefill_sizes": null,
+    "decode_sizes": null
+  },
+  "metrics_end": {
+    "vllm:spec_decode_num_draft_tokens": 4902,
+    "vllm:spec_decode_num_accepted_tokens": 2268,
+    "vllm:prefix_cache_queries": 33750,
+    "vllm:prefix_cache_hits": 0,
+    "iterations": 1220,
+    "iteration_tokens": 38581.0
+  },
+  "seconds": 615.1113856430002
+}

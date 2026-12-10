@@ -1,0 +1,1002 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "cases": 39,
+  "exact_cases": 39,
+  "graph_cases": 11,
+  "failed": [],
+  "rows": [
+    {
+      "name": "dec_1_4352_under",
+      "rows": 1,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 140,
+      "pattern": "under",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 108.67839654286702,
+        "threshold": 44.85866626103719,
+        "compact_only": 13.2533331712087
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 205824,
+        "threshold": 40960,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 87.59552001953125,
+        "threshold": 34.83583927154541,
+        "compact_only": 4.056960046291351
+      },
+      "threshold_speedup": 2.4226845245566655,
+      "compact_only_speedup": 8.200080322356794,
+      "graph_threshold_speedup": 2.5145230271825536
+    },
+    {
+      "name": "dec_1_4352_competitive",
+      "rows": 1,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 140,
+      "pattern": "competitive",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 110.98453203837077,
+        "threshold": 47.8218674659729,
+        "compact_only": 13.309866189956665
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 205824,
+        "threshold": 40960,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 87.62368202209473,
+        "threshold": 36.95103883743286,
+        "compact_only": 6.161280274391174
+      },
+      "threshold_speedup": 2.320790423279487,
+      "compact_only_speedup": 8.338515989147757,
+      "graph_threshold_speedup": 2.3713455637227843
+    },
+    {
+      "name": "dec_2_4352_under",
+      "rows": 2,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 30,
+      "pattern": "under",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 135.46239535013834,
+        "threshold": 47.67893155415853,
+        "compact_only": 13.4442667166392
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 472064,
+        "threshold": 64512,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 104.07679557800293,
+        "threshold": 34.851839542388916,
+        "compact_only": 4.056319892406464
+      },
+      "threshold_speedup": 2.841137394118543,
+      "compact_only_speedup": 10.07584855353132,
+      "graph_threshold_speedup": 2.986264052186354
+    },
+    {
+      "name": "dec_2_4352_competitive",
+      "rows": 2,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 30,
+      "pattern": "competitive",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 136.66346867879233,
+        "threshold": 49.507200717926025,
+        "compact_only": 13.648000359535217
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 472064,
+        "threshold": 64512,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 104.06784057617188,
+        "threshold": 38.93183946609497,
+        "compact_only": 6.159359812736511
+      },
+      "threshold_speedup": 2.7604765912225764,
+      "compact_only_speedup": 10.013442634716226,
+      "graph_threshold_speedup": 2.673077922937668
+    },
+    {
+      "name": "dec_2_4352_mixed",
+      "rows": 2,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 30,
+      "pattern": "mixed",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 133.81333351135254,
+        "threshold": 49.892266591389976,
+        "compact_only": 13.768532872200012
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 472064,
+        "threshold": 64512,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 104.06271934509277,
+        "threshold": 38.922879695892334,
+        "compact_only": 6.167680025100708
+      },
+      "threshold_speedup": 2.6820455884929673,
+      "compact_only_speedup": 9.718779390179943,
+      "graph_threshold_speedup": 2.6735616726753872
+    },
+    {
+      "name": "dec_3_4352_under",
+      "rows": 3,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 137.53600120544434,
+        "threshold": 47.44426806767782,
+        "compact_only": 13.633066415786743
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 686592,
+        "threshold": 88064,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 106.15360260009766,
+        "threshold": 34.830079078674316,
+        "compact_only": 4.090879857540131
+      },
+      "threshold_speedup": 2.898896048080105,
+      "compact_only_speedup": 10.088412761356548,
+      "graph_threshold_speedup": 3.047756577305423
+    },
+    {
+      "name": "dec_3_4352_competitive",
+      "rows": 3,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "competitive",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 137.82080014546713,
+        "threshold": 49.9071995417277,
+        "compact_only": 13.357866803805033
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 686592,
+        "threshold": 88064,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 105.56480407714844,
+        "threshold": 40.97856044769287,
+        "compact_only": 6.168320178985596
+      },
+      "threshold_speedup": 2.7615414491497234,
+      "compact_only_speedup": 10.317575565748898,
+      "graph_threshold_speedup": 2.5760984017946837
+    },
+    {
+      "name": "dec_3_4352_mixed",
+      "rows": 3,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "mixed",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 137.6490592956543,
+        "threshold": 49.7439980506897,
+        "compact_only": 13.702399532000223
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 686592,
+        "threshold": 88064,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 106.15743637084961,
+        "threshold": 38.94399881362915,
+        "compact_only": 6.16703987121582
+      },
+      "threshold_speedup": 2.767149097171248,
+      "compact_only_speedup": 10.045617117950203,
+      "graph_threshold_speedup": 2.725899743343714
+    },
+    {
+      "name": "dec_4_4352_under",
+      "rows": 4,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 141.20640754699707,
+        "threshold": 47.22346862157186,
+        "compact_only": 13.892267147699991
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 900608,
+        "threshold": 111616,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 106.03967666625977,
+        "threshold": 34.87936019897461,
+        "compact_only": 4.06143993139267
+      },
+      "threshold_speedup": 2.9901744126117293,
+      "compact_only_speedup": 10.164389011938578,
+      "graph_threshold_speedup": 3.0401841106413743
+    },
+    {
+      "name": "dec_4_4352_competitive",
+      "rows": 4,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "competitive",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 139.4528071085612,
+        "threshold": 50.04160006841024,
+        "compact_only": 13.294933239618937
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 900608,
+        "threshold": 111616,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 104.3558406829834,
+        "threshold": 40.97280025482178,
+        "compact_only": 6.156160235404968
+      },
+      "threshold_speedup": 2.7867375726979113,
+      "compact_only_speedup": 10.489169414780621,
+      "graph_threshold_speedup": 2.546954077679925
+    },
+    {
+      "name": "dec_4_4352_mixed",
+      "rows": 4,
+      "width": 4352,
+      "prefill": false,
+      "observed_shape_calls": 20,
+      "pattern": "mixed",
+      "graph": true,
+      "exact": true,
+      "median_us": {
+        "reference": 141.5189266204834,
+        "threshold": 50.04053513209025,
+        "compact_only": 13.425067067146301
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 900608,
+        "threshold": 111616,
+        "compact_only": 512
+      },
+      "graph_median_us": {
+        "reference": 106.25215530395508,
+        "threshold": 40.98624229431152,
+        "compact_only": 6.168959736824036
+      },
+      "threshold_speedup": 2.828085795783775,
+      "compact_only_speedup": 10.541394386535856,
+      "graph_threshold_speedup": 2.5923858679452985
+    },
+    {
+      "name": "pre_64_64_under",
+      "rows": 64,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 69.46667035420735,
+        "threshold": 16.500266393025715,
+        "compact_only": 13.414399822553
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 103424,
+        "threshold": 1024,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 4.210033262467164,
+      "compact_only_speedup": 5.178514974439357,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_64_2048_under",
+      "rows": 64,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 95.1189359029134,
+        "threshold": 45.12213468551636,
+        "compact_only": 13.642666737238565
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 2260992,
+        "threshold": 925696,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.1080327109046415,
+      "compact_only_speedup": 6.972165906778324,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_64_2048_competitive",
+      "rows": 64,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 95.0762669245402,
+        "threshold": 45.088001092274986,
+        "compact_only": 13.285332918167114
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 2260992,
+        "threshold": 925696,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.1086822352129024,
+      "compact_only_speedup": 7.15648358307435,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_64_2048_mixed",
+      "rows": 64,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 97.01120058695476,
+        "threshold": 45.0058658917745,
+        "compact_only": 13.449600338935852
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 2260992,
+        "threshold": 925696,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.155523478211426,
+      "compact_only_speedup": 7.212942997727053,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_64_under",
+      "rows": 128,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 69.80373064676921,
+        "threshold": 16.284799575805664,
+        "compact_only": 13.16480040550232
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 205824,
+        "threshold": 1024,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 4.286434740681528,
+      "compact_only_speedup": 5.302300718330242,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_1088_under",
+      "rows": 128,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 95.22559642791748,
+        "threshold": 45.724801222483315,
+        "compact_only": 13.531733552614847
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 2409472,
+        "threshold": 1348096,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.082580872567996,
+      "compact_only_speedup": 7.037205991209919,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_1088_competitive",
+      "rows": 128,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 93.25439929962158,
+        "threshold": 45.7045316696167,
+        "compact_only": 13.244799772898356
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 2409472,
+        "threshold": 1348096,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.0403753390085586,
+      "compact_only_speedup": 7.040831186473629,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_1088_mixed",
+      "rows": 128,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 95.11573314666748,
+        "threshold": 46.09386523564657,
+        "compact_only": 13.511466979980469
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 2409472,
+        "threshold": 1348096,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.063522611098146,
+      "compact_only_speedup": 7.039630358983046,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_2048_under",
+      "rows": 128,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 95.19039789835612,
+        "threshold": 45.57760159174601,
+        "compact_only": 13.461333513259888
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 4489216,
+        "threshold": 1843200,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.0885345997582037,
+      "compact_only_speedup": 7.071394361085417,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_2048_competitive",
+      "rows": 128,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 94.78293259938557,
+        "threshold": 45.469868183135986,
+        "compact_only": 13.380266229311625
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 4489216,
+        "threshold": 1843200,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.0845218248189026,
+      "compact_only_speedup": 7.083785253222265,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_2048_mixed",
+      "rows": 128,
+      "width": 2048,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 96.94826602935791,
+        "threshold": 45.555198192596436,
+        "compact_only": 13.446399569511414
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 4489216,
+        "threshold": 1843200,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.128149363317089,
+      "compact_only_speedup": 7.20997955833322,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_4096_under",
+      "rows": 128,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 101.03039741516113,
+        "threshold": 46.25493288040161,
+        "compact_only": 13.375999530156454
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 8978432,
+        "threshold": 2899968,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.1842080643893462,
+      "compact_only_speedup": 7.55311011991187,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_4096_competitive",
+      "rows": 128,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 101.09333197275798,
+        "threshold": 49.877333641052246,
+        "compact_only": 13.65653375784556
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 8978432,
+        "threshold": 2899968,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.0268391390022438,
+      "compact_only_speedup": 7.402561569818603,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_128_4096_mixed",
+      "rows": 128,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 103.09013525644939,
+        "threshold": 47.97653357187907,
+        "compact_only": 13.751467068990072
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 8978432,
+        "threshold": 2899968,
+        "compact_only": 512
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.1487616461910157,
+      "compact_only_speedup": 7.4966645187203635,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_64_under",
+      "rows": 192,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 70.39466698964436,
+        "threshold": 16.21333360671997,
+        "compact_only": 13.287466764450073
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 308224,
+        "threshold": 2048,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 4.341776262499635,
+      "compact_only_speedup": 5.297824501656074,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_1088_under",
+      "rows": 192,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 99.17333126068115,
+        "threshold": 45.5509344736735,
+        "compact_only": 13.500799735387167
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 3609600,
+        "threshold": 2019840,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.1771964155422348,
+      "compact_only_speedup": 7.345737526995257,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_1088_competitive",
+      "rows": 192,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 99.89226659138997,
+        "threshold": 45.55306831995646,
+        "compact_only": 13.121066490809122
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 3609600,
+        "threshold": 2019840,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.1928767978869144,
+      "compact_only_speedup": 7.613120980780124,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_1088_mixed",
+      "rows": 192,
+      "width": 1088,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 99.12106990814209,
+        "threshold": 45.779200394948326,
+        "compact_only": 13.342932860056559
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 3609600,
+        "threshold": 2019840,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.165198803233793,
+      "compact_only_speedup": 7.428731819888805,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_4096_under",
+      "rows": 192,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 113.25013637542725,
+        "threshold": 53.979734579722084,
+        "compact_only": 13.330133756001791
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 13434880,
+        "threshold": 4341760,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.0980121013409088,
+      "compact_only_speedup": 8.495798950587217,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_4096_competitive",
+      "rows": 192,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 114.33813571929932,
+        "threshold": 60.45759916305542,
+        "compact_only": 13.116799791653952
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 13434880,
+        "threshold": 4341760,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 1.8912119783474524,
+      "compact_only_speedup": 8.716923147066039,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_192_4096_mixed",
+      "rows": 192,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 113.30133279164632,
+        "threshold": 65.00053405761719,
+        "compact_only": 13.260799646377563
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 13434880,
+        "threshold": 4341760,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 1.7430831059205572,
+      "compact_only_speedup": 8.544079981073894,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_64_under",
+      "rows": 256,
+      "width": 64,
+      "prefill": true,
+      "observed_shape_calls": 50,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 70.60693105061848,
+        "threshold": 16.10773305098216,
+        "compact_only": 13.283200065294901
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 410624,
+        "threshold": 2048,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 4.383418251788899,
+      "compact_only_speedup": 5.315506105723247,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_1024_under",
+      "rows": 256,
+      "width": 1024,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 97.12320168813069,
+        "threshold": 46.049066384633385,
+        "compact_only": 13.5861337184906
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 4596224,
+        "threshold": 2625536,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.109124230161174,
+      "compact_only_speedup": 7.148700557535874,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_1024_competitive",
+      "rows": 256,
+      "width": 1024,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 97.06772963205974,
+        "threshold": 47.957332928975426,
+        "compact_only": 13.424000144004822
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 4596224,
+        "threshold": 2625536,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.0240435341935417,
+      "compact_only_speedup": 7.230909459980178,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_1024_mixed",
+      "rows": 256,
+      "width": 1024,
+      "prefill": true,
+      "observed_shape_calls": 20,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 97.18186855316162,
+        "threshold": 47.91680177052816,
+        "compact_only": 13.268267114957174
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 4596224,
+        "threshold": 2625536,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 2.028137625264768,
+      "compact_only_speedup": 7.324382883700732,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_4096_under",
+      "rows": 256,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "under",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 117.53493150075276,
+        "threshold": 94.80000336964925,
+        "compact_only": 13.375999530156454
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 17891328,
+        "threshold": 6584832,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 1.2398199084704065,
+      "compact_only_speedup": 8.787001766542227,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_4096_competitive",
+      "rows": 256,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "competitive",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 121.36106491088867,
+        "threshold": 98.66453011830647,
+        "compact_only": 13.607466220855713
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 17891328,
+        "threshold": 6584832,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 1.2300374285000626,
+      "compact_only_speedup": 8.918711458925586,
+      "graph_threshold_speedup": null
+    },
+    {
+      "name": "pre_256_4096_mixed",
+      "rows": 256,
+      "width": 4096,
+      "prefill": true,
+      "observed_shape_calls": 10,
+      "pattern": "mixed",
+      "graph": false,
+      "exact": true,
+      "median_us": {
+        "reference": 121.30773067474365,
+        "threshold": 98.2805331548055,
+        "compact_only": 13.46986691157023
+      },
+      "peak_incremental_allocated_bytes": {
+        "reference": 17891328,
+        "threshold": 6584832,
+        "compact_only": 1024
+      },
+      "graph_median_us": null,
+      "threshold_speedup": 1.234300698019893,
+      "compact_only_speedup": 9.00585963255092,
+      "graph_threshold_speedup": null
+    }
+  ],
+  "gate_pass": true,
+  "limitations": [
+    "synthetic score values and visibility; observed V4 256 geometries, not real paged scorer",
+    "warm repeated call CUDA event envelopes including launch gaps; graph repeated same input (changing-input correctness is separate smoke)",
+    "peak incremental PyTorch allocated bytes, not reserved or total device memory",
+    "compact-only uses precomputed cutoff; not a complete selection path",
+    "numerical/measurement gate, not speedup or production acceptance"
+  ]
+}

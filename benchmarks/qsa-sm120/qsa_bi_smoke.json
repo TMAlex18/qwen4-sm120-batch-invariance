@@ -1,0 +1,179 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "cases": {
+    "BI_OFF": {
+      "single_configs": [
+        [
+          64,
+          8,
+          33,
+          8
+        ],
+        [
+          32,
+          8,
+          65,
+          8
+        ],
+        [
+          32,
+          8,
+          65,
+          8
+        ],
+        [
+          32,
+          8,
+          65,
+          8
+        ]
+      ],
+      "checks": [
+        {
+          "case": "batch",
+          "config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "bitwise": {
+            "0": false,
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        },
+        {
+          "case": "reverse",
+          "config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "bitwise": {
+            "3": false,
+            "2": false,
+            "1": false,
+            "0": false
+          }
+        },
+        {
+          "case": "relocated_pages",
+          "config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "bitwise": {
+            "0": false,
+            "1": false,
+            "2": false,
+            "3": false
+          }
+        },
+        {
+          "case": "changed_companions",
+          "config": [
+            64,
+            2,
+            33,
+            4
+          ],
+          "bitwise": {
+            "0": false
+          }
+        }
+      ]
+    },
+    "BI_ON": {
+      "single_configs": [
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ],
+        [
+          64,
+          8,
+          33,
+          33
+        ]
+      ],
+      "checks": [
+        {
+          "case": "batch",
+          "config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "bitwise": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true
+          }
+        },
+        {
+          "case": "reverse",
+          "config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "bitwise": {
+            "3": true,
+            "2": true,
+            "1": true,
+            "0": true
+          }
+        },
+        {
+          "case": "relocated_pages",
+          "config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "bitwise": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true
+          }
+        },
+        {
+          "case": "changed_companions",
+          "config": [
+            64,
+            8,
+            33,
+            33
+          ],
+          "bitwise": {
+            "0": true
+          }
+        }
+      ]
+    }
+  }
+}

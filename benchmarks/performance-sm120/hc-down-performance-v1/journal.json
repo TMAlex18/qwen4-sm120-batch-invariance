@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "status": "completed",
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "budget": 258,
+  "regression_report_sha256": "f6a736a336481a9051a7e365cdab7a39aa84eac01461777c12f415e0b1abf816",
+  "run": {
+    "mode": "bi_eager",
+    "status": "completed",
+    "started_unix": 1796878407.4826548,
+    "worker_pid": 73936,
+    "returncode": 0,
+    "elapsed_seconds": 950.0378224289998,
+    "finished_unix": 1796879357.5237787,
+    "report_sha256": "201f15ee2e893097547070e1f12a73605d3c62c40ecda12024bf77a3ed44c15e",
+    "report_status": "completed",
+    "completed_timed": 70,
+    "log_sha256": "6a2fa7c791799461601e78ea3eeef41c2e7fc269b7a9c8547d9b59a8667e7350"
+  }
+}

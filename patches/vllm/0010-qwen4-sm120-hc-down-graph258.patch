@@ -1,0 +1,63 @@
+--- a/vllm/v1/qwen4_bi.py
++++ b/vllm/v1/qwen4_bi.py
+@@ -16,11 +16,39 @@
+     return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_hc_down") is True
+ 
+ 
++def decode_graph_enabled(config):
++    extra = getattr(config, "additional_config", None)
++    return isinstance(extra, dict) and extra.get("qwen4_sm120_bi_decode_graph") is True
++
++
++def require_execution_mode(config):
++    model = config.model_config
++    if not decode_graph_enabled(config):
++        return model.enforce_eager
++    compilation = config.compilation_config
++    sched = config.scheduler_config
++    return (
++        hc_down_enabled(config)
++        and not model.enforce_eager
++        and config.additional_config.get("qwen4_sm120_bi_long_context") is True
++        and str(compilation.cudagraph_mode).split(".")[-1] == "FULL_DECODE_ONLY"
++        and int(compilation.mode) == 0
++        and compilation.prefill_cudagraph_capture_token_sizes == []
++        and compilation.decode_cudagraph_capture_request_sizes == [1, 2, 3, 4]
++        and sched.max_num_seqs == 4
++        and sched.max_num_batched_tokens == 258
++        and sched.max_num_scheduled_tokens in (None, 258)
++        and sched.long_prefill_token_threshold == 128
++        and not sched.long_prefill_token_threshold_adaptive
++        and 1 <= model.max_model_len <= 16384
++    )
++
++
+ def require_config(config, global_bi):
+     """Fail closed for modes outside the first integration experiment."""
+     if not enabled(config):
+-        if hc_down_enabled(config):
+-            raise ValueError("HC down tile requires the main Qwen4 BI opt-in")
++        if hc_down_enabled(config) or decode_graph_enabled(config):
++            raise ValueError("HC down/Graph requires the main Qwen4 BI opt-in")
+         return False
+     model, cache, sched, parallel = (
+         config.model_config, config.cache_config, config.scheduler_config, config.parallel_config
+@@ -36,7 +64,7 @@
+          and getattr(text, "linear_value_head_dim", None) == 128
+          and getattr(text, "linear_conv_kernel_dim", None) == 4
+          and not getattr(text, "linear_allow_neg_eigval", False), "untested GDN geometry"),
+-        (model.enforce_eager, "Eager mode is required"),
++        (require_execution_mode(config), "Eager or explicitly opted-in HC down decode Graph is required"),
+         (config.quant_config is None, "quantized weights are unsupported"),
+         (model.runner_type == "generate" and not model.is_encoder_decoder, "text generation only"),
+         (cache.cache_dtype in ("auto", "bfloat16"), "BF16 main KV is required"),
+@@ -62,7 +90,8 @@
+     if hc_down_enabled(config):
+         if not (
+             config.additional_config.get("qwen4_sm120_bi_long_context") is True
+-            and not config.additional_config.get("qwen4_sm120_bi_decode_graph", False)
++            and (not config.additional_config.get("qwen4_sm120_bi_decode_graph", False)
++                 or decode_graph_enabled(config))
+             and sched.max_num_batched_tokens == 258
+             and sched.max_num_scheduled_tokens in (None, 258)
+             and sched.max_num_seqs == 4

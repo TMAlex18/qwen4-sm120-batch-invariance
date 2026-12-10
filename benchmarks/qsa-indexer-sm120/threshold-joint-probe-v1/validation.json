@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "joint_gate": {
+    "batch_exact": 51,
+    "batch_total": 51,
+    "partition_exact": 5,
+    "partition_total": 5,
+    "history_exact": 3,
+    "history_total": 3,
+    "tensor_comparisons": 481,
+    "exact_tensor_comparisons": 481,
+    "canonical_comparisons": 59,
+    "untouched_comparisons": 59,
+    "competitive_query_rows": 3117,
+    "boundary_tie_query_rows": 877,
+    "reference_samples": 6,
+    "reference_max_rel_l2": 0.0028452356345951557,
+    "reference_pass": true,
+    "failed": [],
+    "gate_pass": true
+  },
+  "actual_steps": 104,
+  "actual_chunks": 221,
+  "actual_rows": 45576,
+  "exact_rows": 45576,
+  "fast_rows": 45576,
+  "fallback_rows": 0,
+  "history_rows": 41924,
+  "competitive_rows": 32167,
+  "failures": [],
+  "gate_pass": true,
+  "limitations": [
+    "actual pinned metadata, fused prepare and fixed-2 attention with synthetic projected inputs; not full checkpoint",
+    "history fixture splits selector calls only at 258 rows; runtime max step remains 258",
+    "same-score reference and host audit synchronizations; not a serving timing test",
+    "strict CUDA assertion invalidates context for unsupported domain"
+  ]
+}

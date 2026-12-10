@@ -1,0 +1,1113 @@
+{
+  "schema": 1,
+  "identity": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_uuid": "GPU-00000000-0000-4000-8000-000000000001",
+    "boot_id": "00000000-0000-4000-8000-000000000001"
+  },
+  "reference_report_sha256": "b5c872722ea5913e4cedce428840160c67796d332c8a0394bcc9e1c44bdbdd77",
+  "regression_report_sha256": "d49fef028015277f1fabb8feb9db4ca451394935198495734019855c386eed33",
+  "candidate_report_sha256": "d4b8697ad4db4bb94d3fa24ed94fd71c218e2d0153def64c75936e0fb869e078",
+  "profile_metrics": {
+    "prefill_1024_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 0.23458810999727575,
+        "min": 0.23353409000264946,
+        "max": 0.23659317000419833
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 4.262790641911105,
+        "min": 4.226664700347246,
+        "max": 4.2820300881496784
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 4365.097617316971,
+        "min": 4328.10465315558,
+        "max": 4384.798810265271
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 4369.360407958882,
+        "min": 4332.331317855927,
+        "max": 4389.08084035342
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 234.4534397125244,
+        "min": 233.3850860595703,
+        "max": 236.36293411254883
+      },
+      "tpot_ms": null
+    },
+    "generate_128_b2": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 2.8236655090004206,
+        "min": 2.8002400570039754,
+        "max": 2.8308567269996274
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 45.331148321924324,
+        "min": 45.21599372344952,
+        "max": 45.71036675225244
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 90.66229664384865,
+        "min": 90.43198744689904,
+        "max": 91.42073350450488
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 135.99344496577297,
+        "min": 135.64798117034854,
+        "max": 137.13110025675732
+      },
+      "ttft_ms": {
+        "n": 10,
+        "median": 60.579538345336914,
+        "min": 60.30607223510742,
+        "max": 60.97984313964844
+      },
+      "tpot_ms": {
+        "n": 10,
+        "median": 43.85589426988551,
+        "min": 43.48354407938175,
+        "max": 43.96278836504771
+      }
+    },
+    "generate_16320_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 6.248539747000905,
+        "min": 6.2289461770051275,
+        "max": 6.2734882369986735
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 10.242393037624176,
+        "min": 10.20166095515284,
+        "max": 10.274611175203821
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 2611.810224594165,
+        "min": 2601.4235435639744,
+        "max": 2620.0258496769743
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 2622.052617631789,
+        "min": 2611.6252045191272,
+        "max": 2630.3004608521783
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 3579.5745849609375,
+        "min": 3568.3741569519043,
+        "max": 3589.475631713867
+      },
+      "tpot_ms": {
+        "n": 5,
+        "median": 42.36153506344491,
+        "min": 42.22820395241595,
+        "max": 42.60006157144542
+      }
+    },
+    "generate_16320_b4": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 17.598740531997464,
+        "min": 17.391068661003374,
+        "max": 17.69434773899411
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 14.546495502592872,
+        "min": 14.467896967789168,
+        "max": 14.720199488030206
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 3709.356353161182,
+        "min": 3689.3137267862376,
+        "max": 3753.6508694477025
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 3723.9028486637753,
+        "min": 3703.781623754027,
+        "max": 3768.3710689357326
+      },
+      "ttft_ms": {
+        "n": 20,
+        "median": 10939.860582351685,
+        "min": 7084.000825881958,
+        "max": 14939.59379196167
+      },
+      "tpot_ms": {
+        "n": 20,
+        "median": 53.92861995238086,
+        "min": 42.882648555585924,
+        "max": 64.04315504764709
+      }
+    },
+    "prefill_1024_b4": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 0.9189538589998847,
+        "min": 0.9164981290014111,
+        "max": 0.9214869799980079
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 4.352775670753783,
+        "min": 4.340810111075739,
+        "max": 4.364438806174411
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 4457.242286851873,
+        "min": 4444.989553741557,
+        "max": 4469.1853375225965
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 4461.595062522627,
+        "min": 4449.330363852632,
+        "max": 4473.549776328771
+      },
+      "ttft_ms": {
+        "n": 20,
+        "median": 690.9692287445068,
+        "min": 462.19468116760254,
+        "max": 920.8259582519531
+      },
+      "tpot_ms": null
+    },
+    "prefill_4096_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 0.8985588290015585,
+        "min": 0.8872802999976557,
+        "max": 0.9029083490022458
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 1.1128931882080095,
+        "min": 1.1075321222857721,
+        "max": 1.1270395612329522
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 4558.410498900007,
+        "min": 4536.451572882523,
+        "max": 4616.354042810172
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 4559.523392088215,
+        "min": 4537.559105004809,
+        "max": 4617.481082371405
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 898.37646484375,
+        "min": 887.1078491210938,
+        "max": 902.7318954467773
+      },
+      "tpot_ms": null
+    },
+    "mixed_128_8193": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 6.675576636000187,
+        "min": 6.643109727003321,
+        "max": 6.728458893005154
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 19.174373537968087,
+        "min": 19.02367273627363,
+        "max": 19.26808456583183
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 1246.484079761191,
+        "min": 1236.6873503010381,
+        "max": 1252.5760286897396
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 1265.658453299159,
+        "min": 1255.7110230373116,
+        "max": 1271.8441132555715
+      },
+      "ttft_ms": {
+        "n": 10,
+        "median": 2027.6175737380981,
+        "min": 59.79013442993164,
+        "max": 4042.0072078704834
+      },
+      "tpot_ms": {
+        "n": 10,
+        "median": 52.19631726192476,
+        "min": 42.029578079347544,
+        "max": 62.322790888997375
+      }
+    },
+    "prefill_128_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 0.05614244000025792,
+        "min": 0.055735150002874434,
+        "max": 0.05825765999907162
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 17.811837176927224,
+        "min": 17.165124723786292,
+        "max": 17.941998899230143
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 2279.9151586466846,
+        "min": 2197.1359646446454,
+        "max": 2296.5758591014583
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 2297.7269958236116,
+        "min": 2214.301089368432,
+        "max": 2314.5178580006886
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 56.000709533691406,
+        "min": 55.574655532836914,
+        "max": 58.03227424621582
+      },
+      "tpot_ms": null
+    },
+    "generate_128_b4": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 2.879369669004518,
+        "min": 2.8615460070068366,
+        "max": 2.9007083460019203
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 88.90834780811825,
+        "min": 88.2543053157508,
+        "max": 89.46212969253455
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 177.8166956162365,
+        "min": 176.5086106315016,
+        "max": 178.9242593850691
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 266.72504342435474,
+        "min": 264.7629159472524,
+        "max": 268.38638907760367
+      },
+      "ttft_ms": {
+        "n": 20,
+        "median": 95.87132930755615,
+        "min": 60.564279556274414,
+        "max": 131.2088966369629
+      },
+      "tpot_ms": {
+        "n": 20,
+        "median": 43.88029574600671,
+        "min": 43.359453285769895,
+        "max": 44.36358692062583
+      }
+    },
+    "generate_128_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 2.724609277000127,
+        "min": 2.6848155190018588,
+        "max": 2.740725278003083
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 23.48960657965088,
+        "min": 23.351483095974864,
+        "max": 23.837764474705306
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 46.97921315930176,
+        "min": 46.70296619194973,
+        "max": 47.67552894941061
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 70.46881973895263,
+        "min": 70.05444928792458,
+        "max": 71.51329342411591
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 56.003570556640625,
+        "min": 54.765939712524414,
+        "max": 56.386470794677734
+      },
+      "tpot_ms": {
+        "n": 5,
+        "median": 42.35405630156276,
+        "min": 41.74408474592917,
+        "max": 42.611798222222006
+      }
+    },
+    "prefill_4096_b4": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 3.583101008000085,
+        "min": 3.5362389879956027,
+        "max": 3.5924376559996745
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 1.1163514483876098,
+        "min": 1.1134500812615806,
+        "max": 1.1311452686254286
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 4572.57553259565,
+        "min": 4560.691532847434,
+        "max": 4633.171020289756
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 4573.691884044038,
+        "min": 4561.8049829286965,
+        "max": 4634.302165558382
+      },
+      "ttft_ms": {
+        "n": 20,
+        "median": 2667.7699089050293,
+        "min": 1772.1576690673828,
+        "max": 3591.6240215301514
+      },
+      "tpot_ms": null
+    },
+    "generate_4096_b4": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 6.5928803630013135,
+        "min": 6.56073258700053,
+        "max": 6.621726432000287
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 38.82976573284271,
+        "min": 38.660612550051795,
+        "max": 39.02003268769707
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 2485.1050069019334,
+        "min": 2474.279203203315,
+        "max": 2497.2820920126123
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 2523.934772634776,
+        "min": 2512.939815753367,
+        "max": 2536.3021247003094
+      },
+      "ttft_ms": {
+        "n": 20,
+        "median": 2813.0156993865967,
+        "min": 1780.6777954101562,
+        "max": 3849.0140438079834
+      },
+      "tpot_ms": {
+        "n": 20,
+        "median": 48.879341539716165,
+        "min": 43.33992728569438,
+        "max": 54.16425390481775
+      }
+    },
+    "generate_4096_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 3.5630636860005325,
+        "min": 3.5517758759961,
+        "max": 3.578386736000539
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 17.96207018456039,
+        "min": 17.885154602247095,
+        "max": 18.01915499019237
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 1149.572491811865,
+        "min": 1144.649894543814,
+        "max": 1153.2259193723116
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 1167.5345619964253,
+        "min": 1162.5350491460613,
+        "max": 1171.245074362504
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 898.2017040252686,
+        "min": 896.3916301727295,
+        "max": 900.5908966064453
+      },
+      "tpot_ms": {
+        "n": 5,
+        "median": 42.26668426983653,
+        "min": 42.13303042851049,
+        "max": 42.53966296828511
+      }
+    },
+    "prefill_16320_b1": {
+      "wall_seconds": {
+        "n": 5,
+        "median": 3.5860501079951064,
+        "min": 3.543151388003025,
+        "max": 3.591087236003659
+      },
+      "output_tps": {
+        "n": 5,
+        "median": 0.27885834550122374,
+        "min": 0.2784671978932068,
+        "max": 0.28223462406544686
+      },
+      "input_tps_e2e": {
+        "n": 5,
+        "median": 4550.968198579971,
+        "min": 4544.584669617135,
+        "max": 4606.069064748092
+      },
+      "total_tps": {
+        "n": 5,
+        "median": 4551.247056925472,
+        "min": 4544.863136815028,
+        "max": 4606.351299372158
+      },
+      "ttft_ms": {
+        "n": 5,
+        "median": 3585.785150527954,
+        "min": 3542.8459644317627,
+        "max": 3590.864896774292
+      },
+      "tpot_ms": null
+    }
+  },
+  "ratios_candidate_over_reference": {
+    "prefill_1024_b1": {
+      "wall_seconds": 0.9876789021824693,
+      "output_tps": 1.0124748010616655,
+      "input_tps_e2e": 1.0124748010616655,
+      "ttft_ms": 0.987681216189885
+    },
+    "generate_128_b2": {
+      "wall_seconds": 1.0130135428819704,
+      "output_tps": 0.9871536338547384,
+      "input_tps_e2e": 0.9871536338547384,
+      "ttft_ms": 0.9871290821361139,
+      "tpot_ms": 1.0138032865592725
+    },
+    "generate_16320_b1": {
+      "wall_seconds": 1.0137227088983316,
+      "output_tps": 0.9864630546619154,
+      "input_tps_e2e": 0.9864630546619156,
+      "ttft_ms": 1.0105483530911068,
+      "tpot_ms": 1.0149567863303497
+    },
+    "generate_16320_b4": {
+      "wall_seconds": 1.0005381128398052,
+      "output_tps": 0.9994621765698881,
+      "input_tps_e2e": 0.999462176569888,
+      "ttft_ms": 0.9975180583578194,
+      "tpot_ms": 0.9869105079092505
+    },
+    "prefill_1024_b4": {
+      "wall_seconds": 0.9930744545964153,
+      "output_tps": 1.0069738430704063,
+      "input_tps_e2e": 1.0069738430704063,
+      "ttft_ms": 0.9931781299203593
+    },
+    "prefill_4096_b1": {
+      "wall_seconds": 1.0038131342102308,
+      "output_tps": 0.9962013505499401,
+      "input_tps_e2e": 0.9962013505499401,
+      "ttft_ms": 1.0038239501719632
+    },
+    "mixed_128_8193": {
+      "wall_seconds": 1.0067647799087467,
+      "output_tps": 0.9932806748470484,
+      "input_tps_e2e": 0.9932806748470484,
+      "ttft_ms": 1.0061842073894711,
+      "tpot_ms": 1.0120286737038167
+    },
+    "prefill_128_b1": {
+      "wall_seconds": 1.0049866041050672,
+      "output_tps": 0.9950381387326972,
+      "input_tps_e2e": 0.9950381387326972,
+      "ttft_ms": 1.0051824558250204
+    },
+    "generate_128_b4": {
+      "wall_seconds": 1.0076416503195125,
+      "output_tps": 0.9924163016513964,
+      "input_tps_e2e": 0.9924163016513964,
+      "ttft_ms": 0.9827060778611403,
+      "tpot_ms": 1.010008354887036
+    },
+    "generate_128_b1": {
+      "wall_seconds": 1.0103756350368926,
+      "output_tps": 0.9897309132592911,
+      "input_tps_e2e": 0.9897309132592911,
+      "ttft_ms": 1.0088864264024362,
+      "tpot_ms": 1.010541049824258
+    },
+    "prefill_4096_b4": {
+      "wall_seconds": 1.0024592659748062,
+      "output_tps": 0.997546767177203,
+      "input_tps_e2e": 0.997546767177203,
+      "ttft_ms": 0.9975380344964017
+    },
+    "generate_4096_b4": {
+      "wall_seconds": 0.9959781659770683,
+      "output_tps": 1.0040380744882957,
+      "input_tps_e2e": 1.0040380744882957,
+      "ttft_ms": 0.9914473628374386,
+      "tpot_ms": 0.9982638015726225
+    },
+    "generate_4096_b1": {
+      "wall_seconds": 1.0143603756787003,
+      "output_tps": 0.9858429252334587,
+      "input_tps_e2e": 0.9858429252334587,
+      "ttft_ms": 1.0035310962087864,
+      "tpot_ms": 1.0157263892381891
+    },
+    "prefill_16320_b1": {
+      "wall_seconds": 1.0129225591765263,
+      "output_tps": 0.9872423029189596,
+      "input_tps_e2e": 0.9872423029189595,
+      "ttft_ms": 1.012912111891096
+    }
+  },
+  "actual_hc_routes": {
+    "prefill_128_b1": {
+      "calls": 81,
+      "rows": 10368,
+      "merged": 80,
+      "final": 1
+    },
+    "prefill_1024_b1": {
+      "calls": 324,
+      "rows": 82944,
+      "merged": 320,
+      "final": 4
+    },
+    "prefill_1024_b4": {
+      "calls": 1296,
+      "rows": 331776,
+      "merged": 1280,
+      "final": 16
+    },
+    "prefill_4096_b1": {
+      "calls": 1296,
+      "rows": 331776,
+      "merged": 1280,
+      "final": 16
+    },
+    "prefill_4096_b4": {
+      "calls": 5184,
+      "rows": 1327104,
+      "merged": 5120,
+      "final": 64
+    },
+    "prefill_16320_b1": {
+      "calls": 5184,
+      "rows": 1321920,
+      "merged": 5120,
+      "final": 64
+    },
+    "generate_128_b1": {
+      "calls": 5184,
+      "rows": 15471,
+      "merged": 5120,
+      "final": 64
+    },
+    "generate_128_b2": {
+      "calls": 5184,
+      "rows": 30942,
+      "merged": 5120,
+      "final": 64
+    },
+    "generate_128_b4": {
+      "calls": 5265,
+      "rows": 61884,
+      "merged": 5200,
+      "final": 65
+    },
+    "generate_4096_b1": {
+      "calls": 6399,
+      "rows": 336879,
+      "merged": 6320,
+      "final": 79
+    },
+    "generate_4096_b4": {
+      "calls": 10287,
+      "rows": 1347516,
+      "merged": 10160,
+      "final": 127
+    },
+    "generate_16320_b1": {
+      "calls": 10287,
+      "rows": 1327023,
+      "merged": 10160,
+      "final": 127
+    },
+    "generate_16320_b4": {
+      "calls": 25839,
+      "rows": 5308092,
+      "merged": 25520,
+      "final": 319
+    },
+    "mixed_128_8193": {
+      "calls": 10368,
+      "rows": 684207,
+      "merged": 10240,
+      "final": 128
+    }
+  },
+  "actual_threshold_routes": {
+    "prefill_128_b1": {
+      "calls": 10,
+      "fast_rows": 1280,
+      "recovered_rows": 0,
+      "rows": 1280
+    },
+    "prefill_1024_b1": {
+      "calls": 40,
+      "fast_rows": 10240,
+      "recovered_rows": 0,
+      "rows": 10240
+    },
+    "prefill_1024_b4": {
+      "calls": 160,
+      "fast_rows": 40960,
+      "recovered_rows": 0,
+      "rows": 40960
+    },
+    "prefill_4096_b1": {
+      "calls": 160,
+      "fast_rows": 40960,
+      "recovered_rows": 0,
+      "rows": 40960
+    },
+    "prefill_4096_b4": {
+      "calls": 640,
+      "fast_rows": 163840,
+      "recovered_rows": 0,
+      "rows": 163840
+    },
+    "prefill_16320_b1": {
+      "calls": 640,
+      "fast_rows": 163200,
+      "recovered_rows": 0,
+      "rows": 163200
+    },
+    "generate_128_b1": {
+      "calls": 640,
+      "fast_rows": 1910,
+      "recovered_rows": 0,
+      "rows": 1910
+    },
+    "generate_128_b2": {
+      "calls": 640,
+      "fast_rows": 3820,
+      "recovered_rows": 0,
+      "rows": 3820
+    },
+    "generate_128_b4": {
+      "calls": 660,
+      "fast_rows": 7640,
+      "recovered_rows": 0,
+      "rows": 7640
+    },
+    "generate_4096_b1": {
+      "calls": 790,
+      "fast_rows": 41590,
+      "recovered_rows": 0,
+      "rows": 41590
+    },
+    "generate_4096_b4": {
+      "calls": 1590,
+      "fast_rows": 166360,
+      "recovered_rows": 0,
+      "rows": 166360
+    },
+    "generate_16320_b1": {
+      "calls": 1270,
+      "fast_rows": 163830,
+      "recovered_rows": 0,
+      "rows": 163830
+    },
+    "generate_16320_b4": {
+      "calls": 3830,
+      "fast_rows": 655320,
+      "recovered_rows": 0,
+      "rows": 655320
+    },
+    "mixed_128_8193": {
+      "calls": 1910,
+      "fast_rows": 84470,
+      "recovered_rows": 0,
+      "rows": 84470
+    }
+  },
+  "actual_gate_routes": {
+    "prefill_128_b1": {
+      "shared_gate_calls": 40,
+      "shared_gate_rows": 5120,
+      "router_gate_calls": 40,
+      "router_gate_rows": 5120,
+      "route_calls": 40,
+      "route_rows": 5120
+    },
+    "prefill_1024_b1": {
+      "shared_gate_calls": 160,
+      "shared_gate_rows": 40960,
+      "router_gate_calls": 160,
+      "router_gate_rows": 40960,
+      "route_calls": 160,
+      "route_rows": 40960
+    },
+    "prefill_1024_b4": {
+      "shared_gate_calls": 640,
+      "shared_gate_rows": 163840,
+      "router_gate_calls": 640,
+      "router_gate_rows": 163840,
+      "route_calls": 640,
+      "route_rows": 163840
+    },
+    "prefill_4096_b1": {
+      "shared_gate_calls": 640,
+      "shared_gate_rows": 163840,
+      "router_gate_calls": 640,
+      "router_gate_rows": 163840,
+      "route_calls": 640,
+      "route_rows": 163840
+    },
+    "prefill_4096_b4": {
+      "shared_gate_calls": 2560,
+      "shared_gate_rows": 655360,
+      "router_gate_calls": 2560,
+      "router_gate_rows": 655360,
+      "route_calls": 2560,
+      "route_rows": 655360
+    },
+    "prefill_16320_b1": {
+      "shared_gate_calls": 2560,
+      "shared_gate_rows": 652800,
+      "router_gate_calls": 2560,
+      "router_gate_rows": 652800,
+      "route_calls": 2560,
+      "route_rows": 652800
+    },
+    "generate_128_b1": {
+      "shared_gate_calls": 2560,
+      "shared_gate_rows": 7640,
+      "router_gate_calls": 2560,
+      "router_gate_rows": 7640,
+      "route_calls": 2560,
+      "route_rows": 7640
+    },
+    "generate_128_b2": {
+      "shared_gate_calls": 2560,
+      "shared_gate_rows": 15280,
+      "router_gate_calls": 2560,
+      "router_gate_rows": 15280,
+      "route_calls": 2560,
+      "route_rows": 15280
+    },
+    "generate_128_b4": {
+      "shared_gate_calls": 2600,
+      "shared_gate_rows": 30560,
+      "router_gate_calls": 2600,
+      "router_gate_rows": 30560,
+      "route_calls": 2600,
+      "route_rows": 30560
+    },
+    "generate_4096_b1": {
+      "shared_gate_calls": 3160,
+      "shared_gate_rows": 166360,
+      "router_gate_calls": 3160,
+      "router_gate_rows": 166360,
+      "route_calls": 3160,
+      "route_rows": 166360
+    },
+    "generate_4096_b4": {
+      "shared_gate_calls": 5080,
+      "shared_gate_rows": 665440,
+      "router_gate_calls": 5080,
+      "router_gate_rows": 665440,
+      "route_calls": 5080,
+      "route_rows": 665440
+    },
+    "generate_16320_b1": {
+      "shared_gate_calls": 5080,
+      "shared_gate_rows": 655320,
+      "router_gate_calls": 5080,
+      "router_gate_rows": 655320,
+      "route_calls": 5080,
+      "route_rows": 655320
+    },
+    "generate_16320_b4": {
+      "shared_gate_calls": 12760,
+      "shared_gate_rows": 2621280,
+      "router_gate_calls": 12760,
+      "router_gate_rows": 2621280,
+      "route_calls": 12760,
+      "route_rows": 2621280
+    },
+    "mixed_128_8193": {
+      "shared_gate_calls": 5120,
+      "shared_gate_rows": 337880,
+      "router_gate_calls": 5120,
+      "router_gate_rows": 337880,
+      "route_calls": 5120,
+      "route_rows": 337880
+    }
+  },
+  "sequence_comparisons": 217,
+  "exact_sequences": 217,
+  "groups": 23,
+  "exact_groups": 23,
+  "divergent_groups": [],
+  "timed_jit_warnings": 0,
+  "warnings": [],
+  "telemetry": [
+    {
+      "phase": "before_load",
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "3",
+        "memory.free": "97248",
+        "temperature.gpu": "23",
+        "clocks.current.sm": "180",
+        "clocks.current.memory": "405",
+        "power.draw": "31.46",
+        "power.limit": "600.00",
+        "utilization.gpu": "0"
+      }
+    },
+    {
+      "phase": "after_load",
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "91507",
+        "memory.free": "5744",
+        "temperature.gpu": "29",
+        "clocks.current.sm": "2340",
+        "clocks.current.memory": "12481",
+        "power.draw": "98.82",
+        "power.limit": "600.00",
+        "utilization.gpu": "0"
+      }
+    },
+    {
+      "phase": "round_start",
+      "round": 0,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "39",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "150.50",
+        "power.limit": "600.00",
+        "utilization.gpu": "49"
+      }
+    },
+    {
+      "phase": "round_end",
+      "round": 0,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "44",
+        "clocks.current.sm": "2385",
+        "clocks.current.memory": "12481",
+        "power.draw": "310.62",
+        "power.limit": "600.00",
+        "utilization.gpu": "81"
+      }
+    },
+    {
+      "phase": "round_start",
+      "round": 1,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "44",
+        "clocks.current.sm": "2385",
+        "clocks.current.memory": "12481",
+        "power.draw": "307.74",
+        "power.limit": "600.00",
+        "utilization.gpu": "81"
+      }
+    },
+    {
+      "phase": "round_end",
+      "round": 1,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "39",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "151.43",
+        "power.limit": "600.00",
+        "utilization.gpu": "49"
+      }
+    },
+    {
+      "phase": "round_start",
+      "round": 2,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "39",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "150.32",
+        "power.limit": "600.00",
+        "utilization.gpu": "49"
+      }
+    },
+    {
+      "phase": "round_end",
+      "round": 2,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "45",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "316.82",
+        "power.limit": "600.00",
+        "utilization.gpu": "91"
+      }
+    },
+    {
+      "phase": "round_start",
+      "round": 3,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "45",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "319.39",
+        "power.limit": "600.00",
+        "utilization.gpu": "91"
+      }
+    },
+    {
+      "phase": "round_end",
+      "round": 3,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "39",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "161.26",
+        "power.limit": "600.00",
+        "utilization.gpu": "51"
+      }
+    },
+    {
+      "phase": "round_start",
+      "round": 4,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "39",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "160.33",
+        "power.limit": "600.00",
+        "utilization.gpu": "40"
+      }
+    },
+    {
+      "phase": "round_end",
+      "round": 4,
+      "gpu": {
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "driver_version": "580.82.07",
+        "memory.total": "97887",
+        "memory.used": "92055",
+        "memory.free": "5196",
+        "temperature.gpu": "40",
+        "clocks.current.sm": "2332",
+        "clocks.current.memory": "12481",
+        "power.draw": "153.40",
+        "power.limit": "600.00",
+        "utilization.gpu": "49"
+      }
+    }
+  ],
+  "load_seconds": 524.4733622999993,
+  "pass_gate": true,
+  "limitations": [
+    "same physical GPU/boot, noncontemporaneous reference; thermal and clock drift possible",
+    "whole-engine performance; five repetitions per profile; not a causal kernel or tail latency claim",
+    "MoE gate-only Eager258; no Graph timing; first-warmup actual gate/route counters only, no numerical recomputation in timed trials"
+  ]
+}

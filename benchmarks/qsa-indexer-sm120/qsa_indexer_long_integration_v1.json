@@ -1,0 +1,1260 @@
+{
+  "scope": "actual QSA metadata/fused indexer forward, canonical selection and fixed-2 sparse attention; synthetic projected inputs",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "capability": [
+    12,
+    0
+  ],
+  "seed": 20261212,
+  "sources": {
+    "vllm.models.qwen4_exp.common.qsa_indexer": "24bbe175c54f74f71f11017d7cc945c000c5631888f8d1b07f9ff6cc34dabf66",
+    "vllm.models.qwen4_exp.nvidia.qsa_indexer": "36099fd07515359669518fbbbefc0bd59de7afe3ac382e76d020f699d4516202",
+    "vllm.models.qwen4_exp.nvidia.ops.qsa_prepare": "afcb0f24173a1ecf376a5a7fd492064d958e63671aec37ca1e378694438e6dd7",
+    "vllm.models.qwen4_exp.nvidia.ops.qsa_indexer": "797514a28795df414cf9d7266c6156d6e36485a149445abf1462ac0f115a69d6",
+    "vllm.models.qwen4_exp.nvidia.ops.qsa": "afe71a1a44760af50b7aea0fa4d7858805e24decea42919b889a6acc583a2ae4"
+  },
+  "probe_sha256": "d897095b14e37c8f18018ba97d32b00dc2a8652b82ad74bed1350c48582d79ba",
+  "helper_sha256": "416195a87cfedb644a31287c77e20473c174ffffb01038e4f1757166274b6415",
+  "attention_sha256": "777c56279906b2ccdb4a2d699fa48fef432f4685c7651b1d7103168be4f01bef",
+  "geometry": {
+    "page": 1088,
+    "compressed_page": 272,
+    "ratio": 4,
+    "raw_ring": 4,
+    "index_heads": 4,
+    "index_dim": 128,
+    "main_heads": 16,
+    "main_kv_heads": 2,
+    "main_dim": 256,
+    "topk": 512,
+    "max_context": 16384,
+    "max_step": 1024
+  },
+  "lengths": [
+    1,
+    1,
+    65,
+    129
+  ],
+  "prior": [
+    1088,
+    2051,
+    2112,
+    16255
+  ],
+  "totals": [
+    1089,
+    2052,
+    2177,
+    16384
+  ],
+  "pages": [
+    2,
+    2,
+    3,
+    16
+  ],
+  "rows": [
+    {
+      "group": "decode",
+      "condition": "batch",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "decode",
+      "condition": "batch",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "decode",
+      "condition": "repeat",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "decode",
+      "condition": "repeat",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "decode",
+      "condition": "reordered",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "decode",
+      "condition": "reordered",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "decode",
+      "condition": "relocated",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "decode",
+      "condition": "relocated",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "decode",
+      "condition": "padded_width",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "decode",
+      "condition": "padded_width",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "decode",
+      "condition": "head_major",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "decode",
+      "condition": "head_major",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "decode",
+      "condition": "companions_changed",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "batch",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "prefill",
+      "condition": "batch",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "repeat",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "prefill",
+      "condition": "repeat",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "reordered",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "reordered",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "prefill",
+      "condition": "relocated",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "prefill",
+      "condition": "relocated",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "padded_width",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "prefill",
+      "condition": "padded_width",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "head_major",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "prefill",
+      "condition": "head_major",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "prefill",
+      "condition": "companions_changed",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "batch",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "repeat",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "reordered",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "relocated",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "padded_width",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "padded_width",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "mixed",
+      "condition": "padded_width",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "padded_width",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "head_major",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "head_major",
+      "request": 1,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "group": "mixed",
+      "condition": "head_major",
+      "request": 2,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "group": "mixed",
+      "condition": "head_major",
+      "request": 3,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "group": "mixed",
+      "condition": "companions_changed",
+      "request": 0,
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 0,
+      "tie_rows": 0
+    }
+  ],
+  "partitions": [
+    {
+      "request": 2,
+      "parts": [
+        64,
+        1
+      ],
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "request": 2,
+      "parts": [
+        63,
+        2
+      ],
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "request": 3,
+      "parts": [
+        64,
+        65
+      ],
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "request": 3,
+      "parts": [
+        63,
+        66
+      ],
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    },
+    {
+      "request": 3,
+      "parts": [
+        128,
+        1
+      ],
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    }
+  ],
+  "history_partitions": [
+    {
+      "request": 1,
+      "history_chunk": 511,
+      "baseline_chunk": 1024,
+      "history_checks": {
+        "raw": true,
+        "compressed": true,
+        "main_kv": true
+      },
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 1,
+      "tie_rows": 1
+    },
+    {
+      "request": 2,
+      "history_chunk": 511,
+      "baseline_chunk": 1024,
+      "history_checks": {
+        "raw": true,
+        "compressed": true,
+        "main_kv": true
+      },
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 65,
+      "tie_rows": 54
+    },
+    {
+      "request": 3,
+      "history_chunk": 511,
+      "baseline_chunk": 1024,
+      "history_checks": {
+        "raw": true,
+        "compressed": true,
+        "main_kv": true
+      },
+      "slots_untouched": true,
+      "checks": {
+        "index_q": true,
+        "main_q": true,
+        "gate": true,
+        "selected": true,
+        "raw": true,
+        "compressed": true,
+        "main_kv": true,
+        "attention": true
+      },
+      "canonical": true,
+      "competitive_rows": 129,
+      "tie_rows": 0
+    }
+  ],
+  "reference": [
+    {
+      "request": 0,
+      "query": 0,
+      "position": 1088,
+      "selected_tokens": 1089,
+      "rel_l2": 0.0027643539942801,
+      "max_abs": 0.00012299790978431702
+    },
+    {
+      "request": 1,
+      "query": 0,
+      "position": 2051,
+      "selected_tokens": 2048,
+      "rel_l2": 0.0026969017926603556,
+      "max_abs": 9.645707905292511e-05
+    },
+    {
+      "request": 2,
+      "query": 0,
+      "position": 2112,
+      "selected_tokens": 2049,
+      "rel_l2": 0.002758001210168004,
+      "max_abs": 0.00010144524276256561
+    },
+    {
+      "request": 2,
+      "query": 64,
+      "position": 2176,
+      "selected_tokens": 2049,
+      "rel_l2": 0.002694841241464019,
+      "max_abs": 9.414739906787872e-05
+    },
+    {
+      "request": 3,
+      "query": 0,
+      "position": 16255,
+      "selected_tokens": 2048,
+      "rel_l2": 0.0028452356345951557,
+      "max_abs": 0.00011017732322216034
+    },
+    {
+      "request": 3,
+      "query": 128,
+      "position": 16383,
+      "selected_tokens": 2048,
+      "rel_l2": 0.0027818111702799797,
+      "max_abs": 8.983723819255829e-05
+    }
+  ],
+  "pass_gate": true
+}

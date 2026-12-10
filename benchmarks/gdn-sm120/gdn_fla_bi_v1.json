@@ -1,0 +1,632 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "capability": [
+    12,
+    0
+  ],
+  "torch": "2.14.0+cu132",
+  "seed": 20261206,
+  "chunk_size": 64,
+  "shape": {
+    "key_heads": 16,
+    "value_heads": 32,
+    "key_dim": 128,
+    "value_dim": 128
+  },
+  "scope": "synthetic BF16 QKV, FP32 recurrent state, log gate; no serving changes",
+  "probe_sha256": "e4e931296310eb0712665b201d9e7c48975432d69c7e8dcda2265dd398aa9b78",
+  "source_sha256": {
+    "chunk.py": "f605e9b14c31813031c6d82fa97ce31e251f373ac9aa56c73556900309e986aa",
+    "fused_sigmoid_gating.py": "430abe3e578b7c849f89b73835737ba6faf8d7ae6dacffaaaa306b6fc12883a5"
+  },
+  "rows": [
+    {
+      "condition": "ragged",
+      "request": 0,
+      "length": 63,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "ragged",
+      "request": 1,
+      "length": 64,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "ragged",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "ragged",
+      "request": 3,
+      "length": 127,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "ragged",
+      "request": 4,
+      "length": 128,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "ragged",
+      "request": 5,
+      "length": 129,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "ragged",
+      "request": 6,
+      "length": 193,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 6,
+      "length": 193,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 5,
+      "length": 129,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 4,
+      "length": 128,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 3,
+      "length": 127,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 1,
+      "length": 64,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "reverse",
+      "request": 0,
+      "length": 63,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "duplicates",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "duplicates",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "duplicates",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "duplicates",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "pair",
+      "request": 4,
+      "length": 128,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "pair",
+      "request": 1,
+      "length": 64,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "changed_companions",
+      "request": 0,
+      "length": 63,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 0,
+      "length": 63,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 1,
+      "length": 64,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 3,
+      "length": 127,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 4,
+      "length": 128,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 5,
+      "length": 129,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "repeat",
+      "request": 6,
+      "length": 193,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 0,
+      "length": 63,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 1,
+      "length": 64,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 2,
+      "length": 65,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 3,
+      "length": 127,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 4,
+      "length": 128,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 5,
+      "length": 129,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "condition": "zero_state",
+      "request": 6,
+      "length": 193,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    }
+  ],
+  "reference": [
+    {
+      "length": 63,
+      "output_rel_l2": 0.003625530982390046,
+      "state_rel_l2": 0.0029024682007730007,
+      "finite": true
+    },
+    {
+      "length": 64,
+      "output_rel_l2": 0.0036372519098222256,
+      "state_rel_l2": 0.0028922881465405226,
+      "finite": true
+    },
+    {
+      "length": 65,
+      "output_rel_l2": 0.003624104894697666,
+      "state_rel_l2": 0.002839501714333892,
+      "finite": true
+    },
+    {
+      "length": 127,
+      "output_rel_l2": 0.003700531553477049,
+      "state_rel_l2": 0.00293533387593925,
+      "finite": true
+    },
+    {
+      "length": 128,
+      "output_rel_l2": 0.0036935126408934593,
+      "state_rel_l2": 0.0029219440184533596,
+      "finite": true
+    },
+    {
+      "length": 129,
+      "output_rel_l2": 0.0036997792776674032,
+      "state_rel_l2": 0.002860227832570672,
+      "finite": true
+    },
+    {
+      "length": 193,
+      "output_rel_l2": 0.003727433504536748,
+      "state_rel_l2": 0.002881531836465001,
+      "finite": true
+    }
+  ],
+  "partition": [
+    {
+      "length": 65,
+      "split": 1,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0034754567313939333,
+      "state_rel_l2": 0.00275301281362772,
+      "finite": true
+    },
+    {
+      "length": 65,
+      "split": 63,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0007262253784574568,
+      "state_rel_l2": 0.0024056017864495516,
+      "finite": true
+    },
+    {
+      "length": 65,
+      "split": 64,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "length": 127,
+      "split": 1,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.003576828632503748,
+      "state_rel_l2": 0.0024387803860008717,
+      "finite": true
+    },
+    {
+      "length": 127,
+      "split": 63,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0025628956500440836,
+      "state_rel_l2": 0.0021383364219218493,
+      "finite": true
+    },
+    {
+      "length": 127,
+      "split": 64,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "length": 127,
+      "split": 65,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0025415061973035336,
+      "state_rel_l2": 0.002437819028273225,
+      "finite": true
+    },
+    {
+      "length": 128,
+      "split": 1,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.003557448973879218,
+      "state_rel_l2": 0.0022767300251871347,
+      "finite": true
+    },
+    {
+      "length": 128,
+      "split": 63,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0026211468502879143,
+      "state_rel_l2": 0.002802945440635085,
+      "finite": true
+    },
+    {
+      "length": 128,
+      "split": 64,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "length": 128,
+      "split": 65,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.002562830923125148,
+      "state_rel_l2": 0.002276018029078841,
+      "finite": true
+    },
+    {
+      "length": 129,
+      "split": 1,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0035769594833254814,
+      "state_rel_l2": 0.002839988563209772,
+      "finite": true
+    },
+    {
+      "length": 129,
+      "split": 63,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0026059423107653856,
+      "state_rel_l2": 0.0027907174080610275,
+      "finite": true
+    },
+    {
+      "length": 129,
+      "split": 64,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "length": 129,
+      "split": 65,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0025796920526772738,
+      "state_rel_l2": 0.0028389894869178534,
+      "finite": true
+    },
+    {
+      "length": 129,
+      "split": 128,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "length": 193,
+      "split": 1,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.003637986956164241,
+      "state_rel_l2": 0.0028692102059721947,
+      "finite": true
+    },
+    {
+      "length": 193,
+      "split": 63,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.0030778171494603157,
+      "state_rel_l2": 0.002781480783596635,
+      "finite": true
+    },
+    {
+      "length": 193,
+      "split": 64,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    },
+    {
+      "length": 193,
+      "split": 65,
+      "aligned": false,
+      "output_exact": false,
+      "state_exact": false,
+      "output_rel_l2": 0.003071318846195936,
+      "state_rel_l2": 0.0028687657322734594,
+      "finite": true
+    },
+    {
+      "length": 193,
+      "split": 128,
+      "aligned": true,
+      "output_exact": true,
+      "state_exact": true,
+      "output_rel_l2": 0.0,
+      "state_rel_l2": 0.0,
+      "finite": true
+    }
+  ],
+  "pass_gate": true,
+  "aligned_partition_exact": true
+}
